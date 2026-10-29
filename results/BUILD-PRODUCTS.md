@@ -1,13 +1,13 @@
 # Build products not stored here
 
-The kernel objects (`.o`) and modules (`.ko`) that the shipped-module comparisons read are not stored in this repository. Up to release v1.2.0 they were; they are rebuildable from public packages and take about 1.1 GB. `build-products.sha256` lists the SHA-256 of each of the 1438 files as stored in v1.2.0, so a rebuilt or downloaded copy can be compared byte for byte.
+The kernel objects (`.o`) and modules (`.ko`) that the shipped-module comparisons read are not stored in this repository. Up to release v1.2.0 they were; they are rebuildable from public packages and take about 1.1 GB. `build-products.sha256` lists the SHA-256 of 1,380 of them as stored in v1.2.0, the files a rebuilt or downloaded copy can be compared with byte for byte.
 
-- `results/s26/`: Amazon Linux 2023 x86-64 design draw. The modules ship in the `kernel-livepatch` packages named below; the reference objects are rebuilt with `results/s44/s26_rebuild.py`, which records a byte-identity control for each rebuilt reference.
-- `results/s34/`: OpenAnolis 7.7 kernel hotfixes. The modules ship in the `kernel-hotfix` packages named below; the reference objects are rebuilt from each package's source with gcc 4.8.5-44.0.1 as `preregistration/S34-shipped-anolis.md` states, and scored with `scoring/score_s34.py`.
+- `results/s26/`: Amazon Linux 2023 x86-64 design draw. The reference objects are rebuilt with `results/s44/s26_rebuild.py`, and their hashes are listed. Its control found 1,302 of 1,304 rebuilt references byte-identical to the copies the run kept (`results/s44/s26re-control.txt`). The two that differ, and so will not match their listed hashes, are `kheaders.o`, the kernel's embedded header archive, in the two CVE-2025-39677 packages, which holds no livepatch code. The `.ko` files that v1.2.0 stored under `keep/` were built locally during that run, not taken from Amazon's packages, so they are not listed. The shipped modules come from the `kernel-livepatch` packages named below, and the results that read them are the `results/s44/` re-scores (`results/s44/S26-KEEP-OVERWRITE.md`).
+- `results/s34/`: OpenAnolis 7.7 kernel hotfixes. The modules are those shipped in the `kernel-hotfix` packages named below; the reference objects are rebuilt from each package's source with gcc 4.8.5-44.0.1 as `preregistration/S34-shipped-anolis.md` states, and scored with `scoring/score_s34.py`. Both are listed.
 
 Every result file computed from these objects stays in `results/` (`result.json`, `build.log`, the `v14.json` reports under `keep/`, and the `results/s44/` re-scores).
 
-| Study | Package | Modules (`.ko`) | Reference objects (`.o`) |
+| Study | Package | Modules (`.ko`) stored in v1.2.0 | Reference objects (`.o`) |
 | --- | --- | --- | --- |
 | `s26` | `kernel-livepatch-6.1.112-124.190` | 2 | 2 |
 | `s26` | `kernel-livepatch-6.1.115-126.197` | 1 | 1 |
