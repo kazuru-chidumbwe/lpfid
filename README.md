@@ -78,6 +78,7 @@ The binding oracle's rules can be switched off one at a time with `LPFID_DISABLE
 | Immediate check on the constant mutants (Sections 5.6 and 7.5.1) | `results/s27/`, `oracle/s27_immcheck.py` |
 | Six-operator campaign re-scored with the census oracle | `results/s45/S45-S2-V21-RESCORE.md`, `results/s45/s2-v21.jsonl` |
 | Held-out draw and the classification of its nine misses (Section 7.5.2) | `results/s43/`, `preregistration/S43-heldout.md`, `oracle/blind-reloc-oracle-v2.0.py` |
+| Packages that ship no module, and the names published after the frame (Sections 6.10 and 7.4) | `results/s46/`, `preregistration/S46-post-frame.md` |
 | Census of the remaining Amazon Linux 2023 packages (Section 7.5.3) | `results/s44/`, `preregistration/S44-census.md`, `oracle/blind-reloc-oracle-v2.1.py`, `mutation/lpfid-mutate-v2.1.py` |
 
 ## Reproducing the builds
