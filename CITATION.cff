@@ -9,12 +9,9 @@ authors:
     email: kazuruuni@gmail.com
 license: MIT
 repository-code: "https://github.com/kazuru-chidumbwe/lpfid"
-version: "1.2.0"
-date-released: "2026-10-26"
+version: "1.3.0"
+date-released: "2026-10-29"
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.23657515
-    description: Zenodo version of record for release v1.2.0
   - type: doi
     value: 10.5281/zenodo.23408955
     description: Zenodo concept DOI (resolves to the latest version)
@@ -24,11 +21,11 @@ abstract: >-
   frozen versions are kept for the scores that used them. The archive also holds the immediate check, the fault
   operators, the selection and build scripts for a corpus of 150 CVE fixes on
   stable kernels, the loader, presence-test and generator-comparison runners,
-  and every run record behind the reported results, including the held-out draw and the census of Amazon Linux 2023
+  and every run record behind the reported results (kernel build products are listed by SHA-256 and rebuilt), including the held-out draw and the census of Amazon Linux 2023
   livepatch packages.
 keywords:
   - livepatch
   - test oracle
   - mutation analysis
   - Linux kernel
-url: "https://doi.org/10.5281/zenodo.23657515"
+url: "https://doi.org/10.5281/zenodo.23408955"

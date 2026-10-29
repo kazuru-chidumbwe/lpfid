@@ -1,0 +1,6 @@
+# Kernel build products are rebuilt, not stored (results/BUILD-PRODUCTS.md)
+*.o
+*.ko
+*.ko.unsigned
+__pycache__/
+*.pyc

@@ -2,32 +2,32 @@
 
 A livepatch module can load, report itself enabled and finish its transition while the fix it was built from is not in effect. LPFid checks a built module against an independent compile of the same fix and reports where the two disagree. It needs no knowledge of which fault, if any, is present. This repository holds the checks, the scripts that built and scored every module, and the result files behind the paper "Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux" (Kazuru).
 
-License: MIT, see [`LICENSE`](LICENSE).
+Code: MIT, see [`LICENSE`](LICENSE). Data in `results/`, `faults/` and `preregistration/`: CC BY 4.0, see [`LICENSE-DATA`](LICENSE-DATA).
 
 ## Try it
 
 ```bash
 git clone https://github.com/kazuru-chidumbwe/lpfid.git
 cd lpfid
-git checkout v1.2.0
+git checkout v1.3.0
 python3 -m pip install pyelftools capstone==5.0.7
 
 python3 oracle/blind-reloc-oracle-v2.1.py MODULE.ko REF.o [REF.o ...] \
     --vmlinux PIN/vmlinux --modules-dir PIN
 ```
 
-The oracle prints a JSON report and exits 0 when the module is consistent with the reference objects and 1 when it diverges. It reads x86-64 and AArch64 objects. Python 3.11 or later. `oracle/blind-reloc-oracle-v2.1.py` is the census oracle and `oracle/blind-reloc-oracle-v2.0.py` the held-out oracle. Oracle versions are file names, not release tags: release v1.1.0 added the held-out oracle v2.0, and release v1.2.0 the census oracle v2.1. Earlier versions stay in `oracle/` for the scores that used them.
+The oracle prints a JSON report and exits 0 when the module is consistent with the reference objects and 1 when it diverges. It reads x86-64 and AArch64 objects. Python 3.11 or later. `oracle/blind-reloc-oracle-v2.1.py` is the census oracle and `oracle/blind-reloc-oracle-v2.0.py` the held-out oracle. Oracle versions are file names, not release tags: release v1.1.0 added the held-out oracle v2.0, and release v1.2.0 the census oracle v2.1. Release v1.3.0 changes no check or result file; it moves the kernel build products out of the repository (`results/BUILD-PRODUCTS.md`). Earlier versions stay in `oracle/` for the scores that used them.
 
 ## How to cite
 
 ```text
 Seke Kazuru. LPFid: fidelity checks for Linux livepatch modules.
 https://github.com/kazuru-chidumbwe/lpfid
-Tag: v1.2.0
-DOI: https://doi.org/10.5281/zenodo.23657515
+Tag: v1.3.0
+DOI: https://doi.org/10.5281/zenodo.23408955
 ```
 
-This release is https://doi.org/10.5281/zenodo.23657515. The concept DOI https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the same metadata.
+The concept DOI https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the same metadata.
 
 ## The checks
 
@@ -53,7 +53,7 @@ The binding oracle's rules can be switched off one at a time with `LPFID_DISABLE
 | `presence/` | The patch presence test runs |
 | `faults/` | The codebook and coding of kpatch's defect history |
 | `figures/` | The scripts that draw the paper's figures |
-| `results/` | Every result file the paper reports (map below) |
+| `results/` | Every result file the paper reports (map below). Kernel build products are listed with their SHA-256 in `results/BUILD-PRODUCTS.md` and rebuilt rather than stored |
 | `preregistration/` | The plans, each committed before the runs it governs, with their addenda |
 
 `MANIFEST.sha256` lists the SHA-256 of every file.
@@ -65,9 +65,9 @@ The binding oracle's rules can be switched off one at a time with `LPFID_DISABLE
 | What the loader and livepatch core accept (Section 7.2) | `results/loader-s2-analysis.json`, `results/loader-fixtures-analysis.json`, `runtime/` |
 | The wrong `pwq_cache` binding from kpatch-build v0.9.10 (Section 7.3) | `results/case-43074.md`, `runtime/case-43074/` |
 | The klp-build string fault on Linux 6.19 (Section 7.3) | `results/generators/`, `results/klp-6.19/` |
-| Amazon Linux 2023 x86-64, design draw (Section 7.4) | `results/s44/bind-s26re.jsonl`, `results/s44/s26re_bind.py`, `results/s44/S26-KEEP-OVERWRITE.md`, `results/s26/` |
+| Amazon Linux 2023 x86-64, design draw (Section 7.4) | `results/s44/bind-s26re.jsonl`, `results/s44/s26re_bind.py`, `results/s44/S26-KEEP-OVERWRITE.md`, `results/s26/`, `results/BUILD-PRODUCTS.md` |
 | Amazon Linux 2023 AArch64, design draw (Section 7.4) | `results/s39-aarch64/` |
-| OpenAnolis 7.7 (Section 7.4) | `results/s34-patched-functions.json`, `results/s34/` |
+| OpenAnolis 7.7 (Section 7.4) | `results/s34-patched-functions.json`, `results/s34/`, `results/BUILD-PRODUCTS.md` |
 | openEuler hotpatches (Section 7.4) | `results/s40-openeuler/`, `results/s44/body-openeuler-x86.txt` |
 | Immediate check on shipped x86-64 modules (Section 7.4) | `results/s44/imm-x86.jsonl`, `results/s44/imm-s26.jsonl`, `results/s44/s44_imm.py`, `results/s44/_imm_tally.py` |
 | Byte comparison on shipped x86-64 modules (Section 7.4) | `results/s44/body-x86.jsonl`, `results/s44/body-s26.jsonl`, `results/s44/s44_body.py`, `results/s44/s26_body.py`, `results/s44/body-openeuler-x86.txt`, `results/s34/body-gcc44-functions.txt` |
