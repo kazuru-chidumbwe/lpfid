@@ -1,0 +1,14 @@
+== kpatch-patch-6_12_0-211_16_1-1-2.el10_2 ==
+kernel srpm kernel-6.12.0-211.16.1.el10_2.src.rpm  kver 6.12.0-211.16.1.el10_2
+klp target act_pedit: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/sched/act_pedit.ko.debug
+klp target ip6_tunnel: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/ipv6/ip6_tunnel.ko.debug
+== patch CVE-2026-43037.patch
+patching file net/ipv6/ip6_tunnel.c
+== patch CVE-2026-46243.patch
+patching file security/keys/key.c
+== patch CVE-2026-46331.patch
+patching file net/sched/act_pedit.c
+built net/ipv6/ip6_tunnel.o
+built net/sched/act_pedit.o
+built security/keys/key.o
+DONE 6_12_0-211_16_1-1-2 ok=1 objects=3

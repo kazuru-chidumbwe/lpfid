@@ -79,6 +79,7 @@ The binding oracle's rules can be switched off one at a time with `LPFID_DISABLE
 | Six-operator campaign re-scored with the census oracle | `results/s45/S45-S2-V21-RESCORE.md`, `results/s45/s2-v21.jsonl` |
 | Held-out draw and the classification of its nine misses (Section 7.5.2) | `results/s43/`, `preregistration/S43-heldout.md`, `oracle/blind-reloc-oracle-v2.0.py` |
 | Packages that ship no module, and the names published after the frame (Sections 6.10 and 7.4) | `results/s46/`, `preregistration/S46-post-frame.md` |
+| RHEL 10 modules built by klp-build: bindings, string references, positions, immediates, instruction bytes and injected faults (Sections 6.10 and 7.4); position sites tested in all shipped x86-64 modules (Section 7.4). Red Hat's packages may not be redistributed, so each module is identified by its sha256 in `releases/<release>/meta.json` | `results/s47/`, `preregistration/S47-shipped-rhel10.md` |
 | Census of the remaining Amazon Linux 2023 packages (Section 7.5.3) | `results/s44/`, `preregistration/S44-census.md`, `oracle/blind-reloc-oracle-v2.1.py`, `mutation/lpfid-mutate-v2.1.py` |
 
 ## Reproducing the builds

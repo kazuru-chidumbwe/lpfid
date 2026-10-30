@@ -1,0 +1,10 @@
+{
+ "release": "6_12_0-211_49_1-1-1",
+ "kernel": "6.12.0-211.49.1.el10_2",
+ "ok": true,
+ "patches": 1,
+ "objects": 1,
+ "ko_sha256": "881d6e88e4593856cec6826a54cecf1c1a008a644e5447c6233c7f98f4a4f50a",
+ "gcc": "gcc (GCC) 14.3.1 20251022 (Red Hat 14.3.1-4)",
+ "ko_comment": []
+}

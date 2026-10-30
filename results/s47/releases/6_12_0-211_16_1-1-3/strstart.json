@@ -1,0 +1,29 @@
+{
+ "module": "livepatch-6_12_0-211_16_1-1-3.ko",
+ "counts": {
+  "STRING_START": 42,
+  "MID_STRING": 0,
+  "SYMBOL_START": 1,
+  "DATA": 1
+ },
+ "non_string_start": [
+  {
+   "reloc_sec": ".rela.text",
+   "r_offset": 2026,
+   "type": 11,
+   "target": ".rodata",
+   "offset": 672,
+   "class": "DATA",
+   "text": null
+  },
+  {
+   "reloc_sec": ".rela.printk_index",
+   "r_offset": 0,
+   "type": 1,
+   "target": ".rodata",
+   "offset": 448,
+   "class": "SYMBOL_START",
+   "text": null
+  }
+ ]
+}

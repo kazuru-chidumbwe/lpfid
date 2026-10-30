@@ -1,0 +1,6 @@
+== kpatch-patch-6_12_0-211_49_1-1-1.el10_2 ==
+kernel srpm kernel-6.12.0-211.49.1.el10_2.src.rpm  kver 6.12.0-211.49.1.el10_2
+== patch CVE-2026-74581.patch
+patching file net/ipv6/fib6_rules.c
+built net/ipv6/fib6_rules.o
+DONE 6_12_0-211_49_1-1-1 ok=1 objects=1

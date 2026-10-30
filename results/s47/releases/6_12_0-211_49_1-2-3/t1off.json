@@ -1,0 +1,228 @@
+{
+ "overall_verdict": "DIVERGENT",
+ "sympos_verdict": "CONSISTENT",
+ "sympos_findings": [],
+ "sympos_checked": 15,
+ "module_compilers": [],
+ "reference_compilers": [
+  "GCC: (GNU) 14.3.1 20251022 (Red Hat 14.3.1-4)"
+ ],
+ "multiset_verdict": "DIVERGENT",
+ "sequence_verdict": "DIVERGENT",
+ "module": "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ko/livepatch-6_12_0-211_49_1-2-3.ko",
+ "references": [
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/br_multicast.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv4/sysctl_net_ipv4.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/ah6.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/fib6_rules.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/packet/af_packet.o"
+ ],
+ "functions_compared": 18,
+ "compared_functions": [
+  "__pfx_ebt_snat_tg",
+  "__pfx_ipv6_clear_mutable_options",
+  "__pfx_ipv6_rearrange_rthdr",
+  "__pfx_pppoe_sendmsg",
+  "br_multicast_leave_group",
+  "ebt_snat_tg",
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net",
+  "ipv6_clear_mutable_options",
+  "ipv6_clear_mutable_options.cold",
+  "ipv6_rearrange_rthdr",
+  "packet_sendmsg_spkt",
+  "packet_snd",
+  "pppoe_sendmsg",
+  "tpacket_fill_skb",
+  "tpacket_fill_skb.cold",
+  "tpacket_snd",
+  "tpacket_snd.cold"
+ ],
+ "compared_keys": [
+  "__pfx_ebt_snat_tg",
+  "__pfx_ipv6_clear_mutable_options",
+  "__pfx_ipv6_rearrange_rthdr",
+  "__pfx_pppoe_sendmsg",
+  "br_multicast_leave_group",
+  "ebt_snat_tg",
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net",
+  "ipv6_clear_mutable_options",
+  "ipv6_clear_mutable_options.cold",
+  "ipv6_rearrange_rthdr",
+  "packet_sendmsg_spkt",
+  "packet_snd",
+  "pppoe_sendmsg",
+  "tpacket_fill_skb",
+  "tpacket_fill_skb.cold",
+  "tpacket_snd",
+  "tpacket_snd.cold"
+ ],
+ "oracle_version": "2.1",
+ "mdup_pairings": [],
+ "clone_map": {},
+ "toolchain_inconclusive_functions": [
+  "__pfx_ebt_snat_tg",
+  "__pfx_ipv6_clear_mutable_options",
+  "__pfx_ipv6_rearrange_rthdr",
+  "__pfx_pppoe_sendmsg",
+  "br_multicast_leave_group",
+  "ebt_snat_tg",
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net",
+  "ipv6_clear_mutable_options",
+  "ipv6_clear_mutable_options.cold",
+  "ipv6_rearrange_rthdr",
+  "packet_sendmsg_spkt",
+  "packet_snd",
+  "pppoe_sendmsg",
+  "tpacket_fill_skb",
+  "tpacket_fill_skb.cold",
+  "tpacket_snd",
+  "tpacket_snd.cold"
+ ],
+ "n1c_active": true,
+ "n1c_fallbacks": 0,
+ "arch": "x86-64",
+ "unknown_reloc_types": false,
+ "rc_pairs": 7,
+ "rf_pairs": 0,
+ "rs_excluded": 2,
+ "scaffolding_divergences": [
+  {
+   "function": "cleanup_module",
+   "n_mod": 7,
+   "n_ref": 2,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    "32S:__start_klp_objects",
+    "32S:__stop_klp_objects",
+    "PC32:patch",
+    "PC32:patch",
+    "PLT32:kfree",
+    "PLT32:kfree",
+    "PLT32:kfree"
+   ],
+   "only_in_reference": [
+    "32S:ebt_snat_tg_reg",
+    "PLT32:xt_unregister_target"
+   ]
+  },
+  {
+   "function": "init_module",
+   "n_mod": 25,
+   "n_ref": 3,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    "32S:__start_klp_objects",
+    "32S:__start_klp_objects",
+    "32S:__start_klp_objects",
+    "32S:__stop_klp_objects",
+    "32S:__this_module",
+    "32S:sec:.rodata",
+    "32S:sec:.rodata+0x38",
+    "32S:sec:.rodata+0xd8",
+    "PC32:__already_done.N#cd3a9b1fd7a5",
+    "PC32:__already_done.N#cd3a9b1fd7a5",
+    "PC32:clone:kzalloc_noprof.constprop.0",
+    "PC32:clone:kzalloc_noprof.constprop.0",
+    "PC32:clone:kzalloc_noprof.constprop.0",
+    "PC32:patch",
+    "PC32:patch",
+    "PC32:patch",
+    "PLT32:__fortify_panic",
+    "PLT32:__warn_printk",
+    "PLT32:__x86_return_thunk",
+    "PLT32:_printk",
+    "PLT32:kfree",
+    "PLT32:kfree",
+    "PLT32:kfree",
+    "PLT32:klp_enable_patch"
+   ],
+   "only_in_reference": [
+    "32S:ebt_snat_tg_reg",
+    "PLT32:xt_register_target"
+   ]
+  }
+ ],
+ "dup_pairings": [
+  {
+   "function": "__pfx_cleanup_module",
+   "candidates": [
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/ah6.o"
+   ],
+   "chosen": "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o"
+  },
+  {
+   "function": "__pfx_init_module",
+   "candidates": [
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/ah6.o"
+   ],
+   "chosen": "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o"
+  },
+  {
+   "function": "cleanup_module",
+   "candidates": [
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/ah6.o"
+   ],
+   "chosen": "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o"
+  },
+  {
+   "function": "init_module",
+   "candidates": [
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/drivers/net/ppp/pppoe.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o",
+    "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/ipv6/ah6.o"
+   ],
+   "chosen": "/home/test/s47/work/score/6_12_0-211_49_1-2-3/ref/6_12_0-211_49_1-2-3/net/bridge/netfilter/ebt_snat.o"
+  }
+ ],
+ "n4_active": true,
+ "n4_fallbacks": 0,
+ "functions_in_module_not_in_reference": [
+  "__pfx_br_multicast_leave_group",
+  "__pfx_fib6_rule_suppress",
+  "__pfx_ipv4_sysctl_exit_net",
+  "__pfx_kzalloc_noprof.constprop.0",
+  "__pfx_livepatch_mod_exit",
+  "__pfx_livepatch_mod_init",
+  "__pfx_packet_sendmsg_spkt",
+  "__pfx_packet_snd",
+  "__pfx_tpacket_fill_skb",
+  "__pfx_tpacket_snd",
+  "kzalloc_noprof.constprop.0",
+  "livepatch_mod_exit",
+  "livepatch_mod_init"
+ ],
+ "divergent_functions": [
+  {
+   "function": "ipv6_clear_mutable_options",
+   "n_mod": 11,
+   "n_ref": 11,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    "32S:descriptor.N#ad217eee2bc6",
+    "32S:sec:.rodata+0x30e",
+    "32S:sec:.rodata+0x312",
+    "32S:sec:.rodata+0x317"
+   ],
+   "only_in_reference": [
+    "32S:descriptor.N#2ef57420dbe0",
+    "32S:str:\"IPv6: overrun %sopts\n\"",
+    "32S:str:\"dest\"",
+    "32S:str:\"hop\""
+   ]
+  }
+ ]
+}

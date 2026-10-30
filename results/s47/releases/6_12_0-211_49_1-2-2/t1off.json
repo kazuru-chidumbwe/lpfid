@@ -1,0 +1,59 @@
+{
+ "overall_verdict": "CONSISTENT",
+ "sympos_verdict": "NOT_APPLICABLE",
+ "sympos_findings": [],
+ "sympos_checked": 0,
+ "module_compilers": [],
+ "reference_compilers": [
+  "GCC: (GNU) 14.3.1 20251022 (Red Hat 14.3.1-4)"
+ ],
+ "multiset_verdict": "CONSISTENT",
+ "sequence_verdict": "CONSISTENT",
+ "module": "/home/test/s47/work/score/6_12_0-211_49_1-2-2/ko/livepatch-6_12_0-211_49_1-2-2.ko",
+ "references": [
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-2/ref/6_12_0-211_49_1-2-2/net/ipv4/sysctl_net_ipv4.o",
+  "/home/test/s47/work/score/6_12_0-211_49_1-2-2/ref/6_12_0-211_49_1-2-2/net/ipv6/fib6_rules.o"
+ ],
+ "functions_compared": 2,
+ "compared_functions": [
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net"
+ ],
+ "compared_keys": [
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net"
+ ],
+ "oracle_version": "2.1",
+ "mdup_pairings": [],
+ "clone_map": {},
+ "toolchain_inconclusive_functions": [
+  "fib6_rule_suppress",
+  "ipv4_sysctl_exit_net"
+ ],
+ "n1c_active": true,
+ "n1c_fallbacks": 0,
+ "arch": "x86-64",
+ "unknown_reloc_types": false,
+ "rc_pairs": 0,
+ "rf_pairs": 0,
+ "rs_excluded": 0,
+ "scaffolding_divergences": [],
+ "dup_pairings": [],
+ "n4_active": true,
+ "n4_fallbacks": 0,
+ "functions_in_module_not_in_reference": [
+  "__pfx_cleanup_module",
+  "__pfx_fib6_rule_suppress",
+  "__pfx_init_module",
+  "__pfx_ipv4_sysctl_exit_net",
+  "__pfx_kzalloc_noprof.constprop.0",
+  "__pfx_livepatch_mod_exit",
+  "__pfx_livepatch_mod_init",
+  "cleanup_module",
+  "init_module",
+  "kzalloc_noprof.constprop.0",
+  "livepatch_mod_exit",
+  "livepatch_mod_init"
+ ],
+ "divergent_functions": []
+}

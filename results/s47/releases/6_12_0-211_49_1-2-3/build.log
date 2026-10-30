@@ -1,0 +1,27 @@
+== kpatch-patch-6_12_0-211_49_1-2-3.el10_2 ==
+cpio: kernel-6.12.0-211.49.1.el10_2.src.rpm not created: newer or same age version exists
+kernel srpm kernel-6.12.0-211.49.1.el10_2.src.rpm  kver 6.12.0-211.49.1.el10_2
+== prepare kernel tree 6.12.0-211.49.1.el10_2 ==
+klp target bridge: /usr/lib/debug/lib/modules/6.12.0-211.49.1.el10_2.x86_64/kernel/net/bridge/bridge.ko.debug
+== patch CVE-2026-74581.patch
+patching file net/ipv6/fib6_rules.c
+== patch CVE-2026-64002.patch
+patching file net/ipv4/sysctl_net_ipv4.c
+== patch CVE-2026-53266.patch
+patching file net/bridge/netfilter/ebt_snat.c
+== patch CVE-2026-68121.patch
+patching file drivers/net/ppp/pppoe.c
+== patch CVE-2026-74480.patch
+patching file net/bridge/br_multicast.c
+== patch CVE-2026-74582.patch
+patching file net/packet/af_packet.c
+== patch CVE-2026-80844.patch
+patching file net/ipv6/ah6.c
+built drivers/net/ppp/pppoe.o
+built net/bridge/br_multicast.o
+built net/bridge/netfilter/ebt_snat.o
+built net/ipv4/sysctl_net_ipv4.o
+built net/ipv6/ah6.o
+built net/ipv6/fib6_rules.o
+built net/packet/af_packet.o
+DONE 6_12_0-211_49_1-2-3 ok=1 objects=7

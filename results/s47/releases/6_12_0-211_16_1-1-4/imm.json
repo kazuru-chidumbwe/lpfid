@@ -1,0 +1,102 @@
+{
+ "module": "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ko/livepatch-6_12_0-211_16_1-1-4.ko",
+ "references": [
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/arch/x86/kvm/mmu/mmu.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/drivers/net/bonding/bond_main.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/fs/eventpoll.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/fs/file_table.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/net/ipv4/ip_output.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/net/ipv6/ip6_output.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/net/ipv6/ip6_tunnel.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/net/sched/act_pedit.o",
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-4/ref/6_12_0-211_16_1-1-4/security/keys/key.o"
+ ],
+ "module_compilers": [],
+ "reference_compilers": [
+  "GCC: (GNU) 14.3.1 20251022 (Red Hat 14.3.1-4)"
+ ],
+ "multiset_verdict": "DIVERGENT",
+ "sequence_verdict": "DIVERGENT",
+ "functions_compared": 35,
+ "functions_in_module_not_in_reference": [
+  "__pfx___fput",
+  "__pfx___ip6_append_data.isra.0",
+  "__pfx___ip_append_data",
+  "__pfx___link_shadow_page.isra.0",
+  "__pfx_bond_xmit_broadcast",
+  "__pfx_direct_map",
+  "__pfx_do_epoll_ctl",
+  "__pfx_ep_clear_and_put",
+  "__pfx_ep_insert",
+  "__pfx_ep_remove",
+  "__pfx_ep_remove_epi.isra.0",
+  "__pfx_ep_remove_file.isra.0",
+  "__pfx_ept_fetch",
+  "__pfx_eventpoll_release_file",
+  "__pfx_key_alloc",
+  "__pfx_kvm_mmu_get_child_sp",
+  "__pfx_kvm_shadow_mmu_try_split_huge_pages",
+  "__pfx_kzalloc_noprof.constprop.0",
+  "__pfx_livepatch_mod_exit",
+  "__pfx_livepatch_mod_init",
+  "__pfx_paging32_fetch",
+  "__pfx_paging64_fetch",
+  "kzalloc_noprof.constprop.0",
+  "livepatch_mod_exit",
+  "livepatch_mod_init"
+ ],
+ "undecoded_functions": [],
+ "divergent_functions": [
+  {
+   "function": "cleanup_module",
+   "n_mod": 2,
+   "n_ref": 0,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    6,
+    168
+   ],
+   "only_in_reference": []
+  },
+  {
+   "function": "init_module",
+   "n_mod": 31,
+   "n_ref": 2,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    0,
+    1,
+    1,
+    6,
+    6,
+    16,
+    16,
+    16,
+    16,
+    16,
+    17,
+    24,
+    39,
+    39,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    152,
+    152,
+    168,
+    168,
+    200,
+    3264,
+    3264,
+    3264,
+    4294967284
+   ],
+   "only_in_reference": []
+  }
+ ]
+}

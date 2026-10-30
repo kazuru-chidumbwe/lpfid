@@ -1,0 +1,87 @@
+{
+ "module": "/home/test/s47/work/score/6_12_0-211_16_1-1-1/ko/livepatch-6_12_0-211_16_1-1-1.ko",
+ "references": [
+  "/home/test/s47/work/score/6_12_0-211_16_1-1-1/ref/6_12_0-211_16_1-1-1/net/ipv6/ip6_tunnel.o"
+ ],
+ "module_compilers": [],
+ "reference_compilers": [
+  "GCC: (GNU) 14.3.1 20251022 (Red Hat 14.3.1-4)"
+ ],
+ "multiset_verdict": "DIVERGENT",
+ "sequence_verdict": "DIVERGENT",
+ "functions_compared": 10,
+ "functions_in_module_not_in_reference": [
+  "__pfx_kzalloc_noprof.constprop.0",
+  "__pfx_livepatch_mod_exit",
+  "__pfx_livepatch_mod_init",
+  "kzalloc_noprof.constprop.0",
+  "livepatch_mod_exit",
+  "livepatch_mod_init"
+ ],
+ "undecoded_functions": [],
+ "divergent_functions": [
+  {
+   "function": "cleanup_module",
+   "n_mod": 2,
+   "n_ref": 3,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    6,
+    168
+   ],
+   "only_in_reference": [
+    2,
+    10,
+    28
+   ]
+  },
+  {
+   "function": "init_module",
+   "n_mod": 31,
+   "n_ref": 7,
+   "multiset_equal": false,
+   "sequence_equal": false,
+   "only_in_module": [
+    0,
+    1,
+    1,
+    6,
+    6,
+    16,
+    16,
+    16,
+    16,
+    16,
+    17,
+    24,
+    39,
+    39,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    152,
+    152,
+    168,
+    168,
+    200,
+    3264,
+    3264,
+    3264,
+    4294967274,
+    4294967284
+   ],
+   "only_in_reference": [
+    2,
+    2,
+    10,
+    28,
+    28,
+    4294967201
+   ]
+  }
+ ]
+}

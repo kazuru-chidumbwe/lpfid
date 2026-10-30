@@ -1,0 +1,115 @@
+== kpatch-patch-6_12_0-211_16_1-2-10.el10_2 ==
+cpio: kernel-6.12.0-211.16.1.el10_2.src.rpm not created: newer or same age version exists
+kernel srpm kernel-6.12.0-211.16.1.el10_2.src.rpm  kver 6.12.0-211.16.1.el10_2
+klp target act_pedit: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/sched/act_pedit.ko.debug
+klp target bonding: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/net/bonding/bonding.ko.debug
+klp target ib_core: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/infiniband/core/ib_core.ko.debug
+klp target ip6_tunnel: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/ipv6/ip6_tunnel.ko.debug
+klp target kvm: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/arch/x86/kvm/kvm.ko.debug
+klp target mana: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/net/ethernet/microsoft/mana/mana.ko.debug
+klp target mana_ib: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/infiniband/hw/mana/mana_ib.ko.debug
+klp target mlx5_ib: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/infiniband/hw/mlx5/mlx5_ib.ko.debug
+klp target nf_flow_table: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/netfilter/nf_flow_table.ko.debug
+klp target nf_tables: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/netfilter/nf_tables.ko.debug
+klp target openvswitch: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/openvswitch/openvswitch.ko.debug
+klp target rxrpc: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/partner/net/rxrpc/rxrpc.ko.debug
+klp target sctp: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/sctp/sctp.ko.debug
+klp target vmw_pvrdma: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/infiniband/hw/vmw_pvrdma/vmw_pvrdma.ko.debug
+klp target xfs: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/fs/xfs/xfs.ko.debug
+== patch CVE-2026-43037.patch
+patching file net/ipv6/ip6_tunnel.c
+== patch CVE-2026-46243.patch
+patching file security/keys/key.c
+== patch CVE-2026-46331.patch
+patching file net/sched/act_pedit.c
+== patch CVE-2026-31419.patch
+patching file drivers/net/bonding/bond_main.c
+== patch CVE-2026-46242.patch
+patching file fs/eventpoll.c
+patching file fs/file_table.c
+== patch CVE-2026-53359.patch
+patching file arch/x86/kvm/mmu/mmu.c
+== patch CVE-2026-53362.patch
+patching file net/ipv4/ip_output.c
+patching file net/ipv6/ip6_output.c
+== patch RHEL-193958.patch
+patching file fs/xfs/xfs_reflink.c
+== patch CVE-2026-31641.patch
+patching file net/rxrpc/key.c
+== patch CVE-2026-43038.patch
+patching file net/ipv6/icmp.c
+== patch CVE-2026-43329.patch
+patching file net/netfilter/nf_flow_table_offload.c
+== patch CVE-2026-46244.patch
+patching file net/netfilter/nft_inner.c
+== patch CVE-2026-64530.patch
+patching file net/sched/cls_api.c
+== patch CVE-2026-43499.patch
+patching file kernel/futex/requeue.c
+patching file kernel/locking/rtmutex.c
+patching file kernel/locking/rtmutex_api.c
+patching file kernel/locking/rtmutex_common.h
+== patch CVE-2026-46116.patch
+patching file net/xfrm/xfrm_state.c
+== patch CVE-2026-46227.patch
+patching file net/sctp/socket.c
+== patch CVE-2026-64531.patch
+patching file net/openvswitch/flow_netlink.c
+== patch CVE-2026-53264.patch
+patching file net/sched/act_api.c
+== patch CVE-2026-52973.patch
+patching file kernel/fork.c
+== patch CVE-2026-46323.patch
+patching file net/core/gro.c
+== patch CVE-2026-43114.patch
+patching file net/netfilter/nft_set_pipapo_avx2.c
+== patch CVE-2026-43112.patch
+patching file fs/smb/client/fs_context.c
+== patch CVE-2026-74581.patch
+patching file net/ipv6/fib6_rules.c
+== patch CVE-2026-46189.patch
+patching file drivers/infiniband/hw/vmw_pvrdma/pvrdma_verbs.c
+== patch CVE-2026-46145.patch
+patching file drivers/infiniband/hw/mana/qp.c
+== patch CVE-2026-46176.patch
+patching file drivers/infiniband/hw/mlx5/main.c
+== patch CVE-2026-64002.patch
+patching file net/ipv4/sysctl_net_ipv4.c
+included kernel/locking/rtmutex.c -> kernel/locking/rtmutex_api.o
+included kernel/locking/rtmutex.c -> kernel/locking/rwsem.o
+included kernel/locking/rtmutex.c -> kernel/locking/spinlock_rt.o
+included kernel/locking/rtmutex.c -> kernel/locking/ww_rt_mutex.o
+built arch/x86/kvm/mmu/mmu.o
+built drivers/infiniband/hw/mana/qp.o
+built drivers/infiniband/hw/mlx5/main.o
+built drivers/infiniband/hw/vmw_pvrdma/pvrdma_verbs.o
+built drivers/net/bonding/bond_main.o
+built fs/eventpoll.o
+built fs/file_table.o
+built fs/smb/client/fs_context.o
+built fs/xfs/xfs_reflink.o
+built kernel/fork.o
+built kernel/futex/requeue.o
+built kernel/locking/rtmutex_api.o (includes kernel/locking/rtmutex.c)
+built kernel/locking/rwsem.o (includes kernel/locking/rtmutex.c)
+not in config: kernel/locking/spinlock_rt.o
+not in config: kernel/locking/ww_rt_mutex.o
+built net/core/gro.o
+built net/ipv4/ip_output.o
+built net/ipv4/sysctl_net_ipv4.o
+built net/ipv6/fib6_rules.o
+built net/ipv6/icmp.o
+built net/ipv6/ip6_output.o
+built net/ipv6/ip6_tunnel.o
+built net/netfilter/nf_flow_table_offload.o
+built net/netfilter/nft_inner.o
+built net/netfilter/nft_set_pipapo_avx2.o
+built net/openvswitch/flow_netlink.o
+built net/rxrpc/key.o
+built net/sched/act_api.o
+built net/sched/act_pedit.o
+built net/sched/cls_api.o
+built net/sctp/socket.o
+built net/xfrm/xfrm_state.o
+built security/keys/key.o
+DONE 6_12_0-211_16_1-2-10 ok=1 objects=33

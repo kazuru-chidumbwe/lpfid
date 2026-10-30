@@ -1,0 +1,36 @@
+== kpatch-patch-6_12_0-211_16_1-1-5.el10_2 ==
+kernel srpm kernel-6.12.0-211.16.1.el10_2.src.rpm  kver 6.12.0-211.16.1.el10_2
+klp target act_pedit: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/sched/act_pedit.ko.debug
+klp target bonding: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/drivers/net/bonding/bonding.ko.debug
+klp target ip6_tunnel: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/net/ipv6/ip6_tunnel.ko.debug
+klp target kvm: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/arch/x86/kvm/kvm.ko.debug
+klp target xfs: /usr/lib/debug/lib/modules/6.12.0-211.16.1.el10_2.x86_64/kernel/fs/xfs/xfs.ko.debug
+== patch CVE-2026-43037.patch
+patching file net/ipv6/ip6_tunnel.c
+== patch CVE-2026-46243.patch
+patching file security/keys/key.c
+== patch CVE-2026-46331.patch
+patching file net/sched/act_pedit.c
+== patch CVE-2026-31419.patch
+patching file drivers/net/bonding/bond_main.c
+== patch CVE-2026-46242.patch
+patching file fs/eventpoll.c
+patching file fs/file_table.c
+== patch CVE-2026-53359.patch
+patching file arch/x86/kvm/mmu/mmu.c
+== patch CVE-2026-53362.patch
+patching file net/ipv4/ip_output.c
+patching file net/ipv6/ip6_output.c
+== patch RHEL-193958.patch
+patching file fs/xfs/xfs_reflink.c
+built arch/x86/kvm/mmu/mmu.o
+built drivers/net/bonding/bond_main.o
+built fs/eventpoll.o
+built fs/file_table.o
+built fs/xfs/xfs_reflink.o
+built net/ipv4/ip_output.o
+built net/ipv6/ip6_output.o
+built net/ipv6/ip6_tunnel.o
+built net/sched/act_pedit.o
+built security/keys/key.o
+DONE 6_12_0-211_16_1-1-5 ok=1 objects=10

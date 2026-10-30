@@ -1,0 +1,7 @@
+9  mana_ib_cfg_vport_steering
+3  mana_ib_gd_modify_qp.isra.0
+8 tracepoint direct_map
+8 tracepoint ept_fetch
+8 tracepoint kvm_shadow_mmu_try_split_huge_pages
+8 tracepoint paging32_fetch
+8 tracepoint paging64_fetch
