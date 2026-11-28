@@ -10,22 +10,27 @@ authors:
 license: MIT
 repository-code: "https://github.com/kazuru-chidumbwe/lpfid"
 version: "1.3.0"
-date-released: "2026-10-29"
+date-released: "2026-11-29"
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24630493
+    description: Zenodo DOI of version 1.3.0
   - type: doi
     value: 10.5281/zenodo.23408955
     description: Zenodo concept DOI (resolves to the latest version)
 abstract: >-
-  Blind reference-differential binding oracle for Linux livepatch modules.
-  Version v2.1 is the census oracle and v2.0 the held-out oracle. Earlier
-  frozen versions are kept for the scores that used them. The archive also holds the immediate check, the fault
-  operators, the selection and build scripts for a corpus of 150 CVE fixes on
-  stable kernels, the loader, presence-test and generator-comparison runners,
-  and every run record behind the reported results (kernel build products are listed by SHA-256 and rebuilt), including the held-out draw and the census of Amazon Linux 2023
-  livepatch packages.
+  Checks that compare a Linux livepatch module with an independent compile of
+  the same fix: the scope check, the binding check with its position check,
+  the stale-binding check, the immediate check and the byte comparison. The
+  archive also holds the fault operators, the selection and build scripts,
+  the loader, presence-test and generator-comparison runners, and the result
+  files behind the paper "Loaded but Not Fixed: An Empirical Study of
+  Livepatch Fidelity in Linux" (kernel build products are listed by SHA-256
+  and rebuilt).
 keywords:
   - livepatch
   - test oracle
+  - live patching
   - mutation analysis
   - Linux kernel
 url: "https://doi.org/10.5281/zenodo.23408955"

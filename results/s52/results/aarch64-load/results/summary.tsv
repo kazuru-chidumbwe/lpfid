@@ -1,0 +1,9 @@
+module	insmod_rc	state_before	state_after	verdict
+ACC-1-1	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+ACC-1-2	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+ACC-1-3	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+ACC-1-4	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+ACC-1-5	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+ACC-1-6	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+plan1	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED
+plan2	0	enabled=0 transition=none	enabled=1 transition=none waited=0	LOADED_ENABLED

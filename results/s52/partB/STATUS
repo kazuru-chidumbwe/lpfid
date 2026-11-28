@@ -1,0 +1,11 @@
+[2026-11-17T12:51:57Z] c1: scorer e3b82dae3b11bda1, scope_diff_s49 083b760614cbb852, recipe 2fa8a08ca3157df5
+[2026-11-17T12:52:23Z] c1: base image tar c0c4a0bf93a30b98
+[2026-11-17T13:11:29Z] c1: image: aarch64 gcc (GCC) 10.3.1 
+[2026-11-17T13:11:29Z] c1: start: 3 units (ACC-1-6 control first)
+[2026-11-17T13:11:30Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6.aarch64 build in s49-openeuler-22.03-lts-sp4-osgcc-arm64
+[2026-11-17T14:30:34Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6.aarch64:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T14:30:34Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3.aarch64 build in s49-openeuler-22.03-lts-sp4-osgcc-arm64
+[2026-11-17T14:56:09Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3.aarch64:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T14:56:09Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 build in s49-openeuler-22.03-lts-sp4-osgcc-arm64
+[2026-11-17T15:25:01Z] c1: kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T15:25:01Z] c1: c1 DONE

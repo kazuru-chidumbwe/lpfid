@@ -1,0 +1,21 @@
+[2026-11-17T12:48:24Z] kernel rpm 2037e7c2d90a3f6e3addef369acec048be9f51c692848752774f275db01c402c  kernel-5.10.0-216.0.0.115.oe2203sp4.aarch64.rpm
+[2026-11-17T12:48:26Z] vmlinuz ac078fe1e66ac670 gzip compressed data, was "vmlinuz-5.10.0-216.0.0.115.oe2203sp4.aarch64.unzip", 
+[2026-11-17T12:48:32Z] busybox ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV)
+[2026-11-17T12:48:33Z] initramfs fa21a97492719585, init 795d33bf8168653a
+[2026-11-17T12:48:33Z] ACC-1-1 boot
+[2026-11-17T12:48:53Z] ACC-1-1: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:48:53Z] ACC-1-2 boot
+[2026-11-17T12:49:20Z] ACC-1-2: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:49:20Z] ACC-1-3 boot
+[2026-11-17T12:49:50Z] ACC-1-3: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:49:50Z] ACC-1-4 boot
+[2026-11-17T12:50:20Z] ACC-1-4: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:50:20Z] ACC-1-5 boot
+[2026-11-17T12:50:49Z] ACC-1-5: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:50:49Z] ACC-1-6 boot
+[2026-11-17T12:51:23Z] ACC-1-6: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:51:23Z] plan1 boot
+[2026-11-17T12:51:40Z] plan1: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:51:40Z] plan2 boot
+[2026-11-17T12:51:57Z] plan2: LOADED_ENABLED (enabled=1 transition=none waited=0)
+[2026-11-17T12:51:57Z] S52AA DONE

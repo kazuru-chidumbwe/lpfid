@@ -1,0 +1,23 @@
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-36899.0001", "ko": "livepatch-CVE-2024-36899-0001.ko", "verdict": "NO_MODULE"}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-47701.0001", "ko": "livepatch-CVE-2024-47701-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-47742.0001", "ko": "livepatch-CVE-2024-47742-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49854.0001", "ko": "livepatch-CVE-2024-49854-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49855.0001", "ko": "livepatch-CVE-2024-49855-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49860.0001", "ko": "livepatch-CVE-2024-49860-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49936.0001", "ko": "livepatch-CVE-2024-49936-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49960.0001", "ko": "livepatch-CVE-2024-49960-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49983.0001", "ko": "livepatch-CVE-2024-49983-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-49996.0001", "ko": "livepatch-CVE-2024-49996-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50055.0001", "ko": "livepatch-CVE-2024-50055-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50083.0001", "ko": "livepatch-CVE-2024-50083-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50088.0001", "ko": "livepatch-CVE-2024-50088-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50121.0001", "ko": "livepatch-CVE-2024-50121-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50143.0001", "ko": "livepatch-CVE-2024-50143-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50151.0001", "ko": "livepatch-CVE-2024-50151-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50155.0001", "ko": "livepatch-CVE-2024-50155-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50186.0001", "ko": "livepatch-CVE-2024-50186-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50242.0001", "ko": "livepatch-CVE-2024-50242-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50246.0001", "ko": "livepatch-CVE-2024-50246-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50247.0001", "ko": "livepatch-CVE-2024-50247-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50257.0001", "ko": "livepatch-CVE-2024-50257-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}
+{"pkg": "kernel-livepatch-6.1.112-124.190", "unit": "CVE-2024-50262.0001", "ko": "livepatch-CVE-2024-50262-0001.ko", "verdict": "REFBUILD_FAIL", "why": ["L_PATCH_FAIL"]}

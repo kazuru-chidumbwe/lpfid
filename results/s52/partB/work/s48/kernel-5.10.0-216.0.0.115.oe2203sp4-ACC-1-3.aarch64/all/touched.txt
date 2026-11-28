@@ -1,0 +1,3 @@
+drivers/base/firmware_loader/main.o
+kernel/padata.o
+net/ipv4/tcp_output.o

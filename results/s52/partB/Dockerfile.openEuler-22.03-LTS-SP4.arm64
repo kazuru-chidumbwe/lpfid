@@ -1,0 +1,2 @@
+FROM openeuler-22.03-lts-sp4-arm64:latest
+RUN dnf install -y --setopt=strict=0 make flex bison bc elfutils-libelf-devel openssl-devel rpm-build patchutils tar cpio xz findutils gawk perl hostname dwarves; dnf install -y --allowerasing gcc; dnf clean all

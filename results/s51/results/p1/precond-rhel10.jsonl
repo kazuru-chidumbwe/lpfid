@@ -1,0 +1,12 @@
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-1", "verdict": "NO_CLONE", "changed_functions": 1, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-2", "verdict": "NO_CLONE", "changed_functions": 4, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-3", "verdict": "NO_CLONE", "changed_functions": 5, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-4", "verdict": "NO_CLONE", "changed_functions": 18, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-5", "verdict": "NO_CLONE", "changed_functions": 20, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-6", "verdict": "NO_CLONE", "changed_functions": 33, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-7", "verdict": "NO_CLONE", "changed_functions": 42, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-8", "verdict": "NO_CLONE", "changed_functions": 54, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_16_1-1-9", "verdict": "NO_CLONE", "changed_functions": 58, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_49_1-1-1", "verdict": "NO_CLONE", "changed_functions": 1, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_49_1-2-2", "verdict": "NO_CLONE", "changed_functions": 2, "clones": [], "unpaired": []}
+{"corpus": "rhel10", "unit": "6_12_0-211_49_1-2-3", "verdict": "NO_CLONE", "changed_functions": 11, "clones": [], "unpaired": []}

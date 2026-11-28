@@ -1,0 +1,59 @@
+releases with reference objects: 56; units: 704
+150600.21: objects 71; {'EQUAL': 3631, 'AMBIGUOUS': 47, 'DIFFER': 11}
+150600.23.7: objects 56; {'EQUAL': 2957, 'DIFFER': 10, 'AMBIGUOUS': 44}
+150600.23.14: objects 56; {'EQUAL': 2783, 'DIFFER': 10, 'AMBIGUOUS': 41}
+150600.23.17: objects 93; {'EQUAL': 4542, 'DIFFER': 20, 'AMBIGUOUS': 85}
+150600.23.22: objects 106; {'EQUAL': 5447, 'DIFFER': 25, 'AMBIGUOUS': 120}
+150600.23.25: objects 108; {'EQUAL': 5533, 'AMBIGUOUS': 122, 'DIFFER': 25}
+150600.23.30: objects 99; {'EQUAL': 4747, 'AMBIGUOUS': 83, 'DIFFER': 26}
+150600.23.33: objects 92; {'EQUAL': 4011, 'AMBIGUOUS': 80, 'DIFFER': 24}
+150600.23.38: objects 85; {'EQUAL': 3895, 'AMBIGUOUS': 72, 'DIFFER': 23}
+150600.23.42: objects 128; {'EQUAL': 5120, 'AMBIGUOUS': 84, 'DIFFER': 26}
+150600.23.47: objects 134; {'EQUAL': 4703, 'AMBIGUOUS': 103, 'DIFFER': 22}
+150600.23.50: objects 120; {'EQUAL': 4779, 'AMBIGUOUS': 99, 'DIFFER': 26}
+150600.23.53: objects 139; {'EQUAL': 5606, 'DIFFER': 29, 'AMBIGUOUS': 114}
+150600.23.60: objects 147; {'EQUAL': 6367, 'DIFFER': 31, 'AMBIGUOUS': 121}
+150600.23.65: objects 139; {'EQUAL': 6126, 'AMBIGUOUS': 120, 'DIFFER': 30}
+150600.23.70: objects 163; {'EQUAL': 7035, 'AMBIGUOUS': 134, 'DIFFER': 28}
+150600.23.73: objects 170; {'EQUAL': 7230, 'AMBIGUOUS': 143, 'DIFFER': 30}
+150600.23.78: objects 167; {'EQUAL': 7088, 'AMBIGUOUS': 141, 'DIFFER': 30}
+150600.23.81: objects 159; {'EQUAL': 6602, 'AMBIGUOUS': 139, 'DIFFER': 27}
+150600.23.84: no kernel-default package in the harvested repository lists
+150600.23.87: no kernel-default package in the harvested repository lists
+150600.23.92: no kernel-default package in the harvested repository lists
+150600.23.95: no kernel-default package in the harvested repository lists
+150600.23.100: no kernel-default package in the harvested repository lists
+150600.23.103: no kernel-default package in the harvested repository lists
+150600.23.109: no kernel-default package in the harvested repository lists
+150600.23.112: no kernel-default package in the harvested repository lists
+150600.23.115: no kernel-default package in the harvested repository lists
+150600.23.118: no kernel-default package in the harvested repository lists
+150600.23.125: no kernel-default package in the harvested repository lists
+150600.23.130: no kernel-default package in the harvested repository lists
+150600.23.138: no kernel-default package in the harvested repository lists
+150700.51: objects 180; {'EQUAL': 7222, 'AMBIGUOUS': 139, 'DIFFER': 43}
+150700.53.3: objects 141; {'EQUAL': 5655, 'DIFFER': 30, 'AMBIGUOUS': 114}
+150700.53.6: objects 136; {'EQUAL': 5723, 'DIFFER': 28, 'AMBIGUOUS': 110}
+150700.53.11: objects 140; {'EQUAL': 6228, 'AMBIGUOUS': 120, 'DIFFER': 30}
+150700.53.16: objects 163; {'EQUAL': 7093, 'AMBIGUOUS': 133, 'DIFFER': 29}
+150700.53.19: objects 170; {'EQUAL': 7283, 'AMBIGUOUS': 143, 'DIFFER': 31}
+150700.53.22: objects 167; {'EQUAL': 7141, 'AMBIGUOUS': 141, 'DIFFER': 31}
+150700.53.25: objects 159; {'EQUAL': 6656, 'AMBIGUOUS': 139, 'DIFFER': 28}
+150700.53.28: objects 131; {'EQUAL': 5940, 'AMBIGUOUS': 129, 'DIFFER': 26}
+150700.53.31: objects 123; {'EQUAL': 5750, 'AMBIGUOUS': 107, 'DIFFER': 25}
+150700.53.34: objects 116; {'EQUAL': 5368, 'AMBIGUOUS': 97, 'DIFFER': 23}
+150700.53.37: objects 109; {'EQUAL': 4862, 'AMBIGUOUS': 78, 'DIFFER': 19}
+150700.53.40: objects 105; {'EQUAL': 4809, 'AMBIGUOUS': 72, 'DIFFER': 19}
+150700.53.45: objects 103; {'EQUAL': 4770, 'AMBIGUOUS': 71, 'DIFFER': 19}
+150700.53.52: objects 100; {'EQUAL': 4688, 'AMBIGUOUS': 71, 'DIFFER': 19}
+150700.53.55: objects 73; {'EQUAL': 3676, 'DIFFER': 7, 'AMBIGUOUS': 58}
+150700.53.60: objects 67; {'EQUAL': 3082, 'DIFFER': 6, 'AMBIGUOUS': 56}
+150700.53.63: objects 62; {'EQUAL': 2981, 'AMBIGUOUS': 54, 'DIFFER': 6}
+150700.53.66: objects 54; {'EQUAL': 2478, 'AMBIGUOUS': 42, 'DIFFER': 5}
+150700.53.73: objects 51; {'EQUAL': 2377, 'DIFFER': 4, 'AMBIGUOUS': 41}
+150700.53.78: objects 30; {'EQUAL': 1231, 'AMBIGUOUS': 18, 'DIFFER': 3}
+150700.53.81: objects 9; {'EQUAL': 335, 'AMBIGUOUS': 6}
+150700.53.84: objects 3; {'EQUAL': 153, 'AMBIGUOUS': 4}
+150700.53.87: objects 2; {'EQUAL': 116, 'AMBIGUOUS': 4}
+TOTAL {"EQUAL": 203819, "AMBIGUOUS": 3839, "DIFFER": 884, "release_no_package": 13}
+exit 0

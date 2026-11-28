@@ -1,0 +1,22 @@
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+mod=$(sed -n 's/.*mod=\([^ ]*\).*/\1/p' /proc/cmdline)
+echo "S52 BEGIN $mod kernel=$(uname -r)"
+f=$(ls /mods/$mod/*.ko | head -1); echo "S52 FILE $f $(sha256sum $f | cut -c1-16)"
+t0=$(cat /proc/sys/kernel/tainted)
+insmod $f; echo "S52 INSMOD rc=$?"
+for p in /sys/kernel/livepatch/*; do
+  [ -d "$p" ] || continue
+  nm=${p##*/}
+  echo "S52 STATE0 $nm enabled=$(cat $p/enabled) transition=$(cat $p/transition 2>/dev/null || echo none)"
+  if [ "$(cat $p/enabled)" = 0 ]; then echo 1 > $p/enabled; echo "S52 ENABLE rc=$?"; fi
+  i=0; while [ "$(cat $p/transition 2>/dev/null || echo 0)" != 0 ] && [ $i -lt 60 ]; do sleep 1; i=$((i+1)); done
+  echo "S52 STATE1 $nm enabled=$(cat $p/enabled) transition=$(cat $p/transition 2>/dev/null || echo none) waited=$i"
+  find $p -mindepth 2 -maxdepth 3 -type d | sed "s#^$p/#S52 FUNC #"
+done
+echo "S52 MODULES $(cut -d' ' -f1,3,5 /proc/modules | tr '\n' ';')"
+echo "S52 TAINT $t0 -> $(cat /proc/sys/kernel/tainted)"
+dmesg | grep -i -E "livepatch|klp|vmlinux_|cve21727|taint|magic|signature|module" | tail -40 | sed 's/^/S52 DMESG /'
+echo "S52 END"
+poweroff -f

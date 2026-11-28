@@ -1,0 +1,10 @@
+orig.o: changed function: padata_replace
+orig.o: DIAG check skipped: __mcount_loc+0x0: out-of-range relocation padata_replace+64e9orig.o: DIAG check skipped: __mcount_loc+0x8: out-of-range relocation padata_free_shell.part.0+64e9Relocation section '.rela.kpatch.funcs' at offset 0x3f080 contains 3 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000000000  0000000200000001 R_X86_64_64            0000000000000000 padata_replace + 0
+0000000000000028  0000001600000001 R_X86_64_64            0000000000000000 .kpatch.strings + 8
+0000000000000030  0000001600000001 R_X86_64_64            0000000000000000 .kpatch.strings + 0
+
+260 padata_replace
+201 padata_free_shell.part.0
+kpatch e0a8f7c681964e9128449446a34f7f3e631a8621 Fri Oct 30 16:46:15 2026 +0100

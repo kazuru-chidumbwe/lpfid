@@ -1,0 +1,19 @@
+checked 2026-11-28T06:19:58Z
+== x86_64: 7 hotpatch RPMs for 5.10.0-216.0.0.115
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-1.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-2.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-5.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6.x86_64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-7.x86_64.rpm
+-- updateinfo lines naming CVE-2025-21727 or 216.0.0.115: 0
+== aarch64: 7 hotpatch RPMs for 5.10.0-216.0.0.115
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-1.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-2.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-5.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6.aarch64.rpm
+patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-7.aarch64.rpm
+-- updateinfo lines naming CVE-2025-21727 or 216.0.0.115: 0

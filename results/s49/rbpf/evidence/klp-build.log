@@ -1,0 +1,12 @@
+./scripts/livepatch/klp-build -T --no-replace -j4 -o /home/test/s49/rbpf/ctl/build/lp2026_31525.ko /home/test/s49/rbpf/ctl/fix.patch
+Validating patch(es)
+Building original kernel
+Copying original object files
+Fixing patch(es)
+Building patched kernel
+Copying patched object files
+Diffing objects
+vmlinux.o: changed function: ___bpf_prog_run
+Building patch module: /home/test/s49/rbpf/ctl/build/lp2026_31525.ko
+SUCCESS
+lp2026_31525.o: warning: objtool: ___bpf_prog_run+0x34: sibling call from callable instruction with modified stack frame

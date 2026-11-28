@@ -1,0 +1,36 @@
+symbol .text.padata_replace is SAME
+symbol .text.padata_free_shell.part.0 is SAME
+symbol .text.padata_free_shell is SAME
+symbol ___kcrctab+padata_free_shell is SAME
+symbol ___ksymtab+padata_free_shell is SAME
+symbol __kstrtab_padata_free_shell is SAME
+symbol __kstrtabns_padata_free_shell is SAME
+symbol __ksymtab_padata_free_shell is SAME
+symbol padata_replace is CHANGED
+symbol padata_free_shell.part.0 is CHANGED
+symbol __UNIQUE_ID___addressable_padata_free_shell202 is SAME
+symbol __crc_padata_free_shell is SAME
+symbol padata_free_shell is SAME
+42 .text.padata_replace (CHANGED), sym-> padata_replace, secsym-> .text.padata_replace, rela-> .rela.text.padata_replace
+43 .rela.text.padata_replace (CHANGED), base-> .text.padata_replace
+54 .text.padata_free_shell.part.0 (CHANGED), sym-> padata_free_shell.part.0, secsym-> .text.padata_free_shell.part.0, rela-> .rela.text.padata_free_shell.part.0
+55 .rela.text.padata_free_shell.part.0 (CHANGED), base-> .text.padata_free_shell.part.0
+56 .text.padata_free_shell (SAME), sym-> padata_free_shell, secsym-> .text.padata_free_shell, rela-> .rela.text.padata_free_shell
+57 .rela.text.padata_free_shell (SAME), base-> .text.padata_free_shell
+85 ___kcrctab+padata_free_shell (SAME), secsym-> ___kcrctab+padata_free_shell, rela-> .rela___kcrctab+padata_free_shell
+86 .rela___kcrctab+padata_free_shell (SAME), base-> ___kcrctab+padata_free_shell
+87 ___ksymtab+padata_free_shell (SAME), secsym-> ___ksymtab+padata_free_shell, rela-> .rela___ksymtab+padata_free_shell
+88 .rela___ksymtab+padata_free_shell (SAME), base-> ___ksymtab+padata_free_shell
+sym 22, type 3, bind 0, ndx 42, name .text.padata_replace (SAME)
+sym 28, type 3, bind 0, ndx 54, name .text.padata_free_shell.part.0 (SAME)
+sym 29, type 3, bind 0, ndx 56, name .text.padata_free_shell (SAME)
+sym 44, type 3, bind 0, ndx 85, name ___kcrctab+padata_free_shell (SAME)
+sym 45, type 3, bind 0, ndx 87, name ___ksymtab+padata_free_shell (SAME)
+sym 108, type 0, bind 0, ndx 62, name __kstrtab_padata_free_shell (SAME)
+sym 109, type 0, bind 0, ndx 62, name __kstrtabns_padata_free_shell (SAME)
+sym 110, type 0, bind 0, ndx 87, name __ksymtab_padata_free_shell (SAME)
+sym 135, type 2, bind 0, ndx 42, name padata_replace (CHANGED) -> .text.padata_replace, profiling: 1
+sym 140, type 2, bind 0, ndx 54, name padata_free_shell.part.0 (CHANGED) -> .text.padata_free_shell.part.0, profiling: 1
+sym 143, type 1, bind 0, ndx 116, name __UNIQUE_ID___addressable_padata_free_shell202 (SAME) -> .discard.addressable, profiling: 0
+sym 158, type 0, bind 1, ndx 65521, name __crc_padata_free_shell (SAME)
+sym 210, type 2, bind 1, ndx 56, name padata_free_shell (SAME) -> .text.padata_free_shell, profiling: 1

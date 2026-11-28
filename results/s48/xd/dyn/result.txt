@@ -1,0 +1,48 @@
+XDDYN uname 6.12.40-63.107.amzn2023.x86_64
+XDDYN A |  1)               |  put_pid() {
+XDDYN A |  1)   0.584 us    |    put_pid.part.0();
+XDDYN A |  1)               |  put_pid() {
+XDDYN A |  1)   0.322 us    |    put_pid.part.0();
+XDDYN A |  1)   0.211 us    |  put_pid();
+XDDYN A |  1)   0.201 us    |  put_pid();
+XDDYN A |  1)               |  put_pid() {
+XDDYN A |  1)   0.322 us    |    put_pid.part.0();
+XDDYN A |  1)               |  put_pid() {
+XDDYN A |  1)   0.227 us    |    put_pid.part.0();
+XDDYN A |  1)   0.320 us    |  put_pid();
+XDDYN A |  1)   0.316 us    |  put_pid();
+XDDYN insmod put_pid rc=0
+XDDYN insmod check_object_size rc=0
+XDDYN patch livepatch_xd_check_object_size enabled=1 transition=0
+XDDYN patch livepatch_xd_put_pid enabled=1 transition=0
+XDDYN livepatch dirs: livepatch_xd_check_object_size livepatch_xd_put_pid 
+XDDYN modules: 
+XDDYN kallsyms ffffffff810fb030 t put_pid.part.0
+XDDYN kallsyms ffffffff810fb090 T put_pid
+XDDYN kallsyms ffffffff81421410 t __check_object_size.part.0
+XDDYN kallsyms ffffffff81421560 T __check_object_size
+XDDYN kallsyms ffffffffc021d490 t __check_object_size.part.0	[livepatch_xd_check_object_size]
+XDDYN kallsyms ffffffffc0211490 t put_pid.part.0	[livepatch_xd_put_pid]
+XDDYN dmesg: [    1.167115] ACPI: Added _OSI(Module Device)
+XDDYN dmesg: [    2.579378] livepatch_xd_put_pid: loading out-of-tree module taints kernel.
+XDDYN dmesg: [    2.582679] livepatch_xd_put_pid: tainting kernel with TAINT_LIVEPATCH
+XDDYN dmesg: [    2.585614] livepatch_xd_put_pid: module verification failed: signature and/or required key missing - tainting kernel
+XDDYN dmesg: [    2.591384] livepatch: enabling patch 'livepatch_xd_put_pid'
+XDDYN dmesg: [    2.594032] livepatch: 'livepatch_xd_put_pid': starting patching transition
+XDDYN dmesg: [    3.159482] livepatch: 'livepatch_xd_put_pid': patching complete
+XDDYN dmesg: [    3.169405] livepatch: enabling patch 'livepatch_xd_check_object_size'
+XDDYN dmesg: [    3.173486] livepatch: 'livepatch_xd_check_object_size': starting patching transition
+XDDYN dmesg: [    3.523260] livepatch: 'livepatch_xd_check_object_size': patching complete
+XDDYN B |  1)               |  put_pid() {
+XDDYN B |  1)   0.624 us    |    put_pid.part.0();
+XDDYN B |  1)               |  put_pid() {
+XDDYN B |  1)   0.262 us    |    put_pid.part.0();
+XDDYN B |  1)   0.211 us    |  put_pid();
+XDDYN B |  1)   0.273 us    |  put_pid();
+XDDYN B |  1)               |  put_pid() {
+XDDYN B |  1)   0.286 us    |    put_pid.part.0();
+XDDYN B |  1)               |  put_pid() {
+XDDYN B |  1)   0.217 us    |    put_pid.part.0();
+XDDYN B |  1)   0.274 us    |  put_pid();
+XDDYN B |  1)   0.354 us    |  put_pid();
+XDDYN done

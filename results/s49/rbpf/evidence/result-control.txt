@@ -1,0 +1,18 @@
+S49BPF uname 6.19.0 module control 83b575a4144f5b8b
+S49BPF kallsyms before: ffffffff8148f750 t ___bpf_prog_run;ffffffff81492870 t __bpf_prog_run32;ffffffff82e7ff80 d jumptable.12;
+[    4.027977] S49BPF A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32
+[    4.066056] S49BPF A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32
+S49BPF A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32
+S49BPF A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32
+S49BPF livepatch lp2026_31525 enabled=1 transition=0 after 2s
+S49BPF klp-func /sys/kernel/livepatch/lp2026_31525/vmlinux/___bpf_prog_run,1
+S49BPF kallsyms after: ffffffff8148f740 t __pfx____bpf_prog_run;ffffffff8148f750 t ___bpf_prog_run;ffffffff81491f00 t __pfx___bpf_prog_run512;ffffffff81491fa0 t __pfx___bpf_prog_run480;ffffffff81492040 t __pfx___bpf_prog_run448;ffffffff814920e0 t __pfx___bpf_prog_run416;ffffffff81492180 t __pfx___bpf_prog_run384;ffffffff81492220 t __pfx___bpf_prog_run352;ffffffff814922c0 t __pfx___bpf_prog_run320;ffffffff81492360 t __pfx___bpf_prog_run288;ffffffff81492400 t __pfx___bpf_prog_run256;ffffffff814924a0 t __pfx___bpf_prog_run224;ffffffff81492540 t __pfx___bpf_prog_run192;ffffffff814925e0 t __pfx___bpf_prog_run160;ffffffff81492680 t __pfx___bpf_prog_run128;ffffffff81492720 t __pfx___bpf_prog_run96;ffffffff814927c0 t __pfx___bpf_prog_run64;ffffffff81492860 t __pfx___bpf_prog_run32;ffffffff82e7ff80 d jumptable.12;ffffffffc000e000 t __pfx____bpf_prog_run [lp2026_31525];ffffffffc000e010 t ___bpf_prog_run [lp2026_31525];ffffffffc0201040 d jumptable.12 [lp2026_31525];
+[    6.885985] S49BPF B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32
+[    6.921370] S49BPF B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32
+S49BPF B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32
+S49BPF B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32
+S49BPF dmesg: [    4.100997] lp2026_31525: tainting kernel with TAINT_LIVEPATCH
+S49BPF dmesg: [    4.104328] livepatch: enabling patch 'lp2026_31525'
+S49BPF dmesg: [    4.117446] livepatch: 'lp2026_31525': starting patching transition
+S49BPF dmesg: [    5.537011] livepatch: 'lp2026_31525': patching complete
+S49BPF done

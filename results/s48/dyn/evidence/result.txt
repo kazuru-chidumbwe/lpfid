@@ -1,0 +1,399 @@
+S48DYN uname 5.10.0-216.0.0.115.oe2203sp4.x86_64
+S48DYN kallsyms before: ffffffff812a4440 t padata_replace;ffffffff812a4900 t padata_free_shell.part.0;ffffffff812a49d0 T padata_free_shell;
+S48DYN A insmod: insmod: can't insert '/padtest.ko': Resource temporarily unavailable
+S48DYN A trace begin
+S48DYN A |  1)               |  padata_free_shell() {
+S48DYN A |  1)               |    padata_free_shell.part.0() {
+S48DYN A |  1)   1.487 us    |      mutex_lock();
+S48DYN A |  1)   5.749 us    |            }
+S48DYN A |  1)   9.480 us    |          }
+S48DYN A |  1) + 20.488 us   |        }
+S48DYN A |  1) + 22.195 us   |      }
+S48DYN A |  1)   5.380 us    |            }
+S48DYN A |  1)   8.965 us    |          }
+S48DYN A |  1) + 18.573 us   |        }
+S48DYN A |  1) + 19.541 us   |      }
+S48DYN A |  1) + 51.725 us   |    }
+S48DYN A |  1) + 54.555 us   |  }
+S48DYN A |  1)               |  padata_set_cpumask() {
+S48DYN A |  1)   0.218 us    |    mutex_lock();
+S48DYN A |  1)               |    __padata_set_cpumasks() {
+S48DYN A |  1)   0.223 us    |      padata_validate_cpumask();
+S48DYN A |  1)   0.219 us    |      padata_validate_cpumask();
+S48DYN A |  1)               |      padata_setup_cpumasks() {
+S48DYN A |  1)   0.689 us    |          }
+S48DYN A |  1)   1.113 us    |          }
+S48DYN A |  1)   2.500 us    |        }
+S48DYN A |  1)   0.223 us    |          mutex_lock();
+S48DYN A |  1)   1.148 us    |              }
+S48DYN A |  1)   0.767 us    |                }
+S48DYN A |  1)   1.101 us    |                }
+S48DYN A |  1)   2.542 us    |              }
+S48DYN A |  1)   0.687 us    |                }
+S48DYN A |  1)   1.876 us    |                }
+S48DYN A |  1)   3.335 us    |              }
+S48DYN A |  1)   1.312 us    |                }
+S48DYN A |  1)   0.739 us    |                }
+S48DYN A |  1)   3.347 us    |              }
+S48DYN A |  1) + 14.602 us   |            }
+S48DYN A |  1)   0.219 us    |              mutex_lock();
+S48DYN A |  1)   1.141 us    |                }
+S48DYN A |  1)   1.598 us    |              }
+S48DYN A |  1)   3.881 us    |            }
+S48DYN A |  1)   1.137 us    |              }
+S48DYN A |  1)   1.233 us    |                          }
+S48DYN A |  1)   1.751 us    |                        }
+S48DYN A |  1)   2.191 us    |                      }
+S48DYN A |  1)   3.653 us    |                    }
+S48DYN A |  1)   4.103 us    |                  }
+S48DYN A |  1)   4.557 us    |                }
+S48DYN A |  1)   5.446 us    |              }
+S48DYN A |  1)   8.664 us    |            }
+S48DYN A |  1) + 28.028 us   |          }
+S48DYN A |  1) + 29.796 us   |        }
+S48DYN A |  1)   1.103 us    |        }
+S48DYN A |  1) + 34.306 us   |      }
+S48DYN A |  1)               |      padata_replace() {
+S48DYN A |  1)               |        synchronize_rcu() {
+S48DYN A |  1)   0.715 us    |                }
+S48DYN A |  1)   2.485 us    |              }
+S48DYN A |  1)   3.008 us    |            }
+S48DYN A |  1)   0.883 us    |                    }
+S48DYN A |  1)   0.749 us    |                            }
+S48DYN A |  1)   2.487 us    |                          }
+S48DYN A |  1)   5.637 us    |                        }
+S48DYN A |  1)   7.249 us    |                      }
+S48DYN A |  1)   7.740 us    |                    }
+S48DYN A |  1)   0.694 us    |                        }
+S48DYN A |  1)   1.121 us    |                        }
+S48DYN A |  1)   1.666 us    |                        }
+S48DYN A |  1)   5.441 us    |                      }
+S48DYN A |  1)   5.904 us    |                    }
+S48DYN A |  1)   1.784 us    |                    }
+S48DYN A |  1) # 5423.895 us |                  }
+S48DYN A |  1) # 5424.561 us |                }
+S48DYN A |  1) # 5427.220 us |              }
+S48DYN A |  1) # 5427.737 us |            }
+S48DYN A |  1) # 5432.033 us |          }
+S48DYN A |  1) # 5433.174 us |        }
+S48DYN A |  1) # 5433.969 us |      }
+S48DYN A |  1) # 5469.951 us |    }
+S48DYN A |  1) # 5472.495 us |  }
+S48DYN A |  1)               |  padata_free_shell() {
+S48DYN A |  1)               |    padata_free_shell.part.0() {
+S48DYN A |  1)   0.250 us    |      mutex_lock();
+S48DYN A |  1)   1.321 us    |            }
+S48DYN A |  1)   2.265 us    |          }
+S48DYN A |  1)   5.740 us    |        }
+S48DYN A |  1)   6.218 us    |      }
+S48DYN A |  1)   4.374 us    |            }
+S48DYN A |  1)   8.904 us    |          }
+S48DYN A |  1) + 17.161 us   |        }
+S48DYN A |  1) + 18.835 us   |      }
+S48DYN A |  1) + 33.902 us   |    }
+S48DYN A |  1) + 42.089 us   |  }
+S48DYN A |  1)               |  padata_set_cpumask() {
+S48DYN A |  1)   1.325 us    |    mutex_lock();
+S48DYN A |  1)               |    __padata_set_cpumasks() {
+S48DYN A |  1)   0.618 us    |      padata_validate_cpumask();
+S48DYN A |  1)   0.864 us    |      padata_validate_cpumask();
+S48DYN A |  1)               |      padata_setup_cpumasks() {
+S48DYN A |  1)   3.071 us    |          }
+S48DYN A |  1)   5.130 us    |          }
+S48DYN A |  1)   9.559 us    |        }
+S48DYN A |  1)   0.676 us    |          mutex_lock();
+S48DYN A |  1)   4.812 us    |              }
+S48DYN A |  1)   3.358 us    |                }
+S48DYN A |  1)   3.742 us    |                }
+S48DYN A |  1) + 10.380 us   |              }
+S48DYN A |  1)   2.360 us    |                }
+S48DYN A |  1)   4.943 us    |                }
+S48DYN A |  1) + 10.003 us   |              }
+S48DYN A |  1)   1.945 us    |                }
+S48DYN A |  1)   0.771 us    |                }
+S48DYN A |  1)   4.095 us    |              }
+S48DYN A |  1) + 37.002 us   |            }
+S48DYN A |  1)   0.220 us    |              mutex_lock();
+S48DYN A |  1)   1.105 us    |                }
+S48DYN A |  1)   1.562 us    |              }
+S48DYN A |  1)   3.863 us    |            }
+S48DYN A |  1)   2.323 us    |              }
+S48DYN A |  1)   1.395 us    |                          }
+S48DYN A |  1)   1.895 us    |                        }
+S48DYN A |  1)   2.341 us    |                      }
+S48DYN A |  1)   3.804 us    |                    }
+S48DYN A |  1)   4.253 us    |                  }
+S48DYN A |  1)   4.706 us    |                }
+S48DYN A |  1)   5.607 us    |              }
+S48DYN A |  1) + 10.706 us   |            }
+S48DYN A |  1) + 53.674 us   |          }
+S48DYN A |  1) + 58.833 us   |        }
+S48DYN A |  1)   1.099 us    |        }
+S48DYN A |  1) + 72.335 us   |      }
+S48DYN A |  1)               |      padata_replace() {
+S48DYN A |  1)               |        synchronize_rcu() {
+S48DYN A |  1)   0.713 us    |                }
+S48DYN A |  1)   2.160 us    |              }
+S48DYN A |  1)   2.602 us    |            }
+S48DYN A |  1)   0.754 us    |                    }
+S48DYN A |  1)   0.769 us    |                            }
+S48DYN A |  1)   2.219 us    |                          }
+S48DYN A |  1)   5.439 us    |                        }
+S48DYN A |  1)   7.221 us    |                      }
+S48DYN A |  1)   7.862 us    |                    }
+S48DYN A |  1)   0.693 us    |                        }
+S48DYN A |  1)   1.109 us    |                        }
+S48DYN A |  1)   1.704 us    |                        }
+S48DYN A |  1)   5.488 us    |                      }
+S48DYN A |  1)   5.931 us    |                    }
+S48DYN A |  1)   1.340 us    |                    }
+S48DYN A |  1) # 8567.907 us |                  }
+S48DYN A |  1) # 8568.451 us |                }
+S48DYN A |  1) # 8571.281 us |              }
+S48DYN A |  1) # 8571.800 us |            }
+S48DYN A |  1) # 8575.683 us |          }
+S48DYN A |  1) # 8576.717 us |        }
+S48DYN A |  1) # 8577.245 us |      }
+S48DYN A |  1) # 8654.320 us |    }
+S48DYN A |  1) # 8660.072 us |  }
+S48DYN A trace end
+S48DYN livepatch vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869 loaded enabled=0
+S48DYN livepatch enabled=1 transition= after 0s
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/array_map_seq_show_elem,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/tcp_mtu_probe,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/array_map_update_elem,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/module_kobj_release,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/bpf_fd_array_map_lookup_elem,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/padata_replace,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/array_map_lookup_elem,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/bpf_array_map_seq_next,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/bpf_array_map_seq_start,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/__se_sys_remap_file_pages,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/array_of_map_lookup_elem,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/_request_firmware,1
+S48DYN klp-func /sys/kernel/livepatch/vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869/vmlinux/prog_array_map_seq_show_elem,1
+S48DYN kallsyms after: ffffffff812a4440 t padata_replace;ffffffff812a4900 t padata_free_shell.part.0;ffffffff812a49d0 T padata_free_shell;ffffffff82463b5c r __ksymtab_padata_free_shell;ffffffff8248b4be r __kstrtabns_padata_free_shell;ffffffff8248c028 r __kstrtab_padata_free_shell;ffffffffc0002420 t padata_replace [vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869];ffffffffc0002530 t padata_free_shell.part.0 [vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869];
+S48DYN dmesg: [    4.539964][  T181] vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869: tainting kernel with TAINT_LIVEPATCH
+S48DYN dmesg: [    4.814738][   T16] livepatch: tainting kernel with TAINT_LIVEPATCH
+S48DYN dmesg: [    4.815407][   T16] livepatch: enabling patch 'vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869'
+S48DYN B insmod: insmod: can't insert '/padtest.ko': Resource temporarily unavailable
+S48DYN B trace begin
+S48DYN B |  0)               |  padata_free_shell() {
+S48DYN B |  0)               |    padata_free_shell.part.0() {
+S48DYN B |  0)   0.257 us    |      mutex_lock();
+S48DYN B |  0)   1.649 us    |            }
+S48DYN B |  0)   2.722 us    |          }
+S48DYN B |  0)   5.728 us    |        }
+S48DYN B |  0)   6.277 us    |      }
+S48DYN B |  0)   1.151 us    |            }
+S48DYN B |  0)   2.045 us    |          }
+S48DYN B |  0)   4.262 us    |        }
+S48DYN B |  0)   4.706 us    |      }
+S48DYN B |  0) + 15.298 us   |    }
+S48DYN B |  0) + 18.854 us   |  }
+S48DYN B |  0)               |  padata_set_cpumask() {
+S48DYN B |  0)   0.218 us    |    mutex_lock();
+S48DYN B |  0)               |    __padata_set_cpumasks() {
+S48DYN B |  0)   0.217 us    |      padata_validate_cpumask();
+S48DYN B |  0)   0.217 us    |      padata_validate_cpumask();
+S48DYN B |  0)               |      padata_setup_cpumasks() {
+S48DYN B |  0)   0.719 us    |          }
+S48DYN B |  0)   1.135 us    |          }
+S48DYN B |  0)   2.551 us    |        }
+S48DYN B |  0)   0.227 us    |          mutex_lock();
+S48DYN B |  0)   1.130 us    |              }
+S48DYN B |  0)   0.819 us    |                }
+S48DYN B |  0)   1.106 us    |                }
+S48DYN B |  0)   2.611 us    |              }
+S48DYN B |  0)   1.008 us    |                  }
+S48DYN B |  0)   3.333 us    |                                      }
+S48DYN B |  0)   8.744 us    |                                    }
+S48DYN B |  0) + 12.671 us   |                                  }
+S48DYN B |  0) + 14.368 us   |                                }
+S48DYN B |  0)   2.371 us    |                                  }
+S48DYN B |  0)   0.675 us    |                                    }
+S48DYN B |  0)   1.143 us    |                                  }
+S48DYN B |  0)   6.717 us    |                                }
+S48DYN B |  0)   0.676 us    |                                    }
+S48DYN B |  0)   1.162 us    |                                  }
+S48DYN B |  0)   0.822 us    |                                        }
+S48DYN B |  0)   2.206 us    |                                      }
+S48DYN B |  0)   1.130 us    |                                        }
+S48DYN B |  0)   2.272 us    |                                      }
+S48DYN B |  0)   7.607 us    |                                    }
+S48DYN B |  0)   8.524 us    |                                  }
+S48DYN B |  0)   0.708 us    |                                    }
+S48DYN B |  0)   1.180 us    |                                  }
+S48DYN B |  0) + 25.305 us   |                                }
+S48DYN B |  0) + 51.828 us   |                              }
+S48DYN B |  0) + 53.321 us   |                            }
+S48DYN B |  0) + 58.614 us   |                          }
+S48DYN B |  0) + 63.425 us   |                        }
+S48DYN B |  0) + 65.371 us   |                      }
+S48DYN B |  0) + 14.393 us   |                        }
+S48DYN B |  0) + 14.893 us   |                      }
+S48DYN B |  0) + 88.420 us   |                    }
+S48DYN B |  0) + 89.312 us   |                  }
+S48DYN B |  0)   0.716 us    |                              }
+S48DYN B |  0)   1.502 us    |                                              }
+S48DYN B |  0)   2.590 us    |                                            }
+S48DYN B |  0)   1.379 us    |                                              }
+S48DYN B |  0)   3.475 us    |                                            }
+S48DYN B |  0)   7.328 us    |                                          }
+S48DYN B |  0)   1.854 us    |                                              }
+S48DYN B |  0)   2.443 us    |                                            }
+S48DYN B |  0)   3.560 us    |                                          }
+S48DYN B |  0)   1.709 us    |                                              }
+S48DYN B |  0)   2.186 us    |                                            }
+S48DYN B |  0)   5.270 us    |                                                  }
+S48DYN B |  0)   6.500 us    |                                                }
+S48DYN B |  0)   7.072 us    |                                              }
+S48DYN B |  0)   1.296 us    |                                                  }
+S48DYN B |  0)   1.781 us    |                                                }
+S48DYN B |  0)   3.238 us    |                                              }
+S48DYN B |  0) + 11.141 us   |                                            }
+S48DYN B |  0) + 15.377 us   |                                          }
+S48DYN B |  0) + 29.080 us   |                                        }
+S48DYN B |  0) + 29.530 us   |                                      }
+S48DYN B |  0) + 31.141 us   |                                    }
+S48DYN B |  0) + 31.692 us   |                                  }
+S48DYN B |  0) + 32.246 us   |                                }
+S48DYN B |  0) + 33.496 us   |                              }
+S48DYN B |  0) + 36.093 us   |                            }
+S48DYN B |  0) + 37.705 us   |                          }
+S48DYN B |  0) + 38.145 us   |                        }
+S48DYN B |  0) + 39.701 us   |                      }
+S48DYN B |  0) + 40.309 us   |                    }
+S48DYN B |  0) + 41.903 us   |                  }
+S48DYN B |  0) ! 149.241 us  |                }
+S48DYN B |  0)   1.142 us    |                }
+S48DYN B |  0) ! 151.141 us  |              }
+S48DYN B |  0)   1.132 us    |                }
+S48DYN B |  0)   0.693 us    |                }
+S48DYN B |  0)   3.222 us    |              }
+S48DYN B |  0) ! 162.221 us  |            }
+S48DYN B |  0)   0.240 us    |              mutex_lock();
+S48DYN B |  0)   1.115 us    |                }
+S48DYN B |  0)   1.581 us    |              }
+S48DYN B |  0)   3.903 us    |            }
+S48DYN B |  0)   1.970 us    |              }
+S48DYN B |  0)   1.302 us    |                          }
+S48DYN B |  0)   1.739 us    |                        }
+S48DYN B |  0)   2.340 us    |                      }
+S48DYN B |  0)   3.882 us    |                    }
+S48DYN B |  0)   4.362 us    |                  }
+S48DYN B |  0)   4.827 us    |                }
+S48DYN B |  0)   5.866 us    |              }
+S48DYN B |  0) + 10.034 us   |            }
+S48DYN B |  0) ! 177.080 us  |          }
+S48DYN B |  0) ! 178.895 us  |        }
+S48DYN B |  0)   1.110 us    |        }
+S48DYN B |  0) ! 183.515 us  |      }
+S48DYN B |  0)               |      padata_replace() {
+S48DYN B |  0)               |        padata_replace [vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869]() {
+S48DYN B |  0)               |          synchronize_rcu() {
+S48DYN B |  0)   0.790 us    |                  }
+S48DYN B |  0)   2.288 us    |                }
+S48DYN B |  0)   2.823 us    |              }
+S48DYN B |  0)   0.680 us    |                      }
+S48DYN B |  0)   1.641 us    |                        }
+S48DYN B |  0)   2.116 us    |                      }
+S48DYN B |  0)   2.992 us    |                          }
+S48DYN B |  0)   3.983 us    |                        }
+S48DYN B |  0)   4.453 us    |                      }
+S48DYN B |  0)   1.400 us    |                          }
+S48DYN B |  0)   2.095 us    |                          }
+S48DYN B |  0)   6.035 us    |                        }
+S48DYN B |  0)   6.475 us    |                      }
+S48DYN B |  0)   3.027 us    |                      }
+S48DYN B |  0) # 2877.840 us |                    }
+S48DYN B |  0) # 2879.431 us |                  }
+S48DYN B |  0) # 2884.840 us |                }
+S48DYN B |  0) # 2885.862 us |              }
+S48DYN B |  0) # 2890.020 us |            }
+S48DYN B |  0) # 2891.889 us |          }
+S48DYN B |  0) # 2892.631 us |        }
+S48DYN B |  0) # 2894.073 us |      }
+S48DYN B |  0) # 3079.944 us |    }
+S48DYN B |  0) # 3091.706 us |  }
+S48DYN B |  1)               |  padata_free_shell() {
+S48DYN B |  1)               |    padata_free_shell.part.0() {
+S48DYN B |  1)   1.075 us    |      mutex_lock();
+S48DYN B |  1)   6.408 us    |            }
+S48DYN B |  1) + 11.500 us   |          }
+S48DYN B |  1) + 24.247 us   |        }
+S48DYN B |  1) + 26.337 us   |      }
+S48DYN B |  1)   1.335 us    |            }
+S48DYN B |  1)   3.111 us    |          }
+S48DYN B |  1) + 10.212 us   |        }
+S48DYN B |  1) + 11.461 us   |      }
+S48DYN B |  1) + 49.811 us   |    }
+S48DYN B |  1) + 52.893 us   |  }
+S48DYN B |  1)               |  padata_set_cpumask() {
+S48DYN B |  1)   0.220 us    |    mutex_lock();
+S48DYN B |  1)               |    __padata_set_cpumasks() {
+S48DYN B |  1)   0.222 us    |      padata_validate_cpumask();
+S48DYN B |  1)   0.216 us    |      padata_validate_cpumask();
+S48DYN B |  1)               |      padata_setup_cpumasks() {
+S48DYN B |  1)   0.696 us    |          }
+S48DYN B |  1)   1.147 us    |          }
+S48DYN B |  1)   2.525 us    |        }
+S48DYN B |  1)   0.215 us    |          mutex_lock();
+S48DYN B |  1)   1.148 us    |              }
+S48DYN B |  1)   0.798 us    |                }
+S48DYN B |  1)   1.096 us    |                }
+S48DYN B |  1)   2.567 us    |              }
+S48DYN B |  1)   0.688 us    |                }
+S48DYN B |  1)   1.987 us    |                }
+S48DYN B |  1)   3.513 us    |              }
+S48DYN B |  1)   1.477 us    |                }
+S48DYN B |  1)   0.829 us    |                }
+S48DYN B |  1)   3.497 us    |              }
+S48DYN B |  1) + 15.180 us   |            }
+S48DYN B |  1)   0.218 us    |              mutex_lock();
+S48DYN B |  1)   1.143 us    |                }
+S48DYN B |  1)   1.599 us    |              }
+S48DYN B |  1)   3.878 us    |            }
+S48DYN B |  1)   1.139 us    |              }
+S48DYN B |  1)   1.246 us    |                          }
+S48DYN B |  1)   1.756 us    |                        }
+S48DYN B |  1)   2.216 us    |                      }
+S48DYN B |  1)   3.668 us    |                    }
+S48DYN B |  1)   4.121 us    |                  }
+S48DYN B |  1)   4.576 us    |                }
+S48DYN B |  1)   5.498 us    |              }
+S48DYN B |  1)   8.702 us    |            }
+S48DYN B |  1) + 28.657 us   |          }
+S48DYN B |  1) + 30.431 us   |        }
+S48DYN B |  1)   1.111 us    |        }
+S48DYN B |  1) + 35.000 us   |      }
+S48DYN B |  1)               |      padata_replace() {
+S48DYN B |  1)               |        padata_replace [vmlinux_7ec1ab2b_7c5f_4bbb_bdc7_d570cdd7b869]() {
+S48DYN B |  1)               |          synchronize_rcu() {
+S48DYN B |  1)   0.747 us    |                  }
+S48DYN B |  1)   3.116 us    |                }
+S48DYN B |  1)   3.602 us    |              }
+S48DYN B |  1)   0.741 us    |                      }
+S48DYN B |  1)   0.895 us    |                              }
+S48DYN B |  1)   2.829 us    |                            }
+S48DYN B |  1)   6.268 us    |                          }
+S48DYN B |  1)   7.923 us    |                        }
+S48DYN B |  1)   8.386 us    |                      }
+S48DYN B |  1)   0.694 us    |                          }
+S48DYN B |  1)   1.120 us    |                          }
+S48DYN B |  1)   1.696 us    |                          }
+S48DYN B |  1)   5.533 us    |                        }
+S48DYN B |  1)   5.980 us    |                      }
+S48DYN B |  1)   2.036 us    |                      }
+S48DYN B |  1) # 4711.103 us |                    }
+S48DYN B |  1) # 4711.714 us |                  }
+S48DYN B |  1) # 4714.819 us |                }
+S48DYN B |  1) # 4715.378 us |              }
+S48DYN B |  1) # 4720.279 us |            }
+S48DYN B |  1) # 4721.519 us |          }
+S48DYN B |  1) # 4722.318 us |        }
+S48DYN B |  1) # 4723.424 us |      }
+S48DYN B |  1) # 4760.214 us |    }
+S48DYN B |  1) # 4762.712 us |  }
+S48DYN B trace end
+S48DYN done

@@ -1,0 +1,222 @@
+{
+ "total": {
+  "EQUAL": 203819,
+  "AMBIGUOUS": 3839,
+  "DIFFER": 884,
+  "release_no_package": 13
+ },
+ "per_release": {
+  "150600.21": {
+   "EQUAL": 3631,
+   "AMBIGUOUS": 47,
+   "DIFFER": 11
+  },
+  "150600.23.7": {
+   "EQUAL": 2957,
+   "DIFFER": 10,
+   "AMBIGUOUS": 44
+  },
+  "150600.23.14": {
+   "EQUAL": 2783,
+   "DIFFER": 10,
+   "AMBIGUOUS": 41
+  },
+  "150600.23.17": {
+   "EQUAL": 4542,
+   "DIFFER": 20,
+   "AMBIGUOUS": 85
+  },
+  "150600.23.22": {
+   "EQUAL": 5447,
+   "DIFFER": 25,
+   "AMBIGUOUS": 120
+  },
+  "150600.23.25": {
+   "EQUAL": 5533,
+   "AMBIGUOUS": 122,
+   "DIFFER": 25
+  },
+  "150600.23.30": {
+   "EQUAL": 4747,
+   "AMBIGUOUS": 83,
+   "DIFFER": 26
+  },
+  "150600.23.33": {
+   "EQUAL": 4011,
+   "AMBIGUOUS": 80,
+   "DIFFER": 24
+  },
+  "150600.23.38": {
+   "EQUAL": 3895,
+   "AMBIGUOUS": 72,
+   "DIFFER": 23
+  },
+  "150600.23.42": {
+   "EQUAL": 5120,
+   "AMBIGUOUS": 84,
+   "DIFFER": 26
+  },
+  "150600.23.47": {
+   "EQUAL": 4703,
+   "AMBIGUOUS": 103,
+   "DIFFER": 22
+  },
+  "150600.23.50": {
+   "EQUAL": 4779,
+   "AMBIGUOUS": 99,
+   "DIFFER": 26
+  },
+  "150600.23.53": {
+   "EQUAL": 5606,
+   "DIFFER": 29,
+   "AMBIGUOUS": 114
+  },
+  "150600.23.60": {
+   "EQUAL": 6367,
+   "DIFFER": 31,
+   "AMBIGUOUS": 121
+  },
+  "150600.23.65": {
+   "EQUAL": 6126,
+   "AMBIGUOUS": 120,
+   "DIFFER": 30
+  },
+  "150600.23.70": {
+   "EQUAL": 7035,
+   "AMBIGUOUS": 134,
+   "DIFFER": 28
+  },
+  "150600.23.73": {
+   "EQUAL": 7230,
+   "AMBIGUOUS": 143,
+   "DIFFER": 30
+  },
+  "150600.23.78": {
+   "EQUAL": 7088,
+   "AMBIGUOUS": 141,
+   "DIFFER": 30
+  },
+  "150600.23.81": {
+   "EQUAL": 6602,
+   "AMBIGUOUS": 139,
+   "DIFFER": 27
+  },
+  "150700.51": {
+   "EQUAL": 7222,
+   "AMBIGUOUS": 139,
+   "DIFFER": 43
+  },
+  "150700.53.3": {
+   "EQUAL": 5655,
+   "DIFFER": 30,
+   "AMBIGUOUS": 114
+  },
+  "150700.53.6": {
+   "EQUAL": 5723,
+   "DIFFER": 28,
+   "AMBIGUOUS": 110
+  },
+  "150700.53.11": {
+   "EQUAL": 6228,
+   "AMBIGUOUS": 120,
+   "DIFFER": 30
+  },
+  "150700.53.16": {
+   "EQUAL": 7093,
+   "AMBIGUOUS": 133,
+   "DIFFER": 29
+  },
+  "150700.53.19": {
+   "EQUAL": 7283,
+   "AMBIGUOUS": 143,
+   "DIFFER": 31
+  },
+  "150700.53.22": {
+   "EQUAL": 7141,
+   "AMBIGUOUS": 141,
+   "DIFFER": 31
+  },
+  "150700.53.25": {
+   "EQUAL": 6656,
+   "AMBIGUOUS": 139,
+   "DIFFER": 28
+  },
+  "150700.53.28": {
+   "EQUAL": 5940,
+   "AMBIGUOUS": 129,
+   "DIFFER": 26
+  },
+  "150700.53.31": {
+   "EQUAL": 5750,
+   "AMBIGUOUS": 107,
+   "DIFFER": 25
+  },
+  "150700.53.34": {
+   "EQUAL": 5368,
+   "AMBIGUOUS": 97,
+   "DIFFER": 23
+  },
+  "150700.53.37": {
+   "EQUAL": 4862,
+   "AMBIGUOUS": 78,
+   "DIFFER": 19
+  },
+  "150700.53.40": {
+   "EQUAL": 4809,
+   "AMBIGUOUS": 72,
+   "DIFFER": 19
+  },
+  "150700.53.45": {
+   "EQUAL": 4770,
+   "AMBIGUOUS": 71,
+   "DIFFER": 19
+  },
+  "150700.53.52": {
+   "EQUAL": 4688,
+   "AMBIGUOUS": 71,
+   "DIFFER": 19
+  },
+  "150700.53.55": {
+   "EQUAL": 3676,
+   "DIFFER": 7,
+   "AMBIGUOUS": 58
+  },
+  "150700.53.60": {
+   "EQUAL": 3082,
+   "DIFFER": 6,
+   "AMBIGUOUS": 56
+  },
+  "150700.53.63": {
+   "EQUAL": 2981,
+   "AMBIGUOUS": 54,
+   "DIFFER": 6
+  },
+  "150700.53.66": {
+   "EQUAL": 2478,
+   "AMBIGUOUS": 42,
+   "DIFFER": 5
+  },
+  "150700.53.73": {
+   "EQUAL": 2377,
+   "DIFFER": 4,
+   "AMBIGUOUS": 41
+  },
+  "150700.53.78": {
+   "EQUAL": 1231,
+   "AMBIGUOUS": 18,
+   "DIFFER": 3
+  },
+  "150700.53.81": {
+   "EQUAL": 335,
+   "AMBIGUOUS": 6
+  },
+  "150700.53.84": {
+   "EQUAL": 153,
+   "AMBIGUOUS": 4
+  },
+  "150700.53.87": {
+   "EQUAL": 116,
+   "AMBIGUOUS": 4
+  }
+ }
+}

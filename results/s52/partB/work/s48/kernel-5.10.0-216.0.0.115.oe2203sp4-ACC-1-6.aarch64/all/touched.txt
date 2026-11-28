@@ -1,0 +1,6 @@
+drivers/base/firmware_loader/main.o
+kernel/bpf/arraymap.o
+kernel/padata.o
+kernel/params.o
+mm/mmap.o
+net/ipv4/tcp_output.o

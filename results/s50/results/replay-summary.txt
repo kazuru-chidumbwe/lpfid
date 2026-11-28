@@ -1,0 +1,37 @@
+fixes 131, R0 pass 131, fail []
+pair 00e9dc3      {"NA": 131}  diff: 
+pair 02d3c19      {"NA": 131}  diff: 
+pair 0da57e8      {"NA": 131}  diff: 
+rev  0f0294a      {"SAME": 131}  diff: 
+pair 0f55624      {"NA": 131}  diff: 
+pair 13d6101      {"NA": 131}  diff: 
+rev  19baa5b      {"SAME": 131}  diff: 
+rev  1b5a17f      {"SAME": 123, "LOUD": 8}  diff: 
+pair 34cc258      {"NA": 131}  diff: 
+rev  4d8c810      {"SAME": 131}  diff: 
+pair 537f68b      {"NA": 131}  diff: 
+pair 566ee5f      {"NA": 131}  diff: 
+pair 6571f2a      {"SAME": 131}  diff: 
+pair 6b446cb      {"NA": 131}  diff: 
+pair 7dfad2f      {"NA": 131}  diff: 
+pair 81f9ca4      {"NA": 131}  diff: 
+rev  846db25      {"SAME": 131}  diff: 
+pair 901445a      {"SAME": 41, "NA": 90}  diff: 
+rev  aea2cb9      {"SAME": 131}  diff: 
+pair b1131bf      {"NA": 131}  diff: 
+pair b3b28df      {"SAME": 131}  diff: 
+pair b49bfac      {"NA": 131}  diff: 
+pair b811940      {"NA": 131}  diff: 
+pair c1caee1      {"NA": 131}  diff: 
+pair c2dc383      {"NA": 131}  diff: 
+rev  c608faf      {"SAME": 129, "DIFF": 2}  diff: 6.6/CVE-2025-38349 6.6/CVE-2026-43074
+rev  c6d0b54      {"SAME": 131}  diff: 
+rev  df75656      {"SAME": 131}  diff: 
+pair e0416a3      {"NA": 131}  diff: 
+pair e444b2c      {"NA": 131}  diff: 
+pair f0e3da3      {"NA": 129, "SAME": 2}  diff: 
+pair f5f5479      {"NA": 131}  diff: 
+pair f7cfe25      {"NA": 131}  diff: 
+rev  fe45029      {"SAME": 131}  diff: 
+g4   oe-0.9.9-19  {"DIFF": 131}  diff: 6.1/CVE-2024-53173 6.1/CVE-2024-56647 6.1/CVE-2024-57903 6.1/CVE-2025-21913 6.1/CVE-2025-22063 6.1/CVE-2025-38100
+g4   v0.9.10      {"SAME": 127, "DIFF": 3, "LOUD": 1}  diff: 6.12/CVE-2025-38643 6.6/CVE-2025-38349 6.6/CVE-2026-43074

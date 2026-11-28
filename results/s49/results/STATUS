@@ -1,0 +1,120 @@
+[2026-11-09T13:12:33Z] chain: restart 9 Nov (previous smoke archived in /home/test/s49/invalid-20261108-basecheck-gitindex)
+[2026-11-09T13:12:34Z] chain: smoke: 6.1/CVE-2023-52926,6.1/CVE-2023-53292,6.1/CVE-2023-54227,6.6/CVE-2023-52926,6.6/CVE-2024-26686,6.6/CVE-2024-41080,6.12/CVE-2024-14027,6.12/CVE-2025-21833,6.12/CVE-2025-38621,6.19/CVE-2026-23248,6.19/CVE-2026-23311,6.19/CVE-2026-23332
+[2026-11-09T13:12:35Z] start workers=6 jobs=12 partA=237 doneA=0 doneB=0
+[2026-11-09T13:16:37Z] DONE A and B
+[2026-11-09T13:29:57Z] chain: smoke gate passed; frozen; full run starts
+[2026-11-09T13:29:57Z] start workers=12 jobs=2445 partA=237 doneA=0 doneB=0
+[2026-11-09T13:45:29Z] progress 25 fixes this session
+[2026-11-09T13:56:32Z] progress 50 fixes this session
+[2026-11-09T14:05:01Z] progress 75 fixes this session
+[2026-11-09T14:15:56Z] progress 100 fixes this session
+[2026-11-09T14:28:18Z] progress 125 fixes this session
+[2026-11-09T14:45:46Z] progress 150 fixes this session
+[2026-11-09T15:03:11Z] progress 175 fixes this session
+[2026-11-09T15:22:08Z] progress 200 fixes this session
+[2026-11-09T15:36:59Z] progress 225 fixes this session
+[2026-11-09T15:48:30Z] progress 250 fixes this session
+[2026-11-09T15:58:32Z] progress 275 fixes this session
+[2026-11-09T16:08:49Z] progress 300 fixes this session
+[2026-11-09T16:17:55Z] progress 325 fixes this session
+[2026-11-09T16:28:22Z] progress 350 fixes this session
+[2026-11-09T16:36:28Z] progress 375 fixes this session
+[2026-11-09T16:44:18Z] progress 400 fixes this session
+[2026-11-09T16:53:46Z] progress 425 fixes this session
+[2026-11-09T17:04:30Z] progress 450 fixes this session
+[2026-11-09T17:14:55Z] progress 475 fixes this session
+[2026-11-09T17:23:14Z] progress 500 fixes this session
+[2026-11-09T17:31:56Z] progress 525 fixes this session
+[2026-11-09T17:39:50Z] progress 550 fixes this session
+[2026-11-09T17:48:14Z] progress 575 fixes this session
+[2026-11-09T17:55:13Z] progress 600 fixes this session
+[2026-11-09T18:00:58Z] progress 625 fixes this session
+[2026-11-09T18:08:26Z] progress 650 fixes this session
+[2026-11-09T18:15:21Z] progress 675 fixes this session
+[2026-11-09T18:22:20Z] progress 700 fixes this session
+[2026-11-09T18:29:43Z] progress 725 fixes this session
+[2026-11-09T18:37:19Z] progress 750 fixes this session
+[2026-11-09T18:42:43Z] progress 775 fixes this session
+[2026-11-09T18:49:00Z] progress 800 fixes this session
+[2026-11-09T18:57:04Z] progress 825 fixes this session
+[2026-11-09T19:05:29Z] progress 850 fixes this session
+[2026-11-09T19:16:33Z] progress 875 fixes this session
+[2026-11-09T19:27:25Z] progress 900 fixes this session
+[2026-11-09T19:37:06Z] progress 925 fixes this session
+[2026-11-09T19:48:20Z] progress 950 fixes this session
+[2026-11-09T19:57:43Z] progress 975 fixes this session
+[2026-11-09T20:06:58Z] progress 1000 fixes this session
+[2026-11-09T20:16:50Z] progress 1025 fixes this session
+[2026-11-09T20:26:01Z] progress 1050 fixes this session
+[2026-11-09T20:37:54Z] progress 1075 fixes this session
+[2026-11-09T20:55:33Z] progress 1100 fixes this session
+[2026-11-09T21:14:44Z] progress 1125 fixes this session
+[2026-11-09T21:35:14Z] progress 1150 fixes this session
+[2026-11-09T21:50:00Z] progress 1175 fixes this session
+[2026-11-09T22:05:28Z] progress 1200 fixes this session
+[2026-11-09T22:22:22Z] progress 1225 fixes this session
+[2026-11-09T22:36:34Z] progress 1250 fixes this session
+[2026-11-09T22:50:50Z] progress 1275 fixes this session
+[2026-11-09T23:10:33Z] progress 1300 fixes this session
+[2026-11-09T23:24:49Z] progress 1325 fixes this session
+[2026-11-09T23:40:46Z] progress 1350 fixes this session
+[2026-11-09T23:54:03Z] progress 1375 fixes this session
+[2026-11-10T00:06:37Z] progress 1400 fixes this session
+[2026-11-10T00:15:04Z] progress 1425 fixes this session
+[2026-11-10T00:23:14Z] progress 1450 fixes this session
+[2026-11-10T00:31:12Z] progress 1475 fixes this session
+[2026-11-10T00:39:22Z] progress 1500 fixes this session
+[2026-11-10T00:47:18Z] progress 1525 fixes this session
+[2026-11-10T00:55:47Z] progress 1550 fixes this session
+[2026-11-10T01:05:17Z] progress 1575 fixes this session
+[2026-11-10T01:12:50Z] progress 1600 fixes this session
+[2026-11-10T01:22:59Z] progress 1625 fixes this session
+[2026-11-10T01:37:27Z] progress 1650 fixes this session
+[2026-11-10T01:52:37Z] progress 1675 fixes this session
+[2026-11-10T02:04:50Z] progress 1700 fixes this session
+[2026-11-10T02:17:01Z] progress 1725 fixes this session
+[2026-11-10T02:29:41Z] progress 1750 fixes this session
+[2026-11-10T02:41:25Z] progress 1775 fixes this session
+[2026-11-10T02:53:04Z] progress 1800 fixes this session
+[2026-11-10T03:05:19Z] progress 1825 fixes this session
+[2026-11-10T03:19:43Z] progress 1850 fixes this session
+[2026-11-10T03:31:51Z] progress 1875 fixes this session
+[2026-11-10T03:45:06Z] progress 1900 fixes this session
+[2026-11-10T03:57:07Z] progress 1925 fixes this session
+[2026-11-10T04:10:46Z] progress 1950 fixes this session
+[2026-11-10T04:23:48Z] progress 1975 fixes this session
+[2026-11-10T04:32:54Z] progress 2000 fixes this session
+[2026-11-10T04:44:28Z] progress 2025 fixes this session
+[2026-11-10T04:56:20Z] progress 2050 fixes this session
+[2026-11-10T05:11:32Z] progress 2075 fixes this session
+[2026-11-10T05:24:09Z] progress 2100 fixes this session
+[2026-11-10T05:34:39Z] progress 2125 fixes this session
+[2026-11-10T05:51:36Z] progress 2150 fixes this session
+[2026-11-10T06:04:03Z] progress 2175 fixes this session
+[2026-11-10T06:16:18Z] progress 2200 fixes this session
+[2026-11-10T06:29:20Z] progress 2225 fixes this session
+[2026-11-10T06:43:35Z] progress 2250 fixes this session
+[2026-11-10T06:58:44Z] progress 2275 fixes this session
+[2026-11-10T07:11:27Z] progress 2300 fixes this session
+[2026-11-10T07:24:03Z] progress 2325 fixes this session
+[2026-11-10T07:33:52Z] progress 2350 fixes this session
+[2026-11-10T07:51:08Z] progress 2375 fixes this session
+[2026-11-10T08:02:15Z] progress 2400 fixes this session
+[2026-11-10T08:13:29Z] progress 2425 fixes this session
+[2026-11-10T08:19:04Z] DONE A and B
+s49_base.sh: OK
+s49_one.sh: OK
+precond.py: OK
+s49_run.py: OK
+scope_diff_a2.py: OK
+s48_score_a2.py: OK
+linecheck_a3.py: OK
+mkl.sh: OK
+recount.py: OK
+fix-patch-lines: OK
+basecheck.sh: OK
+BASECHECK 6.1 OK files=88897
+BASECHECK 6.6 OK files=92256
+BASECHECK 6.12 OK files=97536
+BASECHECK 6.19 OK files=103436
+[2026-11-10T08:38:39Z] chain: chain finished

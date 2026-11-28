@@ -1,0 +1,5 @@
+# Raw console logs keep their CRLF bytes, as recorded and hashed
+results/s49/results/loadcheck/logs/** -text
+results/s49/results/stalebind/logs/** -text
+*.console -text
+results/s51/advisory-check-*/** -text

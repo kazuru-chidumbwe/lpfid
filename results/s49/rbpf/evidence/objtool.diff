@@ -1,0 +1,10 @@
+--- /opt/atlas/s12/pristine/linux-6.19/tools/objtool/klp-diff.c	2026-02-08 21:03:27.000000000 +0000
++++ /opt/atlas/s12/work/w1/6.19/tools/objtool/klp-diff.c	2026-11-10 09:09:08.557101163 +0000
+@@ -250,6 +250,7 @@
+ 		"_rs.",
+ 		"descriptor.",
+ 		"CSWTCH.",
++		"jumptable.",
+ 	};
+ 
+ 	if (!is_object_sym(sym) || !is_local_sym(sym))

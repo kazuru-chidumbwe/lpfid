@@ -1,0 +1,5 @@
+[2026-11-10T17:36:31Z] waiting for ~/s49/c1/C1-DONE
+[2026-11-10T17:36:31Z] C1-DONE seen; listing modules
+[2026-11-10T17:36:31Z] 11 modules
+[2026-11-10T17:36:32Z] scanned 11; with stale refs 6; with unpatched targets 2
+[2026-11-10T17:36:32Z] DONE

@@ -1,0 +1,2 @@
+FROM s49-openeuler-22.03-lts-sp4-arm64
+RUN dnf -y --allowerasing --disablerepo="update*" distro-sync gcc cpp libgcc libgomp libstdc++ 2>&1 | tail -3; rpm -q gcc

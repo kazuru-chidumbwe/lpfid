@@ -1,0 +1,25 @@
+#!/bin/busybox sh
+# S48 cross-check: does Amazon 6.12.40 accept a kpatch-build 0.9.10 livepatch whose function table is empty, and
+# what runs afterwards? Loads livepatch-xd-put_pid.ko and livepatch-xd-check_object_size.ko, reads livepatch sysfs
+# and dmesg, and traces put_pid (called when a task exits) before and after.
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev; mount -t debugfs debugfs /sys/kernel/debug
+T=/sys/kernel/debug/tracing
+say(){ echo "XDDYN $*"; }
+say "uname $(uname -r)"
+trace(){ echo nop > $T/current_tracer; echo > $T/trace; echo put_pid > $T/set_graph_function
+  echo function_graph > $T/current_tracer; echo 1 > $T/tracing_on; for i in 1 2 3; do /bin/true; done; echo 0 > $T/tracing_on
+  grep -v "^#" $T/trace | grep -E "put_pid|kmem_cache_free|lfence" | head -12 | sed "s/^/XDDYN $1 | /"; }
+trace A
+for m in put_pid check_object_size; do
+  insmod /livepatch-xd-$m.ko 2>&1 | sed "s/^/XDDYN insmod $m: /"; say "insmod $m rc=$?"
+done
+sleep 3
+for p in /sys/kernel/livepatch/*; do [ -d "$p" ] || continue; say "patch $(basename $p) enabled=$(cat $p/enabled) transition=$(cat $p/transition)"
+  find $p -mindepth 1 -maxdepth 3 -type d | sed "s#^#XDDYN  dir #"; done
+say "livepatch dirs: $(ls /sys/kernel/livepatch 2>&1 | tr "\n" " ")"
+say "modules: $(cat /proc/modules | cut -d\" \" -f1 | tr "\n" " ")"
+grep -E " put_pid(\.part\.0)?\b| __check_object_size(\.part\.0)?\b" /proc/kallsyms | sed "s/^/XDDYN kallsyms /"
+dmesg | grep -iE "livepatch|klp|xd_|taint|module" | tail -20 | sed "s/^/XDDYN dmesg: /"
+trace B
+say done; poweroff -f

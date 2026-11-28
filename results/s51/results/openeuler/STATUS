@@ -1,0 +1,126 @@
+[2026-11-16T08:29:49Z] start: 65 x86-64 units, 65 aarch64 modules
+[2026-11-16T08:29:49Z] smoke: kernel-4.19.90-2112.8.0.0131.oe1-ACC-1-1
+[2026-11-16T08:43:59Z] kernel-4.19.90-2112.8.0.0131.oe1-ACC-1-1:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T08:43:59Z] smoke unit kernel-4.19.90-2112.8.0.0131.oe1-ACC-1-1: source or module not published, next unit
+[2026-11-16T08:43:59Z] smoke: kernel-4.19.90-2207.2.0.0158.oe1-ACC-1-1
+[2026-11-16T08:59:02Z] kernel-4.19.90-2207.2.0.0158.oe1-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T08:59:02Z] smoke passed; frozen f05fa9367913a876
+[2026-11-16T09:25:34Z] kernel-4.19.90-2112.8.0.0131.oe1-ACC-1-1:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T09:25:34Z] kernel-4.19.90-2207.2.0.0158.oe1-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T09:51:01Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T10:11:25Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T10:16:44Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T10:49:51Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-4:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T11:15:02Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-5:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T11:41:46Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-6:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T11:41:56Z] kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-7:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T11:55:39Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T12:15:47Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-10:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T12:35:54Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-11:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T12:51:52Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-12:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T13:17:37Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-13:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T13:41:54Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-14:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T13:51:22Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-15:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T14:12:21Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-16:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T14:12:56Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-17:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T14:39:15Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T14:54:02Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-3:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T14:57:57Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-4:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T15:23:05Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-5:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T15:41:52Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-6:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T16:12:25Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-7:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T16:35:40Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-8:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T17:08:33Z] kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-9:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T17:23:59Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T17:37:09Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T17:55:00Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-3: 
+[2026-11-16T17:55:03Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-4: 
+[2026-11-16T17:55:07Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-5: 
+[2026-11-16T17:55:12Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-6: 
+[2026-11-16T17:55:16Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-7: 
+[2026-11-16T17:55:18Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-8: 
+[2026-11-16T17:55:45Z] kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-9: 
+[2026-11-16T17:55:53Z] kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-1: 
+[2026-11-16[2026-11-16T20:47:28Z] R void: tail after 17:54 UTC archived in void-enospc-2026-11-16 (disk full); kept 28 units
+[2026-11-16T20:47:36Z] R resume: 37 x86-64 units left, 2 workers, disk 94 GB free
+[2026-11-16T20:47:38Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:47:39Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-5:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:47:41Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-7:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:07Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-9:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T20:48:09Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-10:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:38Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-12:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T20:48:39Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:41Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-5:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:42Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-7:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:44Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-9:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:45Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-2:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:47Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:48:57Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6:       1 "verdict": "SCOPE_CANDIDATE" 
+[2026-11-16T20:48:58Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-2:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:00Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-4:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:08Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-4:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:09Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-6:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:11Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-8:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:12Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-6:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T20:49:12Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-1:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:13Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-8:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:14Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-11:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:15Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-2:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:15Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-2:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:17Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-4:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:18Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-6:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:20Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-8:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:21Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-1:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:23Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:24Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-5:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:26Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-1:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:27Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:28Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-4:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T20:49:29Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-5:       1 "verdict": "NOT_SCORED" 
+[2026-11-16T20:49:42Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-7:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T20:50:48Z] R resume1 void: builder images pruned in the reclaim, docker run failed; rows removed, logs in void-enospc-2026-11-16/resume1-noimage
+[2026-11-16T20:58:25Z] R image s40-openeuler-22.03-lts-sp2-osgcc: gcc (GCC) 10.3.1
+[2026-11-16T21:05:56Z] R image s40-openeuler-22.03-lts-sp3-osgcc: gcc (GCC) 10.3.1
+[2026-11-16T21:13:26Z] R image s40-openeuler-22.03-lts-sp4-osgcc: gcc (GCC) 10.3.1
+[2026-11-16T21:20:14Z] R image s40-openeuler-24.03-lts: gcc (GCC) 12.3.1 (openEuler 12.3.1-30.oe2403)
+[2026-11-16T21:26:36Z] R image s40-openeuler-24.03-lts-sp1: gcc (GCC) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)
+[2026-11-16T21:26:36Z] R images ready; starting resume
+[2026-11-16T21:26:37Z] R resume: 37 x86-64 units left, 2 workers, disk 89 GB free
+[2026-11-16T21:41:08Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-4:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T21:41:23Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-3:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T21:56:51Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-5:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T21:57:24Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-6:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T22:13:45Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-8:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T22:14:22Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-7:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T22:14:46Z] R kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-9:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T22:31:47Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-10:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T22:32:14Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-12:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T22:32:49Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-16T22:47:13Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-3:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T22:49:19Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-11:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:05:15Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-5:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:05:45Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-2:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:22:27Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-4:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:27:29Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-7:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:37:50Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-6:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:43:16Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-9:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:55:00Z] R kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-8:       1 "verdict": "PARTIAL_HEADER" 
+[2026-11-16T23:55:16Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T00:07:45Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T00:08:59Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4:       1 "verdict": "SCOPE_CANDIDATE" 
+[2026-11-17T00:09:08Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6:       1 "verdict": "SCOPE_CANDIDATE" 
+[2026-11-17T00:23:44Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T00:24:22Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3:       1 "verdict": "SCOPE_CANDIDATE" 
+[2026-11-17T00:41:58Z] R kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-5:       1 "verdict": "SCOPE_CANDIDATE" 
+[2026-11-17T00:43:33Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-4:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T00:43:46Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-6:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T00:56:06Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:01:01Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-8:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:07:25Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-3:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:26:21Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-2:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:26:34Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-4:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:30:35Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-5:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:30:48Z] R kernel-6.6.0-28.0.0.34.oe2403-ACC-1-7:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:43:22Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-1:       1 "verdict": "SCOPE_COMPLETE" 
+[2026-11-17T01:51:45Z] R kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-3:       1 "verdict": "NOT_SCORED" 
+[2026-11-17T01:54:05Z] R OE DONE:       5 "verdict": "NOT_SCORED"      11 "verdict": "PARTIAL_HEADER"       4 "verdict": "SCOPE_CANDIDATE"      45 "verdict": "SCOPE_COMPLETE"  ; stale rows 130; arm modules 65

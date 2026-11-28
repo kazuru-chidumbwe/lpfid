@@ -1,0 +1,10 @@
+[2026-11-10T09:01:51Z] start
+[2026-11-10T09:02:04Z] helper built 5e0a47e38bcdfdca
+[2026-11-10T09:49:09Z] control: rc 0 ko ['lp2026_31525.ko'] restored True 
+[2026-11-10T09:49:11Z] s11 boot
+[2026-11-10T09:49:25Z] s11 qemu rc 0
+[2026-11-10T09:49:25Z] s11: A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 
+[2026-11-10T09:49:25Z] control boot
+[2026-11-10T09:49:33Z] control qemu rc 0
+[2026-11-10T09:49:33Z] control: A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 A sdiv32(S32_MIN,2)=0x40000000,0x40000000,0x40000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32 B sdiv32(S32_MIN,2)=0xc0000000,0xc0000000,0xc0000000 jited=0 func=__bpf_prog_run32 
+[2026-11-10T09:49:33Z] DONE

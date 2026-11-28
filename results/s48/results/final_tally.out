@@ -1,0 +1,31 @@
+amzn-heldout  frozen   rows 119 COMPLETE=107 CANDIDATE=0 HEADER=3 FAIL=4 MODULE=5
+amzn-heldout  addenda  rows 119 COMPLETE=107 CANDIDATE=0 HEADER=3 FAIL=4 MODULE=5
+amzn-census   frozen   rows 256 COMPLETE=215 CANDIDATE=0 HEADER=7 FAIL=23 MODULE=11
+amzn-census   addenda  rows 256 COMPLETE=220 CANDIDATE=0 HEADER=7 FAIL=18 MODULE=11
+rhel          frozen   rows  14 COMPLETE=4 CANDIDATE=8 HEADER=0 FAIL=2 MODULE=0
+rhel          addenda  rows  14 COMPLETE=14 CANDIDATE=0 HEADER=0 FAIL=0 MODULE=0
+openeuler     frozen   rows   7 COMPLETE=5 CANDIDATE=1 HEADER=1 FAIL=0 MODULE=0
+openeuler     addenda  rows   7 COMPLETE=5 CANDIDATE=1 HEADER=1 FAIL=0 MODULE=0
+anolis        frozen   rows  39 COMPLETE=39 CANDIDATE=0 HEADER=0 FAIL=0 MODULE=0
+anolis        addenda  rows  39 COMPLETE=39 CANDIDATE=0 HEADER=0 FAIL=0 MODULE=0
+TOTAL frozen: COMPLETE=370 CANDIDATE=9 HEADER=11 FAIL=29 MODULE=16 | judged 379, candidate 9, rate 0.0237, Wilson95 [0.0125, 0.0445]
+  unique (distribution, patch): 117, candidate 9, Wilson95 [0.0410, 0.1398]
+TOTAL addenda: COMPLETE=385 CANDIDATE=1 HEADER=11 FAIL=22 MODULE=16 | judged 386, candidate 1, rate 0.0026, Wilson95 [0.0005, 0.0145]
+  unique (distribution, patch): 120, candidate 1, Wilson95 [0.0015, 0.0457]
+C1 rows: 397
+C1 rows differ: 0
+C2 funcs differ: 0
+C2 funcs equal: 1146
+C2 funcs no_ref: 101
+C2 note: no reference dir: 2
+C2 rows amzn: 336
+C2 rows anolis: 38
+C2 rows openeuler: 7
+C2 rows rhel: 14
+C3 agree funcs: 736
+C3 only_kpatch funcs: 0
+C3 only_ours funcs: 85
+C3 rows amzn: 336
+C3 rows exact: 316
+C4 caught: 397
+C4 rows: 397

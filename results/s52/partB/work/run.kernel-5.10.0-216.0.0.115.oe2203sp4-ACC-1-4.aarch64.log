@@ -1,0 +1,11 @@
+[14:56:09] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 download shipped module patch-kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64.rpm
+[14:56:12] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 shipped .ko: 1
+[14:56:12] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 download source rpm
+[14:57:50] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 install src.rpm + rpmbuild -bp (prep kernel source)
+[14:58:19] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 kdir=/root/rpmbuild/BUILD/kernel-5.10.0/linux-5.10.0-216.0.0.115.aarch64
+[14:59:53] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 config=vendor-rpm:OS 9be93beb487cd613 3/3
+[15:01:06] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 S48: O, P and L compiles of the files the cumulative patch set changes (xflags=-fno-reorder-blocks-and-partition)
+[15:01:07] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 touched: drivers/base/firmware_loader/main.o kernel/padata.o mm/mmap.o net/ipv4/tcp_output.o 
+[15:24:54] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 target modules: 0 wanted, 0 found
+[15:24:54] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 vmlinux: yes
+[15:24:56] S40 kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4.aarch64 PKG DONE ko=1

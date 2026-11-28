@@ -1,0 +1,34 @@
+#!/bin/busybox sh
+# S48 dynamic check, run as /init in the openEuler 22.03 SP4 kernel 5.10.0-216.0.0.115 (KVM, initramfs only).
+# Phase A: helper module under the function-graph tracer, unpatched. Phase B: the shipped ACC-1-6 hotpatch loaded
+# and enabled (openEuler loads a hotpatch disabled; syscare enables it), its patched-function list read from sysfs,
+# then the helper again. openEuler 5.10 livepatch writes the jump into the old function itself (not via ftrace).
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+mount -t debugfs debugfs /sys/kernel/debug
+T=/sys/kernel/debug/tracing
+say(){ echo "S48DYN $*"; }
+say "uname $(uname -r)"
+graph(){ # <phase>
+  echo 0 > $T/tracing_on; echo nop > $T/current_tracer; echo > $T/trace
+  echo padata_free_shell > $T/set_graph_function; echo padata_set_cpumask >> $T/set_graph_function
+  echo function_graph > $T/current_tracer; echo 1 > $T/tracing_on
+  insmod /padtest.ko 2>&1 | sed "s/^/S48DYN $1 insmod: /"
+  echo 0 > $T/tracing_on
+  say "$1 trace begin"; grep -v '^#' $T/trace | grep -E 'padata|synchronize_rcu|mutex_lock|\}' | sed "s/^/S48DYN $1 | /"
+  say "$1 trace end"; echo nop > $T/current_tracer; echo > $T/trace
+}
+say "kallsyms before: $(grep -E ' (padata_free_shell(\.part\.0)?|padata_replace)$' /proc/kallsyms | tr '\n' ';')"
+graph A
+insmod /hotpatch.ko 2>&1 | sed 's/^/S48DYN hotpatch insmod: /'
+P=$(ls -d /sys/kernel/livepatch/* | head -1)
+say "livepatch $(basename $P) loaded enabled=$(cat $P/enabled)"
+echo 1 > $P/enabled 2>&1 | sed 's/^/S48DYN enable: /'
+i=0; while [ "$(cat $P/transition 2>/dev/null)" = 1 ] && [ $i -lt 30 ]; do sleep 1; i=$((i+1)); done
+say "livepatch enabled=$(cat $P/enabled) transition=$(cat $P/transition 2>/dev/null) after ${i}s"
+find $P -mindepth 2 -maxdepth 3 -type d | sed "s#^#S48DYN klp-func #"
+say "kallsyms after: $(grep -E 'padata_free_shell|padata_replace' /proc/kallsyms | tr '\n\t' '; ')"
+dmesg | grep -iE 'livepatch|klp|vmlinux_7ec1' | sed 's/^/S48DYN dmesg: /'
+graph B
+say "done"
+poweroff -f

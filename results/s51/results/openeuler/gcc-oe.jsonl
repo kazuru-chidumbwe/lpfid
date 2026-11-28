@@ -1,0 +1,60 @@
+{"pkg": "kernel-4.19.90-2207.2.0.0158.oe1-ACC-1-1", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-1", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-2", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-4", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-5", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-6", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-4.19.90-2312.1.0.0255.oe2003sp4-ACC-1-7", "module_gcc": "GCC: (GNU) 7.3.0", "ref_gcc": "GCC: (GNU) 7.3.0"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-1", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-10", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-11", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-12", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-13", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-14", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-16", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-17", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-2", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-3", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-5", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-6", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-7", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-8", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-136.12.0.86.oe2203sp1-ACC-1-9", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-1", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-2", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-4", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-3", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-5", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-6", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-8", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-7", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-153.12.0.92.oe2203sp2-ACC-1-9", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-10", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-12", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-1", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-3", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-11", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-5", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-2", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-4", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-7", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-6", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-9", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-182.0.0.95.oe2203sp3-ACC-1-8", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-2", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-1", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-4", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-6", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-2", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-3", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-5.10.0-216.0.0.115.oe2203sp4-ACC-1-5", "module_gcc": "GCC: (GNU) 10.3.1", "ref_gcc": "GCC: (GNU) 10.3.1"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-4", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-6", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-1", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-8", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-3", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-2", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)"}
+{"pkg": "kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-4", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-5", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-28.0.0.34.oe2403-ACC-1-7", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-30.oe2403)"}
+{"pkg": "kernel-6.6.0-72.0.0.76.oe2403sp1-ACC-1-1", "module_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)", "ref_gcc": "GCC: (GNU) 12.3.1 (openEuler 12.3.1-62.oe2403sp1)"}

@@ -1,0 +1,18 @@
+#!/bin/busybox sh
+# S49 R-bpf, /init in the 6.19 pin kernel (KVM, initramfs only): helper unpatched, then with /hotpatch.ko enabled.
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+say(){ echo "S49BPF $*"; }
+say "uname $(uname -r) module $(cat /hotpatch.name)"
+say "kallsyms before: $(grep -E ' (___bpf_prog_run|jumptable\.[0-9]+|__bpf_prog_run32)$' /proc/kallsyms | tr '\n\t' '; ')"
+insmod /bpfdiv.ko phase=A 2>/dev/null; dmesg | grep 'S49BPF A' | sed 's/^.*S49BPF/S49BPF/'
+insmod /hotpatch.ko 2>&1 | sed 's/^/S49BPF hotpatch insmod: /'
+P=$(ls -d /sys/kernel/livepatch/* 2>/dev/null | head -1)
+i=0; while [ "$(cat $P/transition 2>/dev/null)" = 1 ] && [ $i -lt 60 ]; do sleep 1; i=$((i+1)); done
+say "livepatch $(basename "$P") enabled=$(cat $P/enabled 2>/dev/null) transition=$(cat $P/transition 2>/dev/null) after ${i}s"
+find $P -mindepth 2 -maxdepth 3 -type d 2>/dev/null | sed "s#^#S49BPF klp-func #"
+say "kallsyms after: $(grep -E '(___bpf_prog_run|jumptable\.[0-9]+)' /proc/kallsyms | tr '\n\t' '; ')"
+insmod /bpfdiv.ko phase=B 2>/dev/null; dmesg | grep 'S49BPF B' | sed 's/^.*S49BPF/S49BPF/'
+dmesg | grep -iE 'livepatch|klp' | sed 's/^/S49BPF dmesg: /'
+say done
+poweroff -f

@@ -1,0 +1,7 @@
+make: Entering directory '/x/kd/usr/src/kernels/5.10.0-216.0.0.115.oe2203sp4.x86_64'
+  CC [M]  /x/mod/padtest.o
+  MODPOST /x/mod/Module.symvers
+  CC [M]  /x/mod/padtest.mod.o
+  LD [M]  /x/mod/padtest.ko
+make: Leaving directory '/x/kd/usr/src/kernels/5.10.0-216.0.0.115.oe2203sp4.x86_64'
+gcc (GCC) 10.3.1

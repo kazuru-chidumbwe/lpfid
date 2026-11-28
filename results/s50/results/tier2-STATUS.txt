@@ -1,0 +1,12 @@
+[2026-11-16T10:33:46Z] start: 7 builds planned: c608faf, fe45029
+[2026-11-16T10:56:14Z] s50-rev-c608faf-gcc-13 6.6 CVE-2025-38349 OK 1345s
+[2026-11-16T10:56:26Z] c608faf 6.6/CVE-2025-38349 build_ok=True identical=False detected_by=['binding'] load=LOADED_ENABLED
+[2026-11-16T11:08:16Z] s50-rev-c608faf-gcc-13 6.6 CVE-2026-43074 OK 687s
+[2026-11-16T11:08:28Z] c608faf 6.6/CVE-2026-43074 build_ok=True identical=False detected_by=['binding'] load=LOADED_ENABLED
+[2026-11-16T11:30:36Z] s50-rev-fe45029-gcc-13 6.6 CVE-2026-89784 OK 1325s
+[2026-11-16T11:30:44Z] fe45029 6.6/CVE-2026-89784 build_ok=True identical=False detected_by=[] load=LOADED_ENABLED
+[2026-11-16T11:55:06Z] s50-rev-fe45029-gcc-13 6.12 CVE-2025-71305 OK 1411s
+[2026-11-16T11:55:17Z] fe45029 6.12/CVE-2025-71305 build_ok=True identical=False detected_by=[] load=LOADED_ENABLED
+[2026-11-16T12:06:20Z] s50-rev-fe45029-gcc-13 6.6 CVE-2026-45948 OK 659s
+[2026-11-16T12:06:32Z] fe45029 6.6/CVE-2026-45948 build_ok=True identical=False detected_by=[] load=LOADED_ENABLED
+[2026-11-16T12:06:32Z] TIER2 DONE
