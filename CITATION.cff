@@ -13,8 +13,8 @@ version: "1.3.1"
 date-released: "2026-11-29"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24630493
-    description: Zenodo DOI of version 1.3.0 (the DOI of 1.3.1 is added once minted)
+    value: 10.5281/zenodo.24644743
+    description: Zenodo DOI of version 1.3.1
   - type: doi
     value: 10.5281/zenodo.23408955
     description: Zenodo concept DOI (resolves to the latest version)

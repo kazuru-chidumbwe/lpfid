@@ -106,5 +106,5 @@ Code: MIT, see [`LICENSE`](LICENSE). Data in `results/`, `faults/` and `preregis
 
 ## Citation
 
-Please cite the archived version (1.3.1). The concept DOI https://doi.org/10.5281/zenodo.23408955 resolves to the
-latest version, and version 1.3.0 is https://doi.org/10.5281/zenodo.24630493. `CITATION.cff` carries the metadata.
+Please cite the archived version: https://doi.org/10.5281/zenodo.24644743 (version 1.3.1). The concept DOI
+https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the metadata.
