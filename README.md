@@ -79,6 +79,8 @@ The binding check's naming rules can be switched off one at a time with `LPFID_D
 | Packages that ship no module | `results/s46/`, `preregistration/S46-post-frame.md` |
 | RHEL 10 modules built by klp-build. Red Hat's packages may not be redistributed, so each module is identified by its SHA-256 in `releases/<release>/meta.json` | `results/s47/`, `preregistration/S47-shipped-rhel10.md` |
 | SUSE reference objects against SUSE's shipped kernels, by function size (no SUSE package is included) | `results/s54-size/` |
+| SUSE triage of the units the scope check flags and of the partial units (78 candidates, 492 partial units): true changed lines in the patched source, caller checks on the reference objects and SUSE's shipped kernels, SUSE's livepatch sources, CVE records, and the commits behind "outside the claimed fix" | `results/s54-triage/`, `results/s54-partial-triage/`, `WITHHELD-v131.md` |
+| SUSE's own kernels under KVM with SUSE's livepatches: what runs when the eventpoll and AF_ALG AEAD paths are triggered | `results/s54-live/` |
 | kpatch's clone rule: upstream `create-diff-object` on the openEuler objects, and synthetic fixes built with Amazon's kpatch-build | `results/s48/dyn/evidence/`, `results/s48/xd/` |
 | Real stable fixes that meet the clone precondition, the modules kpatch-build and klp-build built from them, and their load check | `results/s49/results/results-A.jsonl`, `results/s49/results/results-B.public.jsonl`, `results/s49/results/results-confirm.public.jsonl`, `results/s49/results/loadcheck/rows.public.jsonl`, `preregistration/S49-scope-real-fixes.md`, `results/s49/WITHHELD.md` |
 | A wrong `pwq_cache` binding from kpatch-build v0.9.10 | `results/case-43074.md`, `runtime/case-43074/` |
@@ -104,5 +106,5 @@ Code: MIT, see [`LICENSE`](LICENSE). Data in `results/`, `faults/` and `preregis
 
 ## Citation
 
-Please cite the archived version: https://doi.org/10.5281/zenodo.24630493 (version 1.3.0). The concept DOI
-https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the metadata.
+Please cite the archived version (1.3.1). The concept DOI https://doi.org/10.5281/zenodo.23408955 resolves to the
+latest version, and version 1.3.0 is https://doi.org/10.5281/zenodo.24630493. `CITATION.cff` carries the metadata.

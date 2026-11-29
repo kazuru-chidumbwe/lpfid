@@ -1,0 +1,7 @@
+[2026-11-29T06:01:04Z] start kernel-livepatch-6_4_0-150600_23_22-default-10-150600.2.2 on 6.4.0-150600.23.22
+[2026-11-29T06:01:13Z] module ctr not found (built in?)
+[2026-11-29T06:01:14Z] load order:  af_alg.ko algif_aead.ko gcm.ko gf128mul.ko ghash_generic.ko cryptd.ko crypto_simd.ko aesni_intel.ko exfat.ko
+[2026-11-29T06:01:14Z] booting
+[2026-11-29T06:01:17Z] qemu rc 0
+[2026-11-29T06:01:17Z] result lines 55
+[2026-11-29T06:01:17Z] DONE

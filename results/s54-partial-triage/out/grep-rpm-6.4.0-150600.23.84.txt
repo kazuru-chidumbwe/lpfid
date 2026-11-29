@@ -1,0 +1,30 @@
+== aa_may_manage_policy
+./security/apparmor/include/policy.h:375: int aa_may_manage_policy(struct aa_label *label, struct aa_ns *ns,   [in: int aa_may_manage_policy(struct aa_label *label, struct aa_ns *ns,]
+./security/apparmor/policy.c:843: * aa_may_manage_policy - can the current task manage policy   [in: bool aa_current_policy_admin_capable(struct aa_ns *ns)]
+./security/apparmor/policy.c:849: int aa_may_manage_policy(struct aa_label *label, struct aa_ns *ns, u32 mask)   [in: int aa_may_manage_policy(struct aa_label *label, struct aa_ns *ns, u32 mask)]
+./security/apparmor/apparmorfs.c:426: error = aa_may_manage_policy(label, ns, mask);   [in: static ssize_t policy_update(u32 mask, const char __user *buf, size_t size,]
+./security/apparmor/apparmorfs.c:489: error = aa_may_manage_policy(label, ns, AA_MAY_REMOVE_POLICY);   [in: static ssize_t profile_remove(struct file *f, const char __user *buf,]
+./security/apparmor/apparmorfs.c:1809: error = aa_may_manage_policy(label, NULL, AA_MAY_LOAD_POLICY);   [in: static int ns_mkdir_op(struct mnt_idmap *idmap, struct inode *dir,]
+./security/apparmor/apparmorfs.c:1858: error = aa_may_manage_policy(label, NULL, AA_MAY_LOAD_POLICY);   [in: static int ns_rmdir_op(struct inode *dir, struct dentry *dentry)]
+== iscsi_encode_text_output
+./drivers/target/iscsi/iscsi_target_nego.c:897: ret = iscsi_encode_text_output(   [in: static int iscsi_target_handle_csg_zero(]
+./drivers/target/iscsi/iscsi_target_nego.c:984: ret = iscsi_encode_text_output(   [in: static int iscsi_target_handle_csg_one(struct iscsit_conn *conn, struct iscsi_lo]
+./drivers/target/iscsi/iscsi_target_parameters.c:1422: int iscsi_encode_text_output(   [in: int iscsi_encode_text_output(]
+./drivers/target/iscsi/iscsi_target_parameters.h:49: extern int iscsi_encode_text_output(u8, u8, char *, u32 *,   [in: extern int iscsi_encode_text_output(u8, u8, char *, u32 *,]
+== tls_strp_msg_load
+./net/tls/tls.h:199: bool tls_strp_msg_load(struct tls_strparser *strp, bool force_refresh);   [in: int tls_sw_fallback_init(struct sock *sk,]
+./net/tls/tls_strp.c:483: bool tls_strp_msg_load(struct tls_strparser *strp, bool force_refresh)   [in: bool tls_strp_msg_load(struct tls_strparser *strp, bool force_refresh)]
+./net/tls/tls_sw.c:1376: if (unlikely(!tls_strp_msg_load(&ctx->strp, released)))   [in: tls_rx_rec_wait(struct sock *sk, struct sk_psock *psock, bool nonblock,]
+== tls_strp_msg_done
+./net/tls/tls.h:194: void tls_strp_msg_done(struct tls_strparser *strp);   [in: int tls_sw_fallback_init(struct sock *sk,]
+./net/tls/tls_strp.c:583: void tls_strp_msg_done(struct tls_strparser *strp)   [in: void tls_strp_msg_done(struct tls_strparser *strp)]
+./net/tls/tls_sw.c:1800: tls_strp_msg_done(&ctx->strp);   [in: static void tls_rx_rec_done(struct tls_sw_context_rx *ctx)]
+== tls_strp_check_rcv
+./net/tls/tls_main.c:708: tls_strp_check_rcv(&rx_ctx->strp);   [in: static int do_tls_setsockopt_conf(struct sock *sk, sockptr_t optval,]
+./net/tls/tls.h:193: void tls_strp_check_rcv(struct tls_strparser *strp);   [in: int tls_sw_fallback_init(struct sock *sk,]
+./net/tls/tls_strp.c:546: void tls_strp_check_rcv(struct tls_strparser *strp)   [in: void tls_strp_check_rcv(struct tls_strparser *strp)]
+./net/tls/tls_strp.c:570: tls_strp_check_rcv(strp);   [in: void tls_strp_data_ready(struct tls_strparser *strp)]
+./net/tls/tls_strp.c:579: tls_strp_check_rcv(strp);   [in: static void tls_strp_work(struct work_struct *w)]
+./net/tls/tls_strp.c:595: tls_strp_check_rcv(strp);   [in: void tls_strp_msg_done(struct tls_strparser *strp)]
+./net/tls/tls_sw.c:1347: tls_strp_check_rcv(&ctx->strp);   [in: tls_rx_rec_wait(struct sock *sk, struct sk_psock *psock, bool nonblock,]
+GREP-DONE

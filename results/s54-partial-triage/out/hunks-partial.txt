@@ -1,0 +1,408 @@
+====================================================================================================
+FIX 0008-apparmor-fix-unprivileged-local-user-can-do-privileg.patch units=201 left-out=['aa_may_manage_policy', 'policy_update']
+  security/apparmor/apparmorfs.c: @@ -412,7 +412,8 @@ static struct aa_loaddata *aa_simple_write_to_buffer(const char __user
+    [policy_update] -			     loff_t *pos, struct aa_ns *ns)
+    [policy_update] +			     loff_t *pos, struct aa_ns *ns,
+    [policy_update] +			     const struct cred *ocred)
+  security/apparmor/apparmorfs.c: @@ -423,7 +424,7 @@ static ssize_t policy_update(u32 mask, const char __user *buf, size_t 
+    [policy_update] -	error = aa_may_manage_policy(label, ns, mask);
+    [policy_update] +	error = aa_may_manage_policy(label, ns, ocred, mask);
+  security/apparmor/policy.c: @@ -863,14 +863,42 @@ bool aa_current_policy_admin_capable(struct aa_ns *ns)
+    [aa_may_manage_policy] +	if (cred->user_ns != ocred->user_ns)
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	if (!cap_issubset(cred->cap_inheritable, ocred->cap_inheritable))
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	if (!cap_issubset(cred->cap_permitted, ocred->cap_permitted))
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	if (!cap_issubset(cred->cap_effective, ocred->cap_effective))
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	if (!cap_issubset(cred->cap_bset, ocred->cap_bset))
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	if (!cap_issubset(cred->cap_ambient, ocred->cap_ambient))
+    [aa_may_manage_policy] +		return false;
+    [aa_may_manage_policy] +	return true;
+    [aa_may_manage_policy] +}
+====================================================================================================
+FIX HID-core-zero-initialize-the-report-buffer.patch units=18 left-out=['__hid_request']
+====================================================================================================
+FIX af_unix-Do-not-use-atomic-ops-for-unix_sk-sk-inflight.patch units=3 left-out=['dec_inflight', 'inc_inflight', 'inc_inflight_move_tail', 'unix_inflight', 'unix_notinflight']
+  net/unix/garbage.c: @@ -166,17 +166,18 @@ static void scan_children(struct sock *x, void (*func)(struct unix_s
+    [dec_inflight] -	atomic_long_dec(&usk->inflight);
+    [dec_inflight] +	usk->inflight--;
+    [inc_inflight] -	atomic_long_inc(&usk->inflight);
+    [inc_inflight] +	usk->inflight++;
+    [inc_inflight_move_tail] -	atomic_long_inc(&u->inflight);
+    [inc_inflight_move_tail] +	u->inflight++;
+    [inc_inflight_move_tail] +
+  net/unix/scm.c: @@ -53,12 +53,13 @@ void unix_inflight(struct user_struct *user, struct file *fp)
+    [unix_inflight] -		if (atomic_long_inc_return(&u->inflight) == 1) {
+    [unix_inflight] +		if (!u->inflight) {
+    [unix_inflight] +		u->inflight++;
+  net/unix/scm.c: @@ -75,10 +76,11 @@ void unix_notinflight(struct user_struct *user, struct file *fp)
+    [unix_notinflight] -		BUG_ON(!atomic_long_read(&u->inflight));
+    [unix_notinflight] +		BUG_ON(!u->inflight);
+    [unix_notinflight] -		if (atomic_long_dec_and_test(&u->inflight))
+    [unix_notinflight] +		u->inflight--;
+    [unix_notinflight] +		if (!u->inflight)
+====================================================================================================
+FIX af_unix-Replace-BUG_ON-with-WARN_ON_ONCE.patch units=3 left-out=['scan_children', 'unix_inflight', 'unix_notinflight']
+  net/unix/garbage.c: @@ -151,7 +151,7 @@ static void scan_children(struct sock *x
+    [scan_children] -			BUG_ON(!list_empty(&u->link));
+    [scan_children] +			WARN_ON_ONCE(!list_empty(&u->link));
+  net/unix/scm.c: @@ -55,10 +55,10 @@ void unix_inflight(struct user_struct *u
+    [unix_inflight] -			BUG_ON(!list_empty(&u->link));
+    [unix_inflight] +			WARN_ON_ONCE(!list_empty(&u->link));
+    [unix_inflight] -			BUG_ON(list_empty(&u->link));
+    [unix_inflight] +			WARN_ON_ONCE(list_empty(&u->link));
+  net/unix/scm.c: @@ -77,8 +77,8 @@ void unix_notinflight(struct user_struct
+    [unix_notinflight] -		BUG_ON(!u->inflight);
+    [unix_notinflight] -		BUG_ON(list_empty(&u->link));
+    [unix_notinflight] +		WARN_ON_ONCE(!u->inflight);
+    [unix_notinflight] +		WARN_ON_ONCE(list_empty(&u->link));
+====================================================================================================
+FIX af_unix-fix-lockdep-positive-in-sk_diag_dump_icons.patch units=3 left-out=['unix_state_double_lock']
+  net/unix/af_unix.c: @@ -1320,13 +1320,11 @@ static void unix_state_double_lock(struc
+    [unix_state_double_lock] -	if (sk1 < sk2) {
+    [unix_state_double_lock] -		unix_state_lock(sk1);
+    [unix_state_double_lock] -		unix_state_lock_nested(sk2);
+    [unix_state_double_lock] -	} else {
+    [unix_state_double_lock] -		unix_state_lock(sk2);
+    [unix_state_double_lock] -		unix_state_lock_nested(sk1);
+    [unix_state_double_lock] -	}
+    [unix_state_double_lock] +	if (sk1 > sk2)
+    [unix_state_double_lock] +		swap(sk1, sk2);
+    [unix_state_double_lock] +
+    [unix_state_double_lock] +	unix_state_lock(sk1);
+    [unix_state_double_lock] +	unix_state_lock_nested(sk2, U_LOCK_SECOND);
+====================================================================================================
+FIX block-bfq-fix-bfqq-uaf-in-bfq_limit_depth.patch units=22 left-out=['bfqq_request_over_limit']
+  block/bfq-iosched.c: @@ -582,23 +582,31 @@ static struct request *bfq_choose_req(struct bfq_data *bfqd,
+    [bfqq_request_over_limit] -static bool bfqq_request_over_limit(struct bfq_queue *bfqq, int limit)
+    [bfqq_request_over_limit] +static bool bfqq_request_over_limit(struct bfq_data *bfqd,
+    [bfqq_request_over_limit] +				    struct bfq_io_cq *bic, blk_opf_t opf,
+    [bfqq_request_over_limit] +				    unsigned int act_idx, int limit)
+    [bfqq_request_over_limit] -	struct bfq_data *bfqd = bfqq->bfqd;
+    [bfqq_request_over_limit] -	struct bfq_entity *entity = &bfqq->entity;
+    [bfqq_request_over_limit] -	int depth, level, alloc_depth = BFQ_LIMIT_INLINE_DEPTH;
+    [bfqq_request_over_limit] -	int class_idx = bfqq->ioprio_class - 1;
+    [bfqq_request_over_limit] +	int alloc_depth = BFQ_LIMIT_INLINE_DEPTH;
+    [bfqq_request_over_limit] +	struct bfq_entity *entity;
+    [bfqq_request_over_limit] +	struct bfq_queue *bfqq;
+    [bfqq_request_over_limit] -
+    [bfqq_request_over_limit] -	if (!entity->on_st_or_in_serv)
+    [bfqq_request_over_limit] -		return false;
+  block/bfq-iosched.c: @@ -643,7 +651,7 @@ static bool bfqq_request_over_limit(struct bfq_queue *bfqq, int limit)
+    [bfqq_request_over_limit] -			for (i = 0; i <= class_idx; i++) {
+    [bfqq_request_over_limit] +			for (i = 0; i <= bfqq->ioprio_class - 1; i++) {
+====================================================================================================
+FIX crypto-algif_aead-Revert-to-operating-out-of-place.patch units=238 left-out=['aead_sock_destruct']
+  crypto/algif_aead.c: @@ -450,7 +388,7 @@ static void aead_sock_destruct(struct so
+    [aead_sock_destruct] -	af_alg_pull_tsgl(sk, ctx->used, NULL, 0);
+    [aead_sock_destruct] +	af_alg_pull_tsgl(sk, ctx->used, NULL);
+    [aead_sock_destruct] --- a/crypto/algif_skcipher.c
+====================================================================================================
+FIX crypto-algif_aead-use-memcpy_sglist-instead-of-null-.patch units=238 left-out=['aead_accept_parent', 'aead_accept_parent_nokey', 'aead_bind', 'aead_sendmsg', 'aead_sendmsg_nokey']
+  crypto/algif_aead.c: @@ -64,27 +57,12 @@ static int aead_sendmsg(struct socket *s
+    [aead_sendmsg] -	struct aead_tfm *aeadc = pask->private;
+    [aead_sendmsg] -	struct crypto_aead *tfm = aeadc->aead;
+    [aead_sendmsg] +	struct crypto_aead *tfm = pask->private;
+  crypto/algif_aead.c: @@ -393,7 +362,7 @@ static int aead_check_key(struct socket
+    [aead_bind] -	if (crypto_aead_get_flags(tfm->aead) & CRYPTO_TFM_NEED_KEY)
+    [aead_bind] +	if (crypto_aead_get_flags(tfm) & CRYPTO_TFM_NEED_KEY)
+  crypto/algif_aead.c: @@ -454,54 +423,22 @@ static struct proto_ops algif_aead_ops_n
+    [aead_accept_parent_nokey] -	struct aead_tfm *tfm;
+    [aead_accept_parent_nokey] -	struct crypto_aead *aead;
+    [aead_accept_parent_nokey] -	struct crypto_sync_skcipher *null_tfm;
+    [aead_accept_parent_nokey] -
+    [aead_accept_parent_nokey] -	tfm = kzalloc(sizeof(*tfm), GFP_KERNEL);
+    [aead_accept_parent_nokey] -	if (!tfm)
+    [aead_accept_parent_nokey] -		return ERR_PTR(-ENOMEM);
+    [aead_accept_parent_nokey] -
+    [aead_accept_parent_nokey] -	aead = crypto_alloc_aead(name, type, mask);
+    [aead_accept_parent_nokey] -	if (IS_ERR(aead)) {
+    [aead_accept_parent_nokey] -		kfree(tfm);
+    [aead_accept_parent_nokey] -		return ERR_CAST(aead);
+    [aead_accept_parent_nokey] -	}
+    [aead_accept_parent_nokey] -
+  crypto/algif_aead.c: @@ -510,8 +447,7 @@ static void aead_sock_destruct(struct so
+    [aead_accept_parent] -	struct aead_tfm *aeadc = pask->private;
+    [aead_accept_parent] -	struct crypto_aead *tfm = aeadc->aead;
+    [aead_accept_parent] +	struct crypto_aead *tfm = pask->private;
+====================================================================================================
+FIX crypto-authenc-use-memcpy_sglist-instead-of-null-skc.patch units=238 left-out=['crypto_authenc_encrypt', 'crypto_authenc_esn_encrypt', 'crypto_authenc_esn_init_tfm', 'crypto_authenc_exit_tfm', 'crypto_authenc_init_tfm']
+  crypto/authenc.c: @@ -173,21 +171,6 @@ out:
+    [crypto_authenc_encrypt] -static int crypto_authenc_copy_assoc(struct aead_request *req)
+    [crypto_authenc_encrypt] -{
+    [crypto_authenc_encrypt] -	struct crypto_aead *authenc = crypto_aead_reqtfm(req);
+    [crypto_authenc_encrypt] -	struct crypto_authenc_ctx *ctx = crypto_aead_ctx(authenc);
+    [crypto_authenc_encrypt] -	SYNC_SKCIPHER_REQUEST_ON_STACK(skreq, ctx->null);
+    [crypto_authenc_encrypt] -
+    [crypto_authenc_encrypt] -	skcipher_request_set_sync_tfm(skreq, ctx->null);
+    [crypto_authenc_encrypt] -	skcipher_request_set_callback(skreq, aead_request_flags(req),
+    [crypto_authenc_encrypt] -				      NULL, NULL);
+    [crypto_authenc_encrypt] -	skcipher_request_set_crypt(skreq, req->src, req->dst, req->assoclen,
+    [crypto_authenc_encrypt] -				   NULL);
+    [crypto_authenc_encrypt] -
+    [crypto_authenc_encrypt] -	return crypto_skcipher_encrypt(skreq);
+    [crypto_authenc_encrypt] -}
+  crypto/authenc.c: @@ -206,10 +189,7 @@ static int crypto_authenc_encrypt(struct
+    [crypto_authenc_encrypt] -		err = crypto_authenc_copy_assoc(req);
+    [crypto_authenc_encrypt] -		if (err)
+    [crypto_authenc_encrypt] -			return err;
+    [crypto_authenc_encrypt] -
+    [crypto_authenc_encrypt] +		memcpy_sglist(req->dst, req->src, req->assoclen);
+  crypto/authenc.c: @@ -309,7 +289,6 @@ static int crypto_authenc_init_tfm(struc
+    [crypto_authenc_init_tfm] -	struct crypto_sync_skcipher *null;
+  crypto/authenc.c: @@ -321,14 +300,8 @@ static int crypto_authenc_init_tfm(struc
+    [crypto_authenc_init_tfm] -	null = crypto_get_default_null_skcipher();
+    [crypto_authenc_init_tfm] -	err = PTR_ERR(null);
+    [crypto_authenc_init_tfm] -	if (IS_ERR(null))
+    [crypto_authenc_init_tfm] -		goto err_free_skcipher;
+    [crypto_authenc_init_tfm] -
+    [crypto_authenc_init_tfm] -	ctx->null = null;
+  crypto/authenc.c: @@ -342,8 +315,6 @@ static int crypto_authenc_init_tfm(struc
+    [crypto_authenc_init_tfm] -err_free_skcipher:
+    [crypto_authenc_init_tfm] -	crypto_free_skcipher(enc);
+  crypto/authenc.c: @@ -355,7 +326,6 @@ static void crypto_authenc_exit_tfm(stru
+    [crypto_authenc_exit_tfm] -	crypto_put_default_null_skcipher();
+  crypto/authencesn.c: @@ -162,20 +160,6 @@ static void crypto_authenc_esn_encrypt_d
+    [crypto_authenc_esn_encrypt] -static int crypto_authenc_esn_copy(struct aead_request *req, unsigned int len)
+    [crypto_authenc_esn_encrypt] -{
+    [crypto_authenc_esn_encrypt] -	struct crypto_aead *authenc_esn = crypto_aead_reqtfm(req);
+    [crypto_authenc_esn_encrypt] -	struct crypto_authenc_esn_ctx *ctx = crypto_aead_ctx(authenc_esn);
+    [crypto_authenc_esn_encrypt] -	SYNC_SKCIPHER_REQUEST_ON_STACK(skreq, ctx->null);
+    [crypto_authenc_esn_encrypt] -
+    [crypto_authenc_esn_encrypt] -	skcipher_request_set_sync_tfm(skreq, ctx->null);
+    [crypto_authenc_esn_encrypt] -	skcipher_request_set_callback(skreq, aead_request_flags(req),
+    [crypto_authenc_esn_encrypt] -				      NULL, NULL);
+    [crypto_authenc_esn_encrypt] -	skcipher_request_set_crypt(skreq, req->src, req->dst, len, NULL);
+    [crypto_authenc_esn_encrypt] -
+    [crypto_authenc_esn_encrypt] -	return crypto_skcipher_encrypt(skreq);
+    [crypto_authenc_esn_encrypt] -}
+    [crypto_authenc_esn_encrypt] -
+  crypto/authencesn.c: @@ -194,10 +178,7 @@ static int crypto_authenc_esn_encrypt(st
+    [crypto_authenc_esn_encrypt] -		err = crypto_authenc_esn_copy(req, assoclen);
+    [crypto_authenc_esn_encrypt] -		if (err)
+    [crypto_authenc_esn_encrypt] -			return err;
+    [crypto_authenc_esn_encrypt] -
+    [crypto_authenc_esn_encrypt] +		memcpy_sglist(req->dst, req->src, assoclen);
+  crypto/authencesn.c: @@ -335,14 +312,8 @@ static int crypto_authenc_esn_init_tfm(s
+    [crypto_authenc_esn_init_tfm] -	null = crypto_get_default_null_skcipher();
+    [crypto_authenc_esn_init_tfm] -	err = PTR_ERR(null);
+    [crypto_authenc_esn_init_tfm] -	if (IS_ERR(null))
+    [crypto_authenc_esn_init_tfm] -		goto err_free_skcipher;
+    [crypto_authenc_esn_init_tfm] -
+    [crypto_authenc_esn_init_tfm] -	ctx->null = null;
+  crypto/authencesn.c: @@ -359,8 +330,6 @@ static int crypto_authenc_esn_init_tfm(s
+    [crypto_authenc_esn_init_tfm] -err_free_skcipher:
+    [crypto_authenc_esn_init_tfm] -	crypto_free_skcipher(enc);
+  crypto/authencesn.c: @@ -372,7 +341,6 @@ static void crypto_authenc_esn_exit_tfm(
+    [crypto_authenc_esn_init_tfm] -	crypto_put_default_null_skcipher();
+====================================================================================================
+FIX dst-fix-races-in-rt6_uncached_list_del-and-rt_del_un.patch units=190 left-out=['__metadata_dst_init', 'dst_init']
+  net/core/dst.c: @@ -68,6 +68,7 @@
+    [dst_init] +	dst->rt_uncached_list = NULL;
+    [dst_init] --- a/net/ipv4/route.c
+====================================================================================================
+FIX epoll-annotate-racy-check.patch units=162 left-out=['do_epoll_ctl', 'ep_clear_and_put']
+  fs/eventpoll.c: @@ -823,7 +823,8 @@ static bool __ep_remove(struct eventpoll *ep, struct epitem *epi, bool
+    [ep_clear_and_put] -		file->f_ep = NULL;
+    [ep_clear_and_put] +		/* See eventpoll_release() for details. */
+    [ep_clear_and_put] +		WRITE_ONCE(file->f_ep, NULL);
+====================================================================================================
+FIX eventpoll-Fix-integer-overflow-in-ep_loop_check_proc.patch units=162 left-out=['do_epoll_ctl']
+====================================================================================================
+FIX eventpoll-drop-dead-bool-return-from-ep_remove_epi.patch units=162 left-out=['ep_item_poll']
+  fs/eventpoll.c: @@ -904,7 +904,6 @@ static bool ep_remove_epi(struct eventpoll *ep, struct epitem *epi)
+    [ep_item_poll] -	return true;
+====================================================================================================
+FIX eventpoll-drop-vestigial-__-prefix-from-ep_remove_-f.patch units=162 left-out=['ep_clear_and_put', 'ep_item_poll']
+  fs/eventpoll.c: @@ -830,7 +830,7 @@ static void ep_free(struct eventpoll *ep)
+    [ep_clear_and_put] -static void __ep_remove_file(struct eventpoll *ep, struct epitem *epi,
+    [ep_clear_and_put] +static void ep_remove_file(struct eventpoll *ep, struct epitem *epi,
+  fs/eventpoll.c: @@ -900,9 +900,9 @@ static void ep_remove_safe(struct eventpoll *ep, struct epitem *epi)
+    [ep_item_poll] -	if (__ep_remove_epi(ep, epi))
+    [ep_item_poll] +	if (ep_remove_epi(ep, epi))
+====================================================================================================
+FIX eventpoll-drop-vestigial-epi-dying-flag.patch units=162 left-out=['ep_item_poll']
+  fs/eventpoll.c: @@ -918,13 +908,10 @@ static void ep_remove(struct eventpoll *ep, struct epitem *epi)
+    [ep_item_poll] -	/* cheap sync with eventpoll_release_file() */
+    [ep_item_poll] -	if (unlikely(READ_ONCE(epi->dying)))
+    [ep_item_poll] -		return;
+    [ep_item_poll] -
+    [ep_item_poll] -	 * eventpoll_release_file() and aren't going to be.
+    [ep_item_poll] +	 * eventpoll_release_file() and aren't going to be: once @file's
+    [ep_item_poll] +	 * refcount has reached zero, file_ref_get() cannot bring it back.
+====================================================================================================
+FIX eventpoll-fix-ep_remove-struct-eventpoll-struct-file.patch units=162 left-out=['ep_item_poll']
+  fs/eventpoll.c: @@ -912,22 +912,26 @@ static bool ep_remove_epi(struct eventpoll *ep, struct epitem *epi)
+    [ep_item_poll] -	struct file *file = epi->ffd.file;
+    [ep_item_poll] +	struct file *file __free(fput) = NULL;
+    [ep_item_poll] -	/* sync with eventpoll_release_file() */
+    [ep_item_poll] +	/* cheap sync with eventpoll_release_file() */
+====================================================================================================
+FIX eventpoll-kill-__ep_remove.patch units=162 left-out=['ep_clear_and_put', 'ep_item_poll']
+  fs/eventpoll.c: @@ -826,49 +826,18 @@ static void ep_free(struct eventpoll *ep)
+    [ep_clear_and_put] -static void __ep_remove_file(struct eventpoll *ep, struct epitem *epi, struct file *file);
+    [ep_clear_and_put] -static bool __ep_remove_epi(struct eventpoll *ep, struct epitem *epi);
+    [ep_clear_and_put] -
+    [ep_clear_and_put] -/*
+    [ep_clear_and_put] - * Removes a "struct epitem" from the eventpoll RB tree and deallocates
+    [ep_clear_and_put] - * all the associated resources. Must be called with "mtx" held.
+    [ep_clear_and_put] - * If the dying flag is set, do the removal only if force is true.
+    [ep_clear_and_put] - * This prevents ep_clear_and_put() from dropping all the ep references
+    [ep_clear_and_put] - * while running concurrently with eventpoll_release_file().
+    [ep_clear_and_put] - * Returns true if the eventpoll can be disposed.
+    [ep_clear_and_put] - */
+    [ep_clear_and_put] -static bool __ep_remove(struct eventpoll *ep, struct epitem *epi, bool force)
+    [ep_clear_and_put] -{
+    [ep_clear_and_put] -	struct file *file = epi->ffd.file;
+  fs/eventpoll.c: @@ -915,7 +884,25 @@ static bool __ep_remove_epi(struct eventpoll *ep, struct epitem *epi)
+    [ep_item_poll] +
+    [ep_item_poll] +	if (__ep_remove_epi(ep, epi))
+====================================================================================================
+FIX eventpoll-move-epi_fget-up.patch units=162 left-out=['do_epoll_ctl', 'ep_clear_and_put']
+  fs/eventpoll.c: @@ -827,6 +827,34 @@ static void ep_free(struct eventpoll *ep
+    [ep_clear_and_put] + * The ffd.file pointer may be in the process of being torn down due to
+    [ep_clear_and_put] + * being closed, but we may not have finished eventpoll_release() yet.
+    [ep_clear_and_put] + *
+    [ep_clear_and_put] + * Normally, even with the atomic_long_inc_not_zero, the file may have
+    [ep_clear_and_put] + * been free'd and then gotten re-allocated to something else (since
+    [ep_clear_and_put] + * files are not RCU-delayed, they are SLAB_TYPESAFE_BY_RCU).
+    [ep_clear_and_put] + *
+    [ep_clear_and_put] + * But for epoll, users hold the ep->mtx mutex, and as such any file in
+    [ep_clear_and_put] + * the process of being free'd will block in eventpoll_release_file()
+    [ep_clear_and_put] + * and thus the underlying file allocation will not be free'd, and the
+    [ep_clear_and_put] + * file re-use cannot happen.
+    [ep_clear_and_put] + *
+    [ep_clear_and_put] + * For the same reason we can avoid a rcu_read_lock() around the
+    [ep_clear_and_put] + * operation - 'ffd.file' cannot go away even if the refcount has
+====================================================================================================
+FIX eventpoll-prefer-kfree_rcu-in-__ep_remove.patch units=12 left-out=['do_epoll_ctl']
+====================================================================================================
+FIX eventpoll-rename-ep_remove_safe-back-to-ep_remove.patch units=162 left-out=['do_epoll_ctl']
+====================================================================================================
+FIX eventpoll-split-__ep_remove.patch units=162 left-out=['ep_clear_and_put']
+  fs/eventpoll.c: @@ -826,6 +826,9 @@ static void ep_free(struct eventpoll *ep)
+    [ep_clear_and_put] +static void __ep_remove_file(struct eventpoll *ep, struct epitem *epi, struct file *file);
+    [ep_clear_and_put] +static bool __ep_remove_epi(struct eventpoll *ep, struct epitem *epi);
+    [ep_clear_and_put] +
+  fs/eventpoll.c: @@ -837,8 +840,6 @@ static void ep_free(struct eventpoll *ep)
+    [ep_clear_and_put] -	struct epitems_head *to_free;
+    [ep_clear_and_put] -	struct hlist_head *head;
+====================================================================================================
+FIX exfat-fix-double-free-in-delayed_free.patch units=121 left-out=['exfat_create_upcase_table']
+====================================================================================================
+FIX fs-export-anon_inode_make_secure_inode-and-fix-secre.patch units=121 left-out=['secretmem_file_create']
+  mm/secretmem.c: @@ -193,19 +193,11 @@ static struct file *secretmem_file_creat
+    [secretmem_file_create] -	const struct qstr qname = QSTR_INIT(anon_name, strlen(anon_name));
+    [secretmem_file_create] -	int err;
+    [secretmem_file_create] -	inode = alloc_anon_inode(secretmem_mnt->mnt_sb);
+    [secretmem_file_create] +	inode = anon_inode_make_secure_inode(secretmem_mnt->mnt_sb, anon_name, NULL);
+    [secretmem_file_create] -	err = security_inode_init_security_anon(inode, &qname, NULL);
+    [secretmem_file_create] -	if (err) {
+    [secretmem_file_create] -		file = ERR_PTR(err);
+    [secretmem_file_create] -		goto err_free_inode;
+    [secretmem_file_create] -	}
+    [secretmem_file_create] -
+====================================================================================================
+FIX ipvs-Defer-ip_vs_ftp-unregister-during-netns-cleanup.patch units=117 left-out=['ip_vs_ftp_exit']
+  net/netfilter/ipvs/ip_vs_ftp.c: @@ -627,6 +628,7 @@ static int __init ip_vs_ftp_init(void)
+    [ip_vs_ftp_exit] +	exiting_module = true;
+====================================================================================================
+FIX kabi-fix-for-crypto-algif_aead-Revert-to-operating-out-of-place.patch units=238 left-out=['aead_sock_destruct']
+  crypto/algif_aead.c: @@ -388,7 +388,7 @@ static void aead_sock_destruct(struct so
+    [aead_sock_destruct] -	af_alg_pull_tsgl(sk, ctx->used, NULL);
+    [aead_sock_destruct] +	af_alg_pull_tsgl(sk, ctx->used, NULL, 0);
+    [aead_sock_destruct] --- a/crypto/algif_skcipher.c
+====================================================================================================
+FIX mptcp-fix-race-condition-in-mptcp_schedule_work.patch units=177 left-out=['__mptcp_data_acked', '__mptcp_subflow_push_pending', 'mptcp_data_ready', 'mptcp_retransmit_timer', 'mptcp_subflow_shutdown', 'mptcp_timeout_timer']
+====================================================================================================
+FIX net-sched-teql-Fix-double-free-in-teql_master_xmit.patch units=133 left-out=['dev_deactivate_many']
+====================================================================================================
+FIX net-skbuff-propagate-shared-frag-marker-through-frag-trans.patch units=142 left-out=['skb_segment_list', 'skb_zerocopy', 'udp_gro_receive']
+  net/core/skbuff.c: @@ -3789,6 +3790,8 @@ onlymerged:
+    [skb_zerocopy] +	skb_shinfo(tgt)->flags |= skb_shinfo(skb)->flags & SKBFL_SHARED_FRAG;
+    [skb_zerocopy] +
+====================================================================================================
+FIX netdev-prevent-accessing-NAPI-instances-from-another.patch units=61 left-out=['netdev_nl_napi_dump_one']
+====================================================================================================
+FIX netfilter-ctnetlink-ignore-explicit-helper-on-new-expectat.patch units=186 left-out=['ctnetlink_alloc_expect']
+====================================================================================================
+FIX netfilter-require-Ethernet-MAC-header-before-using-eth_hdr.patch units=83 left-out=['dump_mac_header']
+  net/netfilter/nf_log_syslog.c: @@ -797,6 +800,9 @@ static void dump_mac_header(struct nf_log_buf *m,
+    [dump_mac_header] +		if (!skb_mac_header_was_set(skb) || skb_mac_header_len(skb) < ETH_HLEN)
+    [dump_mac_header] +			return;
+    [dump_mac_header] +
+====================================================================================================
+FIX scsi-target-iscsi-Bound-iscsi_encode_text_output-appends-t.patch units=83 left-out=['iscsi_encode_text_output']
+  drivers/target/iscsi/iscsi_target_parameters.c: @@ -1421,14 +1448,21 @@ int iscsi_encode_text_output(
+    [iscsi_encode_text_output] -		*length += sprintf(output_buf, "%s=%s", er->key, er->value);
+    [iscsi_encode_text_output] -		*length += 1;
+    [iscsi_encode_text_output] -		output_buf = textbuf + *length;
+    [iscsi_encode_text_output] +		ret = iscsi_encode_text_record(textbuf, length, textbuf_size,
+    [iscsi_encode_text_output] +					       er->key, er->value);
+    [iscsi_encode_text_output] +		if (ret < 0)
+    [iscsi_encode_text_output] +			goto err_overflow;
+    [iscsi_encode_text_output] +
+    [iscsi_encode_text_output] +err_overflow:
+    [iscsi_encode_text_output] +	pr_err("iSCSI login response buffer (%u bytes) exhausted, dropping login.\n",
+    [iscsi_encode_text_output] +	       textbuf_size);
+    [iscsi_encode_text_output] +	iscsi_release_extra_responses(param_list);
+    [iscsi_encode_text_output] +	return -1;
+====================================================================================================
+FIX sunrpc-fix-handling-of-server-side-tls-alerts.patch units=149 left-out=['svc_tcp_read_marker', 'svc_tcp_sock_recv_cmsg']
+  net/sunrpc/svcsock.c: @@ -257,20 +257,47 @@ svc_tcp_sock_process_cmsg(struct socket *sock, struct msghdr *msg,
+    [svc_tcp_sock_recv_cmsg] -svc_tcp_sock_recv_cmsg(struct svc_sock *svsk, struct msghdr *msg)
+    [svc_tcp_sock_recv_cmsg] +svc_tcp_sock_recv_cmsg(struct socket *sock, unsigned int *msg_flags)
+    [svc_tcp_sock_recv_cmsg] -	struct socket *sock = svsk->sk_sock;
+    [svc_tcp_sock_recv_cmsg] +	u8 alert[2];
+    [svc_tcp_sock_recv_cmsg] +	struct kvec alert_kvec = {
+    [svc_tcp_sock_recv_cmsg] +		.iov_base = alert,
+    [svc_tcp_sock_recv_cmsg] +		.iov_len = sizeof(alert),
+    [svc_tcp_sock_recv_cmsg] +	};
+    [svc_tcp_sock_recv_cmsg] +	struct msghdr msg = {
+    [svc_tcp_sock_recv_cmsg] +		.msg_flags = *msg_flags,
+    [svc_tcp_sock_recv_cmsg] +		.msg_control = &u,
+    [svc_tcp_sock_recv_cmsg] +		.msg_controllen = sizeof(u),
+    [svc_tcp_sock_recv_cmsg] +	};
+    [svc_tcp_sock_recv_cmsg] -	msg->msg_control = &u;
+  net/sunrpc/svcsock.c: @@ -1018,7 +1045,7 @@ static ssize_t svc_tcp_read_marker(struct svc_sock *svsk,
+    [svc_tcp_read_marker] -		len = svc_tcp_sock_recv_cmsg(svsk, &msg);
+    [svc_tcp_read_marker] +		len = svc_tcp_sock_recvmsg(svsk, &msg);
+    [svc_tcp_read_marker] -- 
+====================================================================================================
+FIX sunrpc-fix-one-UAF-issue-caused-by-sunrpc-kernel-tcp.patch units=10 left-out=['xs_create_sock']
+  net/sunrpc/xprtsock.c: @@ -1916,6 +1916,13 @@ static struct socket *xs_create_sock(str
+    [xs_create_sock] +	if (protocol == IPPROTO_TCP) {
+    [xs_create_sock] +		__netns_tracker_free(xprt->xprt_net, &sock->sk->ns_tracker, false);
+    [xs_create_sock] +		sock->sk->sk_net_refcnt = 1;
+    [xs_create_sock] +		get_net_track(xprt->xprt_net, &sock->sk->ns_tracker, GFP_KERNEL);
+    [xs_create_sock] +		sock_inuse_add(xprt->xprt_net, 1);
+    [xs_create_sock] +	}
+    [xs_create_sock] +
+====================================================================================================
+FIX tcp-dccp-Don-t-use-timer_pending-in-reqsk_queue_unlink.patch units=5 left-out=['inet_csk_complete_hashdance', 'inet_csk_reqsk_queue_drop_and_put']
+====================================================================================================
+FIX tls-Fix-race-condition-in-tls_sw_cancel_work_tx.patch units=26 left-out=['tls_sw_write_space']
+  net/tls/tls_sw.c: @@ -2618,7 +2622,8 @@ void tls_sw_write_space(struct sock *sk, struct tls_context *ctx)
+    [tls_sw_write_space] -	    !test_and_set_bit(BIT_TX_SCHEDULED, &tx_ctx->tx_bitmask))
+    [tls_sw_write_space] +	    !test_and_set_bit(BIT_TX_SCHEDULED, &tx_ctx->tx_bitmask) &&
+    [tls_sw_write_space] +	    !tx_ctx->tx_work.disabled)
+====================================================================================================
+FIX tls-fix-lockless-read-of-strp-msg_ready-in-poll.patch units=156 left-out=['tls_strp_check_rcv', 'tls_strp_copyin', 'tls_strp_msg_done']
+  net/tls/tls_strp.c: @@ -360,7 +360,7 @@ static int tls_strp_copyin(read_descriptor_t *desc, struct sk_buff *in
+    [tls_strp_copyin] -		strp->msg_ready = 1;
+    [tls_strp_copyin] +		WRITE_ONCE(strp->msg_ready, 1);
+  net/tls/tls_strp.c: @@ -580,7 +580,7 @@ void tls_strp_msg_done(struct tls_strparser *strp)
+    [tls_strp_msg_done] -	strp->msg_ready = 0;
+    [tls_strp_msg_done] +	WRITE_ONCE(strp->msg_ready, 0);
+====================================================================================================
+FIX tls-handle-data-disappearing-from-under-the-TLS-ULP.patch units=156 left-out=['tls_strp_msg_load']
+  net/tls/tls_strp.c: @@ -483,8 +483,11 @@ void tls_strp_msg_load(struct tls_strparser *strp, bool force_refresh
+    [tls_strp_msg_load] -		if (WARN_ON(tcp_inq(strp->sk) < strp->stm.full_len))
+    [tls_strp_msg_load] -			return;
+    [tls_strp_msg_load] +		if (unlikely(tcp_inq(strp->sk) < strp->stm.full_len)) {
+    [tls_strp_msg_load] +			WRITE_ONCE(strp->msg_ready, 0);
+====================================================================================================
+FIX xfrm-esp-avoid-in-place-decrypt-on-shared-skb-frags.patch units=233 left-out=['__ip6_append_data', '__ip_append_data']

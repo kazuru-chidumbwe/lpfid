@@ -1,0 +1,2988 @@
+{
+"kernel-livepatch-6_4_0-150600_21-default-2-150600.4.4.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_21-default-3-150600.4.7.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_21-default-4-150600.1.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-3-150600.2.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-4-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-5-150600.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-6-150600.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-7-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-8-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_100-default-9-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-2-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-3-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-4-150600.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-5-150600.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-6-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-7-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-8-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_103-default-9-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-4-150600.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-5-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-6-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-7-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-8-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-9-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-10-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-5-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-6-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-7-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-9-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-4-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-5-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-6-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-9-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-4-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-5-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-6-150600.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-9-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-10-150600.2.2": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-11-150600.2.2": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-12-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-13-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-14-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-15-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-16-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-17-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-18-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-19-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-6-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-7-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-8-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_22-default-9-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-10-150600.2.2": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-11-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-12-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-13-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-14-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-15-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-16-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-17-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-18-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-19-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-5-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-6-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-7-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-8-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_25-default-9-150600.2.2": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-11-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-12-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-13-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-14-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-15-150600.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-16-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-17-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-11-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-12-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-13-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-14-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-15-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-16-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-17-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-18-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-10-150600.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-12-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-13-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-14-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-6-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-7-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-8-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-9-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-10-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-12-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-13-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-14-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-15-150600.2.3": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-16-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-6-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-7-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-8-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_42-default-9-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-10-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-12-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-13-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-14-150600.2.2": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-15-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-16-150600.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-17-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-18-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-5-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-6-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-7-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-8-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_47-default-9-150600.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-10-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-12-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-13-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-14-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-15-150600.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-16-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-17-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-18-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-19-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-7-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-8-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_50-default-9-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-10-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-12-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-13-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-14-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-15-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-16-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-17-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-18-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-19-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-20-150600.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-7-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-8-150600.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_53-default-9-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-10-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-11-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-12-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-13-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-14-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-15-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-16-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-17-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-18-150600.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-19-150600.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-20-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-6-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-7-150600.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-8-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_60-default-9-150600.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-10-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-11-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-12-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-13-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-14-150600.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-15-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-17-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-4-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-5-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-6-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-8-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-9-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-10-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-11-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-12-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-13-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-14-150600.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-15-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-17-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-18-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-19-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-4-150600.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-5-150600.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-6-150600.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-7-150600.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-8-150600.2.1": [
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_70-default-9-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-10-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-11-150600.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-12-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-14-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-15-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-17-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-18-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-7-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-8-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-9-150600.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-10-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-14-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-15-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-5-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-6-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-9-150600.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-10-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-14-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-15-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-5-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-6-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-9-150600.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-10-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-14-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-15-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-16-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-5-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-6-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-8-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-9-150600.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-14-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-15-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-4-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-5-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-6-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-7-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-8-150600.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-9-150600.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-2-150600.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-3-150600.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-4-150600.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-5-150600.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-6-150600.2.2": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-7-150600.2.1": [
+"CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-8-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_92-default-9-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-10-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-11-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-12-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-13-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-2-150600.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-3-150600.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-4-150600.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-5-150600.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-6-150600.2.2": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-7-150600.2.1": [
+"CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-8-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150600_23_95-default-9-150600.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_51-default-10-150700.3.27.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-11-150700.3.30.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-12-150700.3.33.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-13-150700.3.36.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-14-150700.3.39.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-15-150700.3.42.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-16-150700.3.45.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-17-150700.3.48.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-18-150700.3.51.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-19-150700.3.54.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-3-150700.3.6.2": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-4-150700.3.9.2": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-5-150700.3.12.2": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-6-150700.3.15.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-7-150700.3.18.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-8-150700.3.21.2": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_51-default-9-150700.3.24.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-10-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-11-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-12-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-13-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-14-150700.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-15-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-17-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-4-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-5-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-8-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-9-150700.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-10-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-11-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-12-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-13-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-14-150700.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-15-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-17-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-18-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-19-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-4-150700.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-5-150700.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-6-150700.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-7-150700.2.1": [
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-8-150700.2.1": [
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_16-default-9-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-10-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-11-150700.2.2": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-12-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-14-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-15-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-17-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-18-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-7-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-8-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-9-150700.2.1": [
+"CALLERS",
+"EXIT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-10-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-14-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-15-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-5-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-9-150700.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-10-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-14-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-15-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-5-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-9-150700.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-10-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-14-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-15-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-16-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-5-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-9-150700.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-10-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-11-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-12-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-13-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-14-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-15-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-16-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-17-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-18-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-19-150700.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-6-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-7-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-8-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_3-default-9-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-14-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-15-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-4-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-5-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-8-150700.2.2": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-9-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-2-150700.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-3-150700.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-4-150700.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-5-150700.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-6-150700.2.2": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-7-150700.2.1": [
+"CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-8-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_34-default-9-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-13-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-2-150700.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-3-150700.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-4-150700.2.1": [
+"CALLERS",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-5-150700.2.1": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-6-150700.2.2": [
+"CALLERS",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-7-150700.2.1": [
+"CALLERS",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-8-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_37-default-9-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE",
+"OWN_FORM"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-12-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-3-150700.2.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-4-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-5-150700.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-6-150700.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-7-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-8-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-9-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-11-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-2-150700.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-3-150700.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-4-150700.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-5-150700.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-6-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-7-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-8-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_45-default-9-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-10-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-4-150700.2.1": [
+"CALLERS",
+"OWN_FORM_JUDGEMENT"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-5-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-6-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-7-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-8-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-9-150700.2.1": [
+"CALLERS",
+"CODEGEN",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-4-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-5-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-6-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-9-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-10-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-11-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-12-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-13-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-14-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-15-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-16-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-17-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-18-150700.2.2": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1": [
+"CALLERS",
+"EXIT",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE",
+"OWN_FORM",
+"OWN_FORM_JUDGEMENT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-6-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-7-150700.4.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-8-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1": [
+"CALLERS",
+"FAULT_PATH_ABSENT",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-4-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-5-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-6-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-9-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-3-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-4-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-5-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-3-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-4-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-5-150700.2.1": [
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-6-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-7-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1": [
+"CALLERS",
+"GLOBAL_CALLERS",
+"OUTSIDE"
+]
+}

@@ -1,0 +1,17 @@
+corpus	commit	subject	references	kind	commit_the_cve_record_names	units	left_out_functions
+SUSE	0bade234723e	eventpoll: rename ep_remove_safe() back to ep_remove()	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	do_epoll_ctl,ep_clear_and_put
+SUSE	6474353a5e3d	epoll: annotate racy check	git-fixes bsc#1267618 CVE-2026-46242	data-race annotation	a6dc643c6931	162	do_epoll_ctl
+SUSE	0611a640e60a	eventpoll: prefer kfree_rcu() in __ep_remove()	bsc#1267618 CVE-2026-46242	earlier change to the eventpoll removal path (v6.9)	a6dc643c6931	162	do_epoll_ctl
+SUSE	e9e5cd40d7c4	eventpoll: kill __ep_remove()	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	ep_clear_and_put,eventpoll_release_file
+SUSE	fdcfce93073d	eventpoll: Fix integer overflow in ep_loop_check_proc()	bsc#1267618 CVE-2026-46242	separate later fix in the same series	a6dc643c6931	162	ep_loop_check_proc
+SUSE	d30deeb8b0cf	eventpoll: move f_lock acquisition into ep_remove_file()	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	eventpoll_release_file
+SUSE	07422c948f4b	eventpoll: drop vestigial epi->dying flag	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	eventpoll_release_file
+SUSE	0feaf644f718	eventpoll: drop vestigial __ prefix from	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	eventpoll_release_file
+SUSE	3a4551ea9c04	eventpoll: drop dead bool return from ep_remove_epi()	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	162	eventpoll_release_file
+SUSE	0844370f8945	tls: fix lockless read of strp->msg_ready in ->poll	CVE-2025-38616 bsc#1248512	data-race fix in a lockless read (v6.9), earlier than the fix the record names	6db015fc4b5d	156	tls_strp_check_rcv,tls_strp_copyin,tls_strp_msg_done
+SUSE	86e87059e6d1	eventpoll: move epi_fget() up	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	150	ep_clear_and_put,eventpoll_release_file
+SUSE	0f7bdfd41300	eventpoll: split __ep_remove()	bsc#1267618 CVE-2026-46242	refactor of the eventpoll removal path	a6dc643c6931	150	ep_clear_and_put,eventpoll_release_file
+SUSE	48f6a5356a33	net: skbuff: propagate shared-frag marker through frag-transfer	CVE-2026-43503 bsc#1265960 CVE-2026-43284 bsc#1264449	later fix with its own CVE (CVE-2026-43503)	f4c50a4034e6 (CVE-2026-43284) and SUSE's 46300 patch	53	__pskb_copy_fclone,skb_gro_receive,skb_segment,skb_shift,udp_gro_receive
+SUSE	97af84a6bba2	af_unix: Do not use atomic ops for unix_sk(sk)->inflight.	CVE-2024-26923 bsc#1223384	prerequisite	47d8ac011fe1	3	dec_inflight,inc_inflight,inc_inflight_move_tail,unix_create1,unix_inflight,unix_notinflight
+SUSE	d0f6dc263468	af_unix: Replace BUG_ON() with WARN_ON_ONCE().	CVE-2024-26923 bsc#1223384	prerequisite	47d8ac011fe1	3	scan_children,unix_inflight,unix_notinflight
+SUSE	4d322dce82a1	af_unix: fix lockdep positive in sk_diag_dump_icons()	CVE-2024-26923 bsc#1223384	prerequisite	47d8ac011fe1	3	unix_state_double_lock

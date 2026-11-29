@@ -1,0 +1,16 @@
+__ep_remove
+_aead_recvmsg
+aead_recvmsg
+mptcp_schedule_work
+hid_alloc_report_buf
+inet_csk_reqsk_queue_drop
+netdev_nl_napi_fill_one
+exfat_free_upcase_table
+crypto_authenc_esn_decrypt
+do_epoll_ctl
+ep_clear_and_put
+eventpoll_release_file
+__hid_request
+mptcp_data_ready
+exfat_create_upcase_table
+aead_sendmsg

@@ -1,0 +1,248 @@
+{
+"kernel-livepatch-6_4_0-150600_23_100-default-2-150600.2.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150600_23_109-default-3-150600.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-3-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_112-default-4-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-2-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_115-default-3-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-2-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_118-default-3-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_125-default-5-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_125-default-6-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_125-default-7-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_130-default-4-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_130-default-5-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_130-default-6-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_14-default-4-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_14-default-5-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_14-default-6-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_17-default-5-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_17-default-6-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-10-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-6-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-7-150600.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-8-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_30-default-9-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-10-150600.2.1": [
+"INIT"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-6-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-7-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-8-150600.2.1": [
+"INIT"
+],
+"kernel-livepatch-6_4_0-150600_23_33-default-9-150600.2.1": [
+"INIT"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-2-150600.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-3-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-4-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_38-default-5-150600.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-2-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_65-default-3-150600.4.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_7-default-4-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_7-default-5-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_7-default-6-150600.13.6.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-3-150600.2.1": [
+"T1"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-4-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-5-150600.2.1": [
+"EXIT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_73-default-6-150600.2.1": [
+"CALLERS",
+"EXIT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-2-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-3-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_78-default-4-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-2-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-3-150600.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_81-default-4-150600.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150600_23_84-default-4-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150600_23_87-default-3-150600.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-2-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_11-default-3-150700.4.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-3-150700.2.1": [
+"T1"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-4-150700.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-5-150700.2.1": [
+"EXIT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_19-default-6-150700.2.1": [
+"CALLERS",
+"EXIT",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-2-150700.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-3-150700.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_22-default-4-150700.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-2-150700.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-3-150700.2.1": [
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_25-default-4-150700.2.1": [
+"CALLERS",
+"REACH_G"
+],
+"kernel-livepatch-6_4_0-150700_53_28-default-4-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_31-default-3-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_40-default-2-150700.2.1": [
+"CALLERS",
+"OUTSIDE"
+],
+"kernel-livepatch-6_4_0-150700_53_52-default-3-150700.2.2": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-2-150700.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_55-default-3-150700.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-2-150700.2.2": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_60-default-3-150700.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_63-default-2-150700.2.1": [
+"CODEGEN"
+],
+"kernel-livepatch-6_4_0-150700_53_66-default-2-150700.2.1": [
+"T1"
+],
+"kernel-livepatch-6_4_0-150700_53_73-default-5-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_73-default-6-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_73-default-7-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_78-default-4-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_78-default-5-150700.2.1": [
+"CALLERS"
+],
+"kernel-livepatch-6_4_0-150700_53_78-default-6-150700.2.1": [
+"CALLERS"
+]
+}

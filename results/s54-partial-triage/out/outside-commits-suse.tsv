@@ -1,0 +1,17 @@
+patch	git_commit	subject	references	units	left_out_functions
+eventpoll-rename-ep_remove_safe-back-to-ep_remove.patch	0bade234723e	[PATCH] eventpoll: rename ep_remove_safe() back to ep_remove()	bsc#1267618 CVE-2026-46242	162	do_epoll_ctl,ep_clear_and_put
+epoll-annotate-racy-check.patch	6474353a5e3d	[PATCH] epoll: annotate racy check	git-fixes bsc#1267618 CVE-2026-46242	162	do_epoll_ctl
+eventpoll-prefer-kfree_rcu-in-__ep_remove.patch	0611a640e60a	[PATCH] eventpoll: prefer kfree_rcu() in __ep_remove()	bsc#1267618 CVE-2026-46242	162	do_epoll_ctl
+eventpoll-kill-__ep_remove.patch	e9e5cd40d7c4	[PATCH] eventpoll: kill __ep_remove()	bsc#1267618 CVE-2026-46242	162	ep_clear_and_put,eventpoll_release_file
+eventpoll-Fix-integer-overflow-in-ep_loop_check_proc.patch	fdcfce93073d	[PATCH] eventpoll: Fix integer overflow in ep_loop_check_proc()	bsc#1267618 CVE-2026-46242	162	ep_loop_check_proc
+eventpoll-move-f_lock-acquisition-into-ep_remove_fil.patch	d30deeb8b0cf	[PATCH] eventpoll: move f_lock acquisition into ep_remove_file()	bsc#1267618 CVE-2026-46242	162	eventpoll_release_file
+eventpoll-drop-vestigial-epi-dying-flag.patch	07422c948f4b	[PATCH] eventpoll: drop vestigial epi->dying flag	bsc#1267618 CVE-2026-46242	162	eventpoll_release_file
+eventpoll-drop-vestigial-__-prefix-from-ep_remove_-f.patch	0feaf644f718	[PATCH] eventpoll: drop vestigial __ prefix from	bsc#1267618 CVE-2026-46242	162	eventpoll_release_file
+eventpoll-drop-dead-bool-return-from-ep_remove_epi.patch	3a4551ea9c04	[PATCH] eventpoll: drop dead bool return from ep_remove_epi()	bsc#1267618 CVE-2026-46242	162	eventpoll_release_file
+tls-fix-lockless-read-of-strp-msg_ready-in-poll.patch	0844370f8945	tls: fix lockless read of strp->msg_ready in ->poll	CVE-2025-38616 bsc#1248512	156	tls_strp_check_rcv,tls_strp_copyin,tls_strp_msg_done
+eventpoll-move-epi_fget-up.patch	86e87059e6d1	[PATCH] eventpoll: move epi_fget() up	bsc#1267618 CVE-2026-46242	150	ep_clear_and_put,eventpoll_release_file
+eventpoll-split-__ep_remove.patch	0f7bdfd41300	[PATCH] eventpoll: split __ep_remove()	bsc#1267618 CVE-2026-46242	150	ep_clear_and_put,eventpoll_release_file
+net-skbuff-propagate-shared-frag-marker-through-frag-trans.patch	48f6a5356a33	net: skbuff: propagate shared-frag marker through frag-transfer	CVE-2026-43503 bsc#1265960 CVE-2026-43284 bsc#1264449	53	__pskb_copy_fclone,skb_gro_receive,skb_segment,skb_shift,udp_gro_receive
+af_unix-Do-not-use-atomic-ops-for-unix_sk-sk-inflight.patch	97af84a6bba2	af_unix: Do not use atomic ops for unix_sk(sk)->inflight.	CVE-2024-26923 bsc#1223384	3	dec_inflight,inc_inflight,inc_inflight_move_tail,unix_create1,unix_inflight,unix_notinflight
+af_unix-Replace-BUG_ON-with-WARN_ON_ONCE.patch	d0f6dc263468	af_unix: Replace BUG_ON() with WARN_ON_ONCE().	CVE-2024-26923 bsc#1223384	3	scan_children,unix_inflight,unix_notinflight
+af_unix-fix-lockdep-positive-in-sk_diag_dump_icons.patch	4d322dce82a1	af_unix: fix lockdep positive in sk_diag_dump_icons()	CVE-2024-26923 bsc#1223384	3	unix_state_double_lock

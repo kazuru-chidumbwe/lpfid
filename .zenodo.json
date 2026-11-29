@@ -1,7 +1,7 @@
 {
   "title": "LPFid: fidelity checks for Linux livepatch modules",
   "upload_type": "software",
-  "description": "Checks that compare a Linux livepatch module with an independent compile of the same fix (scope, binding, stale-binding and immediate checks), the fault operators, the build and scoring scripts, the study protocols and the result files behind the paper \"Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux\". Version 1.3.0 adds the scope check and its studies of shipped and generated modules, the stale-binding check, the replay of kpatch's historical defects, the openEuler hotpatches on both architectures, the RHEL 10 modules (verdicts and hashes only), the packages that ship no module and the check of the SUSE reference build. Files under an open coordinated disclosure follow in a later version.",
+  "description": "Checks that compare a Linux livepatch module with an independent compile of the same fix (scope, binding, stale-binding and immediate checks), the fault operators, the build and scoring scripts, the study protocols and the result files behind the paper \"Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux\". Version 1.3.0 adds the scope check and its studies of shipped and generated modules, the stale-binding check, the replay of kpatch's historical defects, the openEuler hotpatches on both architectures, the RHEL 10 modules (verdicts and hashes only), the packages that ship no module and the check of the SUSE reference build. Version 1.3.1 adds the SUSE triage of the units the scope check flags and of the partial units (true changed lines, caller checks on SUSE's shipped kernels, SUSE's livepatch sources, CVE records) and SUSE's own kernels under KVM with SUSE's livepatches. Files under an open coordinated disclosure follow in a later version; WITHHELD-v131.md lists what is left out.",
   "creators": [
     {
       "name": "Kazuru, Seke",
@@ -9,7 +9,7 @@
     }
   ],
   "license": "MIT",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "keywords": [
     "livepatch",
     "live patching",
@@ -21,7 +21,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/kazuru-chidumbwe/lpfid/tree/v1.3.0",
+      "identifier": "https://github.com/kazuru-chidumbwe/lpfid/tree/v1.3.1",
       "relation": "isSupplementTo",
       "scheme": "url"
     }

@@ -1,0 +1,108 @@
+S54LIVE uname 6.4.0-150700.53.16-default
+S54LIVE lsmod: exfat aesni_intel crypto_simd cryptd ghash_generic gf128mul gcm algif_aead af_alg 
+S54LIVE livepatch livepatch_19_150700_2_1 enabled=1 transition=0 after 0s
+S54LIVE klp object 9pnet: p9_client_walk,1 patched 
+S54LIVE klp object act_ct: patched tcf_ct_init,1 
+S54LIVE klp object act_pedit: patched tcf_pedit_act,1 
+S54LIVE klp object af_alg: af_alg_sendmsg,1 patched 
+S54LIVE klp object af_packet: packet_release,1 patched 
+S54LIVE klp object algif_aead: aead_recvmsg,1 patched 
+S54LIVE klp object amdgpu: kfd_kmap_event_page,1 patched 
+S54LIVE klp object auth_rpcgss: patched svcauth_gss_accept,1 svcauth_gss_proxy_init,1 
+S54LIVE klp object authencesn: crypto_authenc_esn_decrypt,1 crypto_authenc_esn_decrypt_tail,1 patched 
+S54LIVE klp object bluetooth: hci_le_create_cis_sync,1 mgmt_index_removed,1 patched sco_sock_kill,1 
+S54LIVE klp object bonding: bond_close,1 patched 
+S54LIVE klp object brcmfmac: brcmf_fweh_event_worker,1 patched 
+S54LIVE klp object bridge: br_cfm_cc_peer_mep_add,1 br_cfm_cc_peer_mep_remove,1 br_handle_frame,1 br_handle_frame_finish,1 ccm_rx_timer_start,1 mep_delete_implementation,1 patched 
+S54LIVE klp object can_gw: cgw_csum_crc8_rel,1 patched 
+S54LIVE klp object cfg80211: nl80211_parse_beacon,1 patched 
+S54LIVE klp object cifs: cifs_spnego_key_destroy,1 crypt_message,1 patched 
+S54LIVE klp object cls_u32: patched u32_classify,1 
+S54LIVE klp object esp4: esp_input,1 esp_output_head,1 patched 
+S54LIVE klp object esp6: esp6_input,1 esp6_output_head,1 patched 
+S54LIVE klp object fuse: fuse_emit,1 patched 
+S54LIVE klp object hsr: hsr_forward_skb,1 patched 
+S54LIVE klp object i40e: i40e_vc_process_vf_msg,1 patched 
+S54LIVE klp object iavf: iavf_get_ethtool_stats,1 iavf_get_sset_count,1 iavf_get_strings,1 patched 
+S54LIVE klp object ib_core: __rdma_block_iter_next,1 patched 
+S54LIVE klp object ib_srpt: patched srpt_handle_new_iu,1 
+S54LIVE klp object ib_umad: ib_umad_write,1 patched 
+S54LIVE klp object ice: ice_copy_and_init_pkg,1 patched 
+S54LIVE klp object ifb: ifb_get_ethtool_stats,1 ifb_get_sset_count,1 ifb_get_strings,1 patched 
+S54LIVE klp object ip6_gre: ip6erspan_changelink,1 patched 
+S54LIVE klp object ip6_tunnel: ip4ip6_err,1 patched 
+S54LIVE klp object ip6_vti: patched vti6_changelink,1 vti6_init_net,1 vti6_siocdevprivate,1 vti6_update,1 
+S54LIVE klp object ip6t_eui64: eui64_mt6,1 patched 
+S54LIVE klp object ip_set: ip_set_dump_do,1 ip_set_dump_done,1 patched 
+S54LIVE klp object ip_set_bitmap_ipmac: bitmap_ipmac_kadt,1 patched 
+S54LIVE klp object ip_set_hash_ipmac: hash_ipmac4_kadt,1 hash_ipmac6_kadt,1 patched 
+S54LIVE klp object ip_set_hash_mac: hash_mac4_kadt,1 patched 
+S54LIVE klp object ip_vs: __ip_vs_get_out_rt,1 patched 
+S54LIVE klp object ip_vs_ftp: __ip_vs_ftp_exit,1 patched 
+S54LIVE klp object irdma: irdma_rereg_user_mr,1 patched 
+S54LIVE klp object iscsi_target_mod: iscsi_target_do_login,1 iscsit_get_rx_pdu,1 lio_target_nacl_info_show,1 patched 
+S54LIVE klp object kvm: __link_shadow_page,1 direct_page_fault,1 ept_page_fault,1 paging32_page_fault,1 paging64_page_fault,1 patched 
+S54LIVE klp object kvm_amd: patched setup_vmgexit_scratch,1 sev_dbg_crypt,1 
+S54LIVE klp object libceph: __ceph_open_session,1 __ceph_x_decrypt,1 ceph_x_handle_reply,1 decode_new_up_state_weight,1 monmap_show,1 osdmap_show,1 patched 
+S54LIVE klp object macvlan: macvlan_common_newlink,1 patched 
+S54LIVE klp object nf_conntrack: nf_conntrack_helper_unregister,1 patched 
+S54LIVE klp object nf_conntrack_netlink: ctnetlink_create_expect,1 ctnetlink_glue_attach_expect,1 patched 
+S54LIVE klp object nf_log_syslog: dump_arp_packet,1 nf_log_ip6_packet,1 nf_log_ip_packet,1 nf_log_netdev_packet,1 patched 
+S54LIVE klp object nf_tables: nf_tables_newchain,1 nf_tables_newflowtable,1 nft_map_activate,1 nft_map_deactivate,1 patched 
+S54LIVE klp object nfc: llcp_sock_release,1 nfc_llcp_rx_skb,1 patched 
+S54LIVE klp object nfsd: nfsd4_encode_operation,1 patched 
+S54LIVE klp object pppoe: patched pppoe_sendmsg,1 
+S54LIVE klp object rds: patched rds_message_copy_from_user,1 
+S54LIVE klp object sch_ets: ets_qdisc_change,1 patched 
+S54LIVE klp object sch_qfq: patched qfq_change_class,1 
+S54LIVE klp object sch_teql: patched teql_destroy,1 teql_qdisc_init,1 
+S54LIVE klp object sctp: patched sctp_process_asconf,1 sctp_raw_to_bind_addrs,1 sctp_sendmsg,1 sctp_sf_authenticate,1 sctp_unpack_cookie,1 sctp_wait_for_connect,1 
+S54LIVE klp object snd_pcm: patched snd_pcm_drain,1 
+S54LIVE klp object snd_seq: patched snd_seq_timer_delete,1 
+S54LIVE klp object tls: patched tls_encrypt_done,1 tls_push_record,1 tls_rx_rec_wait,1 tls_set_sw_offload,1 tls_sw_cancel_work_tx,1 tls_sw_recvmsg,1 tls_sw_write_space,1 tx_work_handler,1 
+S54LIVE klp object ulpi: patched ulpi_register_interface,1 
+S54LIVE klp object usbtmc: patched usbtmc_release,1 
+S54LIVE klp object veth: patched veth_xdp_rcv_skb,1 
+S54LIVE klp object vmlinux: __aa_create_ns,1 __blkg_release,1 __ep_remove,1 __ia32_sys_newuname,1 __pskb_copy_fclone,1 __ptrace_may_access,1 __remove_profile,1 __x64_sys_newuname,1 __xfrm_state_delete,1 __xsk_generic_xmit,1 aa_dfa_match,1 aa_dfa_match_len,1 aa_dfa_unpack,1 aa_replace_profiles,1 aa_unpack,1 blkg_release,1 calipso_skbuff_setattr,1 cgwb_release_workfn,1 do_exit,1 fsnotify_prepare_user_wait,1 futex_requeue,1 icmp_glue_bits,1 io_acct_cancel_pending_work,1 io_kbuf_recycle_legacy,1 iommu_sva_bind_device,1 ip6_append_data,1 ip6_datagram_recv_specific_ctl,1 ip6_err_gen_icmpv6_unreach,1 ip6_make_skb,1 ip_append_data,1 ip_make_skb,1 ip_mc_destroy_dev,1 ip_send_unicast_reply,1 ipc_addid,1 ipv6_rthdr_rcv,1 key_alloc,1 make_task_dead,1 mptcp_schedule_work,1 ns_mkdir_op,1 ns_rmdir_op,1 patched profile_load,1 profile_remove,1 profile_replace,1 pskb_carve,1 qdisc_get_rtab,1 qdisc_put_rtab,1 raw_sendmsg,1 restore_signal_shadow_stack,1 rt6_uncached_list_del,1 rt_del_uncached_list,1 skb_gro_receive,1 skb_segment,1 skb_shift,1 skb_try_coalesce,1 skb_tunnel_check_pmtu,1 tcf_qevent_handle,1 tcp_conn_request,1 udp_gro_receive,1 unpack_pdb,1 xsk_tx_peek_desc,1 xsk_tx_peek_release_desc_batch,1 
+S54LIVE klp object vmwgfx: patched vmw_translate_guest_ptr,1 vmw_translate_mob_ptr,1 
+S54LIVE klp object vxlan: patched vxlan_xmit,1 
+S54LIVE klp object xfs: patched xfs_reflink_allocate_cow,1 
+S54LIVE klp object xt_IDLETIMER: idletimer_tg_checkentry,1 patched 
+S54LIVE klp object xt_mac: mac_mt,1 patched 
+S54LIVE klp object xt_tcpmss: patched tcpmss_mt,1 
+S54LIVE redirected functions: 63
+S54LIVE REDIRECTED __ep_remove
+S54LIVE NOT_REDIRECTED _aead_recvmsg
+S54LIVE REDIRECTED aead_recvmsg
+S54LIVE REDIRECTED mptcp_schedule_work
+S54LIVE NOT_REDIRECTED hid_alloc_report_buf
+S54LIVE NOT_REDIRECTED inet_csk_reqsk_queue_drop
+S54LIVE NOT_REDIRECTED netdev_nl_napi_fill_one
+S54LIVE NOT_REDIRECTED exfat_free_upcase_table
+S54LIVE NOT_REDIRECTED crypto_authenc_esn_decrypt
+S54LIVE NOT_REDIRECTED do_epoll_ctl
+S54LIVE NOT_REDIRECTED ep_clear_and_put
+S54LIVE NOT_REDIRECTED eventpoll_release_file
+S54LIVE NOT_REDIRECTED __hid_request
+S54LIVE NOT_REDIRECTED mptcp_data_ready
+S54LIVE NOT_REDIRECTED exfat_create_upcase_table
+S54LIVE NOT_REDIRECTED aead_sendmsg
+S54LIVE no ftrace entry: _aead_recvmsg
+S54LIVE no ftrace entry: klpp__aead_recvmsg
+S54LIVE ftrace filter: __ep_remove ep_remove_safe do_epoll_ctl aead_recvmsg [algif_aead] klpp_aead_recvmsg [livepatch_19_150700_2_1] klpp___ep_remove [livepatch_19_150700_2_1] 
+S54LIVE S54LIVE epoll_del ok
+S54LIVE S54LIVE aead ok, 40 bytes
+S54LIVE trace       3 __ep_remove <-ep_remove_safe
+S54LIVE trace       1 aead_recvmsg <-sock_recvmsg
+S54LIVE trace       6 do_epoll_ctl <-__x64_sys_epoll_ctl
+S54LIVE trace       3 ep_remove_safe <-do_epoll_ctl
+S54LIVE trace       3 klpp___ep_remove <-ep_remove_safe
+S54LIVE trace       1 klpp_aead_recvmsg <-sock_recvmsg
+S54LIVE dmesg: [    1.443683][  T199] livepatch_19_150700_2_1: no symbol version for module_layout
+S54LIVE dmesg: [    1.445458][  T199] livepatch_19_150700_2_1: loading out-of-tree module taints kernel.
+S54LIVE dmesg: [    1.446522][  T199] livepatch_19_150700_2_1: tainting kernel with TAINT_LIVEPATCH
+S54LIVE dmesg: [    1.458406][  T199] livepatch: initializing
+S54LIVE dmesg: [    1.462217][  T199] livepatch: enabling patch 'livepatch_19_150700_2_1'
+S54LIVE dmesg: [    1.561636][  T199] livepatch: 'livepatch_19_150700_2_1': starting patching transition
+S54LIVE dmesg: [    1.736139][  T199] livepatch: 'livepatch_19_150700_2_1': patching complete
+S54LIVE done

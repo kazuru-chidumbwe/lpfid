@@ -1,0 +1,33 @@
+#!/bin/busybox sh
+# S54 running-kernel sample, run as /init in SUSE's shipped kernel-default under KVM (initramfs only). Loads the
+# modules in /deps.txt, then SUSE's shipped livepatch module, and records: the livepatch sysfs tree, every function
+# ftrace redirects to the livepatch (enabled_functions), and, with the function tracer filtered on the replaced and
+# replacement functions, which code runs when user programs trigger the eventpoll and AF_ALG AEAD paths.
+/bin/busybox --install -s /bin
+mount -t proc proc /proc; mount -t sysfs sys /sys; mount -t devtmpfs dev /dev
+mount -t tracefs tracefs /sys/kernel/tracing 2>/dev/null || mount -t debugfs debugfs /sys/kernel/debug
+T=/sys/kernel/tracing; [ -e $T/enabled_functions ] || T=/sys/kernel/debug/tracing
+say(){ echo "S54LIVE $*"; }
+say "uname $(uname -r)"
+for m in $(cat /deps.txt); do insmod /mods/$m 2>&1 | sed "s/^/S54LIVE insmod $m: /"; done
+say "lsmod: $(cut -d' ' -f1 /proc/modules | tr '\n' ' ')"
+insmod /livepatch.ko 2>&1 | sed 's/^/S54LIVE livepatch insmod: /'
+P=$(ls -d /sys/kernel/livepatch/* | head -1)
+i=0; while [ "$(cat $P/transition 2>/dev/null)" = 1 ] && [ $i -lt 90 ]; do sleep 1; i=$((i+1)); done
+say "livepatch $(basename $P) enabled=$(cat $P/enabled) transition=$(cat $P/transition) after ${i}s"
+for o in $P/*/; do [ -d "$o" ] && say "klp object $(basename $o): $(ls $o | tr '\n' ' ')"; done
+grep klp_ftrace_handler $T/enabled_functions | awk '{print $1}' | sort > /tmp/redir
+say "redirected functions: $(wc -l < /tmp/redir)"
+for f in $(cat /watch.txt); do grep -qx "$f" /tmp/redir && say "REDIRECTED $f" || say "NOT_REDIRECTED $f"; done
+# what runs: function tracer on the replaced functions, their replacements and the paths into them
+echo 0 > $T/tracing_on; echo function > $T/current_tracer; : > $T/set_ftrace_filter
+for f in $(cat /trace.txt); do echo "$f" >> $T/set_ftrace_filter 2>/dev/null || say "no ftrace entry: $f"; done
+say "ftrace filter: $(cat $T/set_ftrace_filter | tr '\n' ' ')"
+: > $T/trace; echo 1 > $T/tracing_on
+/epoll_del 2>&1 | sed 's/^/S54LIVE /'
+/aead 2>&1 | sed 's/^/S54LIVE /'
+echo 0 > $T/tracing_on
+grep -v '^#' $T/trace | sed -E 's/^ *[^ ]+ +\[[0-9]+\] [^ ]+ +[0-9.]+: //' | sort | uniq -c | sed 's/^/S54LIVE trace /'
+dmesg | grep -iE 'livepatch|klp' | sed 's/^/S54LIVE dmesg: /'
+say "done"
+poweroff -f

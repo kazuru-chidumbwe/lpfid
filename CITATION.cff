@@ -9,12 +9,12 @@ authors:
     email: kazuruuni@gmail.com
 license: MIT
 repository-code: "https://github.com/kazuru-chidumbwe/lpfid"
-version: "1.3.0"
+version: "1.3.1"
 date-released: "2026-11-29"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24630493
-    description: Zenodo DOI of version 1.3.0
+    description: Zenodo DOI of version 1.3.0 (the DOI of 1.3.1 is added once minted)
   - type: doi
     value: 10.5281/zenodo.23408955
     description: Zenodo concept DOI (resolves to the latest version)

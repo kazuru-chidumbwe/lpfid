@@ -1,0 +1,55 @@
+S54LIVE uname 6.4.0-150600.23.22-default
+S54LIVE lsmod: exfat aesni_intel crypto_simd cryptd ghash_generic gf128mul gcm algif_aead af_alg 
+S54LIVE livepatch livepatch_10_150600_2_2 enabled=1 transition=0 after 0s
+S54LIVE klp object amdgpu: dal_gpio_service_close,1 dal_gpio_service_lock,1 dal_gpio_service_open,1 dal_gpio_service_unlock,1 patched rn_notify_wm_ranges,1 
+S54LIVE klp object ath9k_htc: htc_connect_service,1 patched 
+S54LIVE klp object bluetooth: hci_event_packet,1 patched 
+S54LIVE klp object cifs: cifs_debug_data_proc_show,1 patched 
+S54LIVE klp object hsr: hsr_forward_skb,1 patched 
+S54LIVE klp object ip_gre: gre_fill_metadata_dst,1 patched 
+S54LIVE klp object ip_tunnel: ip_md_tunnel_xmit,1 ip_tunnel_bind_dev,1 ip_tunnel_xmit,1 patched 
+S54LIVE klp object kvm_amd: nested_svm_get_tdp_pdptr,1 patched 
+S54LIVE klp object mlxsw_spectrum: mlxsw_sp_span_gretap4_route,1 patched 
+S54LIVE klp object net!bluetooth!bluetooth: hci_conn_del_sysfs,1 patched 
+S54LIVE klp object sch_netem: netem_enqueue,1 patched 
+S54LIVE klp object uvcvideo: patched uvc_parse_standard_control,1 
+S54LIVE klp object virtio_net: patched virtnet_probe,1 
+S54LIVE klp object vmlinux: __ia32_sys_newuname,1 __x64_sys_newuname,1 hid_alloc_report_buf,1 inet6_create,1 mptcp_established_options,1 patched tcp_rearm_rto,1 tcp_schedule_loss_probe,1 
+S54LIVE klp object vmw_vsock_virtio_transport_common: patched virtio_transport_destruct,1 
+S54LIVE klp object xt_LED: led_tg_check,1 patched 
+S54LIVE redirected functions: 7
+S54LIVE NOT_REDIRECTED __ep_remove
+S54LIVE NOT_REDIRECTED _aead_recvmsg
+S54LIVE NOT_REDIRECTED aead_recvmsg
+S54LIVE NOT_REDIRECTED mptcp_schedule_work
+S54LIVE REDIRECTED hid_alloc_report_buf
+S54LIVE NOT_REDIRECTED inet_csk_reqsk_queue_drop
+S54LIVE NOT_REDIRECTED netdev_nl_napi_fill_one
+S54LIVE NOT_REDIRECTED exfat_free_upcase_table
+S54LIVE NOT_REDIRECTED crypto_authenc_esn_decrypt
+S54LIVE NOT_REDIRECTED do_epoll_ctl
+S54LIVE NOT_REDIRECTED ep_clear_and_put
+S54LIVE NOT_REDIRECTED eventpoll_release_file
+S54LIVE NOT_REDIRECTED __hid_request
+S54LIVE NOT_REDIRECTED mptcp_data_ready
+S54LIVE NOT_REDIRECTED exfat_create_upcase_table
+S54LIVE NOT_REDIRECTED aead_sendmsg
+S54LIVE no ftrace entry: ep_remove_safe
+S54LIVE no ftrace entry: klpp___ep_remove
+S54LIVE no ftrace entry: _aead_recvmsg
+S54LIVE no ftrace entry: klpp__aead_recvmsg
+S54LIVE no ftrace entry: klpp_aead_recvmsg
+S54LIVE ftrace filter: __ep_remove do_epoll_ctl aead_recvmsg [algif_aead] 
+S54LIVE S54LIVE epoll_del ok
+S54LIVE S54LIVE aead ok, 40 bytes
+S54LIVE trace       3 __ep_remove <-do_epoll_ctl
+S54LIVE trace       1 aead_recvmsg <-sock_recvmsg
+S54LIVE trace       6 do_epoll_ctl <-__x64_sys_epoll_ctl
+S54LIVE dmesg: [    1.329667][  T194] livepatch_10_150600_2_2: no symbol version for module_layout
+S54LIVE dmesg: [    1.330930][  T194] livepatch_10_150600_2_2: loading out-of-tree module taints kernel.
+S54LIVE dmesg: [    1.332032][  T194] livepatch_10_150600_2_2: tainting kernel with TAINT_LIVEPATCH
+S54LIVE dmesg: [    1.333882][  T194] livepatch: initializing
+S54LIVE dmesg: [    1.334791][  T194] livepatch: enabling patch 'livepatch_10_150600_2_2'
+S54LIVE dmesg: [    1.344308][  T194] livepatch: 'livepatch_10_150600_2_2': starting patching transition
+S54LIVE dmesg: [    1.507330][  T194] livepatch: 'livepatch_10_150600_2_2': patching complete
+S54LIVE done

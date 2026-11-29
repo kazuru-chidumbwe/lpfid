@@ -1,0 +1,506 @@
+==============================================================================================================
+FIX 0008-apparmor-fix-unprivileged-local-user-can-do-privileg.patch
+  units 201; open functions ['aa_may_manage_policy', 'policy_update']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['AUDIT_MODE', 'aa_current_policy_admin_capable', 'aa_may_manage_policy', 'aa_simple_write_to_buffer', 'ns_mkdir_op', 'ns_rmdir_op', 'policy_update', 'profile_load', 'profile_remove', 'profile_replace']
+  patch header: ['References: bsc#1258849 CVE-2026-23268 bsc#1258850', 'Patch-mainline: v7.0-rc4', 'Git-commit: 6601e13e82841879406bf9f369032656f441a425']
+  patchfix rows: [['065-0008-apparmor-fix-unprivileged-local-user-can-do-privileg.patch', '1259859']]
+  SUSE bsc1259859: files ['bsc1259859_security_apparmor_policy_unpack.c', 'bsc1259859_security_apparmor_match.c', 'bsc1259859_security_apparmor_policy.c', 'bsc1259859_security_apparmor_apparmorfs.c', 'livepatch_bsc1259859.h', 'bsc1259859_security_apparmor_policy_ns.c']
+    klpp: ['__aa_create_ns', '__remove_profile', 'aa_dfa_match', 'aa_dfa_match_len', 'aa_dfa_unpack', 'aa_may_manage_policy', 'aa_replace_profiles', 'aa_unpack', 'is_subset_of_obj_privilege', 'ns_mkdir_op', 'ns_rmdir_op', 'policy_update', 'profile_load', 'profile_remove', 'profile_replace', 'unpack_pdb', 'verify_dfa', 'verify_header']
+    header: * bsc1259859_security_apparmor_policy_unpack * * Fix for CVE-2026-23268, bsc#1259859 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This prog
+    note: /* * Note: index into trans table array is a max * of 2^24, but unpack array can only unpack * an array of 2^16 in size atm so no need * for size check here */
+    note: /* * only unpack the following if a dfa is present * * sadly start was given different names for file and policydb * but since it is optional we can try both */
+    note: /* BUG: only way this can happen is @l ref count and its * replacement count have gone to 0 and are on their way * to destruction. ie. we have a refcounting error */
+    note: /* accumulates only used when ~allow & ~deny */
+    note: /* allow perm on full subtree only when allow is set */
+    note: /* freed by caller to simple_write_to_buffer */
+    note: /* klp-ccp: from security/apparmor/apparmorfs.c */
+    note: /* klp-ccp: from security/apparmor/include/apparmor.h */
+==============================================================================================================
+FIX HID-core-zero-initialize-the-report-buffer.patch
+  units 18; open functions ['__hid_request']; representative kernel-livepatch-6_4_0-150600_23_25-default-9-150600.2.2
+  upstream hunks in: ['hid_alloc_report_buf']
+  patch header: ['Git-commit: 177f25d1292c7e16e1199b39c85480f7f8815552', 'Patch-mainline: v6.12-rc7', 'References: git-fixes CVE-2024-50302 bsc#1233491']
+  patchfix rows: [['006-HID-core-zero-initialize-the-report-buffer.patch', '1233679']]
+  SUSE bsc1233679: files ['livepatch_bsc1233679.c', 'livepatch_bsc1233679.h']
+    klpp: ['hid_alloc_report_buf']
+    header: * livepatch_bsc1233679 * * Fix for CVE-2024-50302, bsc#1233679 * * Upstream commit: * 177f25d1292c ("HID: core: zero-initialize the report buffer") * * SLE12-SP5 commit: * 6bc7fd89245ac70a2cb5ee50b5d9dc5b5b4df604 * * SLE15-SP3 commit: * f2b9a673aa2d389dd53022857184ceb5dec97278 * * SLE15-SP4 and -SP5 commit: * 086ff16554fcfae0b8bfd1d433abee99b743cbcd * * SLE15-SP6 commit: * 9115733fa3efc888f28cd62151e71e5b4f6e4e85 * * SLE MICRO-6-0 commit: * 9115733fa3efc888f28cd62151e71e5b4f6e4e85 * * Copyright 
+    note: /* klp-ccp: from drivers/hid/hid-core.c */
+==============================================================================================================
+FIX af_unix-Do-not-use-atomic-ops-for-unix_sk-sk-inflight.patch
+  units 3; open functions ['dec_inflight', 'inc_inflight', 'inc_inflight_move_tail', 'unix_inflight', 'unix_notinflight']; representative kernel-livepatch-6_4_0-150600_21-default-4-150600.1.1
+  upstream hunks in: ['scan_children', 'unix_create1', 'unix_gc', 'unix_inflight', 'unix_notinflight']
+  patch header: ['Git-commit: 97af84a6bba2ab2b9c704c08e67de3b5ea551bb2', 'Patch-mainline: v6.9-rc1', 'References: CVE-2024-26923 bsc#1223384']
+  patchfix rows: [['004-af_unix-Do-not-use-atomic-ops-for-unix_sk-sk-inflight.patch', '1223683']]
+  SUSE bsc1223683: files ['livepatch_bsc1223683.h', 'livepatch_bsc1223683.c']
+    klpp: ['unix_gc']
+    header: _LIVEPATCH_BSC1223683_H
+    note: /* First, select candidates for garbage collection. Only * in-flight sockets are considered, and from those only ones * which don't have any external reference. * * Holding unix_gc_lock will protect these candidates from
+    note: /* Now gc_candidates contains only garbage. Restore original * inflight counters for these as well, and remove the skbuffs * which are creating the cycle(s). */
+    note: /* Restore the references for children of all candidates, * which have remaining references. Do this recursively, so * only those remain, which form cyclic references. * * Use a "cursor" link, to make the list traversal 
+    note: /* klp-ccp: from net/unix/garbage.c */
+    note: /* klp-ccp: from net/unix/scm.h */
+==============================================================================================================
+FIX af_unix-Replace-BUG_ON-with-WARN_ON_ONCE.patch
+  units 3; open functions ['scan_children', 'unix_inflight', 'unix_notinflight']; representative kernel-livepatch-6_4_0-150600_21-default-4-150600.1.1
+  upstream hunks in: ['scan_children', 'unix_gc', 'unix_inflight', 'unix_notinflight']
+  patch header: ['Git-commit: d0f6dc26346863e1f4a23117f5468614e54df064', 'Patch-mainline: v6.9-rc1', 'References: CVE-2024-26923 bsc#1223384']
+  patchfix rows: [['005-af_unix-Replace-BUG_ON-with-WARN_ON_ONCE.patch', '1223683']]
+  SUSE bsc1223683: files ['livepatch_bsc1223683.h', 'livepatch_bsc1223683.c']
+    klpp: ['unix_gc']
+    header: _LIVEPATCH_BSC1223683_H
+    note: /* First, select candidates for garbage collection. Only * in-flight sockets are considered, and from those only ones * which don't have any external reference. * * Holding unix_gc_lock will protect these candidates from
+    note: /* Now gc_candidates contains only garbage. Restore original * inflight counters for these as well, and remove the skbuffs * which are creating the cycle(s). */
+    note: /* Restore the references for children of all candidates, * which have remaining references. Do this recursively, so * only those remain, which form cyclic references. * * Use a "cursor" link, to make the list traversal 
+    note: /* klp-ccp: from net/unix/garbage.c */
+    note: /* klp-ccp: from net/unix/scm.h */
+==============================================================================================================
+FIX af_unix-fix-lockdep-positive-in-sk_diag_dump_icons.patch
+  units 3; open functions ['unix_state_double_lock']; representative kernel-livepatch-6_4_0-150600_21-default-4-150600.1.1
+  upstream hunks in: ['sk_diag_dump_icons', 'unix_state_double_lock']
+  patch header: ['Git-commit: 4d322dce82a1d44f8c83f0f54f95dd1b8dcf46c9', 'Patch-mainline: v6.8-rc3', 'References: CVE-2024-26923 bsc#1223384']
+  patchfix rows: [['003-af_unix-fix-lockdep-positive-in-sk_diag_dump_icons.patch', '1223683']]
+  SUSE bsc1223683: files ['livepatch_bsc1223683.h', 'livepatch_bsc1223683.c']
+    klpp: ['unix_gc']
+    header: _LIVEPATCH_BSC1223683_H
+    note: /* First, select candidates for garbage collection. Only * in-flight sockets are considered, and from those only ones * which don't have any external reference. * * Holding unix_gc_lock will protect these candidates from
+    note: /* Now gc_candidates contains only garbage. Restore original * inflight counters for these as well, and remove the skbuffs * which are creating the cycle(s). */
+    note: /* Restore the references for children of all candidates, * which have remaining references. Do this recursively, so * only those remain, which form cyclic references. * * Use a "cursor" link, to make the list traversal 
+    note: /* klp-ccp: from net/unix/garbage.c */
+    note: /* klp-ccp: from net/unix/scm.h */
+==============================================================================================================
+FIX block-bfq-fix-bfqq-uaf-in-bfq_limit_depth.patch
+  units 22; open functions ['bfqq_request_over_limit']; representative kernel-livepatch-6_4_0-150600_23_30-default-17-150600.2.1
+  upstream hunks in: ['bfq_choose_req', 'bfq_limit_depth', 'bfqq_request_over_limit']
+  patch header: ['Git-commit: e8b8344de3980709080d86c157d24e7de07d70ad', 'Patch-mainline: v6.13-rc1', 'References: bsc#1234160 CVE-2024-53166 bsc#1234884']
+  patchfix rows: [['013-block-bfq-fix-bfqq-uaf-in-bfq_limit_depth.patch', '1234885']]
+  SUSE bsc1234885: files ['livepatch_bsc1234885.h', 'livepatch_bsc1234885.c']
+    klpp: ['bfq_limit_depth', 'bfqq_request_over_limit']
+    header: _LIVEPATCH_BSC1234885_H
+    note: /* * If the number of I/O requests queued in the device for a * given actuator is below next threshold, then the actuator * is deemed as underutilized. If this condition is found to * hold for some actuator upon a dispat
+    note: /* * Minimum time instant such that, only if a new request is * enqueued after this time instant in an idle @bfq_queue with * no outstanding requests, then the task associated with the * queue it is deemed as soft real-t
+    note: /* Number of consecutive pairs of request completion and * arrival, such that the queue becomes idle after the * completion, but the next request arrives within an idle * time slice; used only if the queue's IO_bound fla
+    note: /* klp-ccp: from block/bfq-iosched.c */
+    note: /* klp-ccp: from block/bfq-iosched.h */
+    note: /* klp-ccp: from block/blk-cgroup.h */
+    note: /* klp-ccp: from block/blk-crypto-internal.h */
+    note: /* klp-ccp: from block/blk-mq.h */
+==============================================================================================================
+FIX crypto-algif_aead-Revert-to-operating-out-of-place.patch
+  units 238; open functions ['aead_sock_destruct']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['EXPORT_SYMBOL_GPL', '_aead_recvmsg', '_skcipher_recvmsg', 'aead_sock_destruct', 'af_alg_alloc_tsgl', 'af_alg_count_tsgl', 'af_alg_pull_tsgl', 'af_alg_readable', 'skcipher_sock_destruct']
+  patch header: ['Patch-mainline: v7.0-rc7', 'Git-commit: a664bf3d603dc3bdcf9ae47cc21e0daec706d7a5', 'References: bsc#1262573 CVE-2026-31431']
+  patchfix rows: [['080-crypto-algif_aead-Revert-to-operating-out-of-place.patch', '1263689'], ['101-kabi-fix-for-crypto-algif_aead-Revert-to-operating-out-of-place.patch', '1263689']]
+  SUSE bsc1263689: files ['livepatch_bsc1263689.h', 'bsc1263689_crypto_authencesn.c', 'bsc1263689_crypto_algif_aead.c']
+    klpp: ['_aead_recvmsg', 'aead_recvmsg', 'crypto_authenc_esn_decrypt', 'crypto_authenc_esn_decrypt_tail']
+    header: _LIVEPATCH_BSC1263689_H
+    note: /* * Calculate the minimum output buffer size holding the result of the * cipher operation. When encrypting data, the receiving buffer is * larger by the tag length compared to the input buffer as the * encryption operat
+    note: /* * Data length provided by caller via sendmsg that has not yet been * processed. */
+    note: /* * Ensure output buffer is sufficiently large. If the caller provides * less buffer space, only use the relative required input size. This * allows AIO operation where the caller sent all data to be processed * and the
+    note: /* * Flush the dcache of any pages that overlap the region * [offset, offset + nbytes) relative to base_page. * * This should be called only when ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE, to ensure * that all relevant code (inc
+    note: /* * This error covers -EIOCBQUEUED which implies that we can * only handle one AIO request. If the caller wants to have * multiple AIO requests in parallel, he must make multiple * separate AIO calls. * * Also return th
+    note: /* klp-ccp: from crypto/algif_aead.c */
+    note: /* klp-ccp: from crypto/authencesn.c */
+==============================================================================================================
+FIX crypto-algif_aead-use-memcpy_sglist-instead-of-null-.patch
+  units 238; open functions ['aead_accept_parent', 'aead_accept_parent_nokey', 'aead_bind', 'aead_sendmsg', 'aead_sendmsg_nokey']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['_aead_recvmsg', 'aead_accept_parent_nokey', 'aead_bind', 'aead_check_key', 'aead_sendmsg', 'aead_sock_destruct']
+  patch header: ['Patch-mainline: v6.16-rc1', 'Git-commit: f2804d0eee8ddd57aa79d0b82872b74c21e1b69b', 'References: bsc#1262573 CVE-2026-31431']
+  patchfix rows: [['004-crypto-algif_aead-use-memcpy_sglist-instead-of-null-.patch', '1263689']]
+  SUSE bsc1263689: files ['livepatch_bsc1263689.h', 'bsc1263689_crypto_authencesn.c', 'bsc1263689_crypto_algif_aead.c']
+    klpp: ['_aead_recvmsg', 'aead_recvmsg', 'crypto_authenc_esn_decrypt', 'crypto_authenc_esn_decrypt_tail']
+    header: _LIVEPATCH_BSC1263689_H
+    note: /* * Calculate the minimum output buffer size holding the result of the * cipher operation. When encrypting data, the receiving buffer is * larger by the tag length compared to the input buffer as the * encryption operat
+    note: /* * Data length provided by caller via sendmsg that has not yet been * processed. */
+    note: /* * Ensure output buffer is sufficiently large. If the caller provides * less buffer space, only use the relative required input size. This * allows AIO operation where the caller sent all data to be processed * and the
+    note: /* * Flush the dcache of any pages that overlap the region * [offset, offset + nbytes) relative to base_page. * * This should be called only when ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE, to ensure * that all relevant code (inc
+    note: /* * This error covers -EIOCBQUEUED which implies that we can * only handle one AIO request. If the caller wants to have * multiple AIO requests in parallel, he must make multiple * separate AIO calls. * * Also return th
+    note: /* klp-ccp: from crypto/algif_aead.c */
+    note: /* klp-ccp: from crypto/authencesn.c */
+==============================================================================================================
+FIX crypto-authenc-use-memcpy_sglist-instead-of-null-skc.patch
+  units 238; open functions ['crypto_authenc_encrypt', 'crypto_authenc_esn_encrypt', 'crypto_authenc_esn_init_tfm', 'crypto_authenc_exit_tfm', 'crypto_authenc_init_tfm']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['authenc_esn_request_complete', 'crypto_authenc_encrypt', 'crypto_authenc_esn_decrypt', 'crypto_authenc_esn_encrypt', 'crypto_authenc_esn_exit_tfm', 'crypto_authenc_esn_init_tfm', 'crypto_authenc_exit_tfm', 'crypto_authenc_init_tfm']
+  patch header: ['Patch-mainline: v6.16-rc1', 'Git-commit: dbc4b1458e931e47198c3165ff5853bc1ad6bd7a', 'References: bsc#1262573 CVE-2026-31431']
+  patchfix rows: [['005-crypto-authenc-use-memcpy_sglist-instead-of-null-skc.patch', '1263689']]
+  SUSE bsc1263689: files ['livepatch_bsc1263689.h', 'bsc1263689_crypto_authencesn.c', 'bsc1263689_crypto_algif_aead.c']
+    klpp: ['_aead_recvmsg', 'aead_recvmsg', 'crypto_authenc_esn_decrypt', 'crypto_authenc_esn_decrypt_tail']
+    header: _LIVEPATCH_BSC1263689_H
+    note: /* * Calculate the minimum output buffer size holding the result of the * cipher operation. When encrypting data, the receiving buffer is * larger by the tag length compared to the input buffer as the * encryption operat
+    note: /* * Data length provided by caller via sendmsg that has not yet been * processed. */
+    note: /* * Ensure output buffer is sufficiently large. If the caller provides * less buffer space, only use the relative required input size. This * allows AIO operation where the caller sent all data to be processed * and the
+    note: /* * Flush the dcache of any pages that overlap the region * [offset, offset + nbytes) relative to base_page. * * This should be called only when ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE, to ensure * that all relevant code (inc
+    note: /* * This error covers -EIOCBQUEUED which implies that we can * only handle one AIO request. If the caller wants to have * multiple AIO requests in parallel, he must make multiple * separate AIO calls. * * Also return th
+    note: /* klp-ccp: from crypto/algif_aead.c */
+    note: /* klp-ccp: from crypto/authencesn.c */
+==============================================================================================================
+FIX dst-fix-races-in-rt6_uncached_list_del-and-rt_del_un.patch
+  units 190; open functions ['__metadata_dst_init', 'dst_init']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['rt6_uncached_list_del', 'rt_del_uncached_list']
+  patch header: ['Patch-mainline: v6.19-rc6', 'Git-commit: 9a6f0c4d5796ab89b5a28a890ce542344d58bd69', 'References: CVE-2026-23004 bsc#1257231']
+  patchfix rows: [['053-dst-fix-races-in-rt6_uncached_list_del-and-rt_del_un.patch', '1258655']]
+  SUSE bsc1258655: files ['bsc1258655_net_ipv4_route.c', 'bsc1258655_net_ipv6_route.c', 'livepatch_bsc1258655.h']
+    klpp: ['rt6_uncached_list_del', 'rt_del_uncached_list']
+    header: * bsc1258655_net_ipv4_route * * Fix for CVE-2026-23004, bsc#1258655 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distribute
+    note: /* klp-ccp: from include/net/route.h */
+    note: /* klp-ccp: from net/ipv4/fib_lookup.h */
+    note: /* klp-ccp: from net/ipv4/route.c */
+    note: /* klp-ccp: from net/ipv6/route.c */
+==============================================================================================================
+FIX epoll-annotate-racy-check.patch
+  units 162; open functions ['do_epoll_ctl', 'ep_clear_and_put']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_remove', 'attach_epitem', 'eventpoll_release']
+  patch header: ['Git-commit: 6474353a5e3d0b2cf610153cea0c61f576a36d0a', 'Patch-mainline: v6.13-rc1', 'References: git-fixes bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['003-epoll-annotate-racy-check.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-Fix-integer-overflow-in-ep_loop_check_proc.patch
+  units 162; open functions ['do_epoll_ctl']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['ep_loop_check_proc', 'ep_poll']
+  patch header: ['Git-commit: fdcfce93073d990ed4b71752e31ad1c1d6e9d58b', 'Patch-mainline: v7.0-rc2', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['004-eventpoll-Fix-integer-overflow-in-ep_loop_check_proc.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-drop-dead-bool-return-from-ep_remove_epi.patch
+  units 162; open functions ['ep_item_poll']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['ep_remove', 'ep_remove_epi', 'ep_remove_file', 'eventpoll_release_file']
+  patch header: ['Git-commit: 3a4551ea9c042502019b1d8a986e962cb9015366', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['015-eventpoll-drop-dead-bool-return-from-ep_remove_epi.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-drop-vestigial-__-prefix-from-ep_remove_-f.patch
+  units 162; open functions ['ep_clear_and_put', 'ep_item_poll']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_remove_file', 'ep_free', 'ep_remove_safe', 'eventpoll_release_file']
+  patch header: ['Git-commit: 0feaf644f7180c4a91b6b405a881afbfd958f1cf', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['009-eventpoll-drop-vestigial-__-prefix-from-ep_remove_-f.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-drop-vestigial-epi-dying-flag.patch
+  units 162; open functions ['ep_item_poll']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['ep_remove', 'eventpoll_release_file']
+  patch header: ['Git-commit: 07422c948f4bdf15567a129a0983f7c12e57ba8e', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['016-eventpoll-drop-vestigial-epi-dying-flag.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-fix-ep_remove-struct-eventpoll-struct-file.patch
+  units 162; open functions ['ep_item_poll']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['ep_remove_epi']
+  patch header: ['Git-commit: a6dc643c69311677c574a0f17a3f4d66a5f3744b', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['012-eventpoll-fix-ep_remove-struct-eventpoll-struct-file.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-kill-__ep_remove.patch
+  units 162; open functions ['ep_clear_and_put', 'ep_item_poll']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_remove_epi', 'ep_free', 'eventpoll_release_file']
+  patch header: ['Git-commit: e9e5cd40d7c403e19f21d0f7b8b8ba3a76b58330', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['008-eventpoll-kill-__ep_remove.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-move-epi_fget-up.patch
+  units 162; open functions ['do_epoll_ctl', 'ep_clear_and_put']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_eventpoll_poll', 'ep_free']
+  patch header: ['Git-commit: 86e87059e6d1fd5115a31949726450ed03c1073b', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['011-eventpoll-move-epi_fget-up.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-prefer-kfree_rcu-in-__ep_remove.patch
+  units 12; open functions ['do_epoll_ctl']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_remove', 'ep_done_scan']
+  patch header: ['Git-commit: 0611a640e60a0473883328746f3c53934cd4dc3c', 'Patch-mainline: v6.9-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['001-eventpoll-prefer-kfree_rcu-in-__ep_remove.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-rename-ep_remove_safe-back-to-ep_remove.patch
+  units 162; open functions ['do_epoll_ctl']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['do_epoll_ctl', 'ep_clear_and_put', 'ep_insert', 'ep_remove_epi']
+  patch header: ['Git-commit: 0bade234723e40e4937be912e105785d6a51464e', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['010-eventpoll-rename-ep_remove_safe-back-to-ep_remove.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX eventpoll-split-__ep_remove.patch
+  units 162; open functions ['ep_clear_and_put']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['__ep_remove', 'ep_free']
+  patch header: ['Git-commit: 0f7bdfd413000985de09fc39eb9efa1e091a3ce0', 'Patch-mainline: v7.1-rc1', 'References: bsc#1267618 CVE-2026-46242']
+  patchfix rows: [['007-eventpoll-split-__ep_remove.patch', '1270300']]
+  SUSE bsc1270300: files ['livepatch_bsc1270300.c', 'livepatch_bsc1270300.h']
+    klpp: ['__ep_remove']
+    header: * livepatch_bsc1270300 * * Fix for CVE-2026-46242, bsc#1270300 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from fs/eventpoll.c */
+==============================================================================================================
+FIX exfat-fix-double-free-in-delayed_free.patch
+  units 121; open functions ['exfat_create_upcase_table']; representative kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1
+  upstream hunks in: ['exfat_create_upcase_table']
+  patch header: ['Git-commit: 1f3d9724e16d62c7d42c67d6613b8512f2887c22', 'Patch-mainline: v6.16-rc1', 'References: bsc#1246073 CVE-2025-38206']
+  patchfix rows: [['003-exfat-fix-double-free-in-delayed_free.patch', '1246075']]
+  SUSE bsc1246075: files ['livepatch_bsc1246075.c', 'livepatch_bsc1246075.h']
+    klpp: ['exfat_free_upcase_table']
+    header: * livepatch_bsc1246075 * * Fix for CVE-2025-38206, bsc#1246075 * * Upstream commit: * 1f3d9724e16d ("exfat: fix double free in delayed_free") * * SLE12-SP5 commit: * Not affected * * SLE15-SP3 commit: * Not affected * * SLE15-SP4 and -SP5 commit: * e34f20066e4b175b85f646015cc7d2a208629dc0 * * SLE15-SP6 commit: * 38c19501fe9c6dd853e5dbd198cfd7d075a6f28a * * SLE MICRO-6-0 commit: * 38c19501fe9c6dd853e5dbd198cfd7d075a6f28a * * Copyright (c) 2025 SUSE * Author: Ali Abdallah <ali.abdallah@suse.de> * 
+    note: /* klp-ccp: from fs/exfat/exfat_fs.h */
+    note: /* klp-ccp: from fs/exfat/exfat_raw.h */
+    note: /* klp-ccp: from fs/exfat/nls.c */
+==============================================================================================================
+FIX fs-export-anon_inode_make_secure_inode-and-fix-secre.patch
+  units 121; open functions ['secretmem_file_create']; representative kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1
+  upstream hunks in: ['ERR_PTR', 'simple_write_begin']
+  patch header: ['Git-commit: cbe4134ea4bc493239786220bd69cb8a13493190', 'Patch-mainline: v6.16-rc5', 'References: CVE-2025-38396 bsc#1247156']
+  patchfix rows: [['007-fs-export-anon_inode_make_secure_inode-and-fix-secre.patch', '1247158']]
+  SUSE bsc1247158: files ['bsc1247158_fs_anon_inodes.c', 'livepatch_bsc1247158.c', 'livepatch_bsc1247158.h', 'bsc1247158_mm_secretmem.c']
+    klpp: ['__anon_inode_getfile', 'anon_inode_make_secure_inode', 'secretmem_file_create']
+    header: * bsc1247158_fs_anon_inodes * * Fix for CVE-2025-38396, bsc#1247158 * * Copyright (c) 2025 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distribute
+    note: /* klp-ccp: from fs/anon_inodes.c */
+    note: /* klp-ccp: from mm/secretmem.c */
+==============================================================================================================
+FIX ipvs-Defer-ip_vs_ftp-unregister-during-netns-cleanup.patch
+  units 117; open functions ['ip_vs_ftp_exit']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['__ip_vs_ftp_exit', 'ip_vs_ftp_init']
+  patch header: ['Git-commit: 134121bfd99a06d44ef5ba15a9beb075297c0821', 'Patch-mainline: v6.17 or v6.17-rc8 (next release)', 'References: CVE-2025-40018 bsc#1252688']
+  patchfix rows: [['037-ipvs-Defer-ip_vs_ftp-unregister-during-netns-cleanup.patch', '1252689']]
+  SUSE bsc1252689: files ['livepatch_bsc1252689.c', 'livepatch_bsc1252689.h']
+    klpp: ['__ip_vs_ftp_exit']
+    header: * livepatch_bsc1252689 * * Fix for CVE-2025-40018, bsc#1252689 * * Copyright (c) 2026 SUSE * Author: Ali Abdallah <ali.abdallah@suse.de> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in the hope 
+==============================================================================================================
+FIX kabi-fix-for-crypto-algif_aead-Revert-to-operating-out-of-place.patch
+  units 238; open functions ['aead_sock_destruct']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['EXPORT_SYMBOL_GPL', '_aead_recvmsg', '_skcipher_recvmsg', 'aead_sock_destruct', 'af_alg_alloc_tsgl', 'af_alg_count_tsgl', 'af_alg_pull_tsgl', 'af_alg_readable', 'skcipher_sock_destruct']
+  patch header: ['References: bsc#1262573 CVE-2026-31431']
+  patchfix rows: [['101-kabi-fix-for-crypto-algif_aead-Revert-to-operating-out-of-place.patch', '1263689']]
+  SUSE bsc1263689: files ['livepatch_bsc1263689.h', 'bsc1263689_crypto_authencesn.c', 'bsc1263689_crypto_algif_aead.c']
+    klpp: ['_aead_recvmsg', 'aead_recvmsg', 'crypto_authenc_esn_decrypt', 'crypto_authenc_esn_decrypt_tail']
+    header: _LIVEPATCH_BSC1263689_H
+    note: /* * Calculate the minimum output buffer size holding the result of the * cipher operation. When encrypting data, the receiving buffer is * larger by the tag length compared to the input buffer as the * encryption operat
+    note: /* * Data length provided by caller via sendmsg that has not yet been * processed. */
+    note: /* * Ensure output buffer is sufficiently large. If the caller provides * less buffer space, only use the relative required input size. This * allows AIO operation where the caller sent all data to be processed * and the
+    note: /* * Flush the dcache of any pages that overlap the region * [offset, offset + nbytes) relative to base_page. * * This should be called only when ARCH_IMPLEMENTS_FLUSH_DCACHE_PAGE, to ensure * that all relevant code (inc
+    note: /* * This error covers -EIOCBQUEUED which implies that we can * only handle one AIO request. If the caller wants to have * multiple AIO requests in parallel, he must make multiple * separate AIO calls. * * Also return th
+    note: /* klp-ccp: from crypto/algif_aead.c */
+    note: /* klp-ccp: from crypto/authencesn.c */
+==============================================================================================================
+FIX mptcp-fix-race-condition-in-mptcp_schedule_work.patch
+  units 177; open functions ['__mptcp_data_acked', '__mptcp_subflow_push_pending', 'mptcp_data_ready', 'mptcp_retransmit_timer', 'mptcp_subflow_shutdown', 'mptcp_timeout_timer']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['mptcp_reset_rtx_timer']
+  patch header: ['Git-commit: 035bca3f017ee9dea3a5a756e77a6f7138cc6eea', 'Patch-mainline: v6.18-rc7', 'References: CVE-2025-40258 bsc#1254843']
+  patchfix rows: [['044-mptcp-fix-race-condition-in-mptcp_schedule_work.patch', '1255053']]
+  SUSE bsc1255053: files ['livepatch_bsc1255053.h', 'livepatch_bsc1255053.c']
+    klpp: ['mptcp_schedule_work']
+    header: _LIVEPATCH_BSC1255053_H
+    note: /* klp-ccp: from net/mptcp/protocol.c */
+    note: /* klp-ccp: from net/mptcp/protocol.h */
+==============================================================================================================
+FIX net-sched-teql-Fix-double-free-in-teql_master_xmit.patch
+  units 133; open functions ['dev_deactivate_many']; representative kernel-livepatch-6_4_0-150700_53_52-default-9-150700.2.1
+  upstream hunks in: ['dev_deactivate_queue', 'qdisc_destroy', 'teql_destroy']
+  patch header: ['Patch-mainline: v7.0-rc5', 'Git-commit: 66360460cab63c248ca5b1070a01c0c29133b960', 'References: CVE-2026-23449 bsc#1261779']
+  patchfix rows: [['011-net-sched-teql-Fix-double-free-in-teql_master_xmit.patch', '1262213']]
+  SUSE bsc1262213: files ['livepatch_bsc1262213.h', 'livepatch_bsc1262213.c']
+    klpp: ['dev_reset_queue', 'teql_destroy']
+    header: _LIVEPATCH_BSC1262213_H
+    note: /* klp-ccp: from include/net/sch_generic.h */
+    note: /* klp-ccp: from net/sched/sch_teql.c */
+==============================================================================================================
+FIX net-skbuff-propagate-shared-frag-marker-through-frag-trans.patch
+  units 142; open functions ['skb_segment_list', 'skb_zerocopy', 'udp_gro_receive']; representative kernel-livepatch-6_4_0-150700_53_6-default-17-150700.2.1
+  upstream hunks in: ['__pskb_copy_fclone', 'skb_gro_receive_list']
+  patch header: ['Git-commit: 48f6a5356a33dd78e7144ae1faef95ffc990aae0', 'Patch-mainline: v7.1-rc5', 'References: CVE-2026-43503 bsc#1265960 CVE-2026-43284 bsc#1264449']
+  patchfix rows: [['071-net-skbuff-propagate-shared-frag-marker-through-frag-trans.patch', '1264459'], ['074-net-skbuff-propagate-shared-frag-marker-through-pskb_copy.patch', '1265224']]
+  SUSE bsc1264459: files ['livepatch_bsc1264459.h', 'bsc1264459_net_ipv6_ip6_output.c', 'bsc1264459_net_ipv4_ip_output.c', 'bsc1264459_net_ipv4_esp4.c', 'bsc1264459_net_ipv6_esp6.c']
+    klpp: ['__ip6_append_data', '__ip_append_data', 'esp6_input', 'esp_input', 'ip6_append_data', 'ip6_make_skb', 'ip_append_data', 'ip_make_skb', 'ip_send_unicast_reply']
+    header: _LIVEPATCH_BSC1264459_H
+    note: /* CHECKSUM_PARTIAL only with no extension headers and when * we are not going to fragment */
+    note: /* Leave uarg NULL if can't zerocopy, callers should * be able to handle it. */
+    note: /* Only the initial fragment is time stamped */
+    note: /* klp-ccp: from include/net/ip.h */
+    note: /* klp-ccp: from include/net/ipv6.h */
+    note: /* klp-ccp: from net/ipv4/esp4.c */
+    note: /* klp-ccp: from net/ipv4/ip_output.c */
+    note: /* klp-ccp: from net/ipv6/esp6.c */
+  SUSE bsc1265224: files ['bsc1265224_net_ipv4_udp_offload.c', 'livepatch_bsc1265224.h', 'bsc1265224_net_core_skbuff.c', 'bsc1265224_net_core_gro.c']
+    klpp: ['__pskb_copy_fclone', 'skb_gro_receive', 'skb_gro_receive_list', 'skb_segment', 'skb_shift', 'skb_try_coalesce', 'udp_gro_receive', 'udp_gro_receive_segment']
+    header: * bsc1266229_net_ipv4_udp_offload * * Fix for CVE-2026-43503, bsc#1266229 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is dist
+    note: /* Do not splice page pool based packets w/ non-page pool * packets. This can result in reference count issues as page * pool pages will not decrement the reference count and will * instead be immediately returned to the
+    note: /* GSO partial only requires that we trim off any excess that * doesn't fit into an MSS sized block, so take care of that * now. * Cap len to not accidentally hit GSO_BY_FRAGS. */
+    note: /* If we get here then all the required * GSO features except frag_list are supported. * Try to split the SKB to multiple GSO SKBs * with no frag_list. * Currently we can do that only when the buffers don't * have a line
+    note: /* Match ports only, as csum is always non zero */
+    note: /* Some callers want to get the end of the list. * Put it in segs->prev to avoid walking the list. * (see validate_xmit_skb_list() for example) */
+    note: /* We can do L4 aggregation only if the packet can't land in a tunnel * otherwise we could corrupt the inner stream. Detecting such packets * cannot be foolproof and the aggregation might still happen in some * cases. Su
+    note: /* klp-ccp: from include/net/gro.h */
+    note: /* klp-ccp: from net/core/dev.h */
+==============================================================================================================
+FIX netdev-prevent-accessing-NAPI-instances-from-another.patch
+  units 61; open functions ['netdev_nl_napi_dump_one']; representative kernel-livepatch-6_4_0-150700_51-default-9-150700.3.24.1
+  upstream hunks in: ['dev_fill_forward_path', 'napi_complete_done', 'netdev_nl_napi_fill_one', 'netdev_nl_napi_get_doit', 'xdp_do_check_flushed']
+  patch header: ['Patch-mainline: v6.13-rc7', 'Git-commit: d1cacd74776895f6435941f86a1130e58f6dd226', 'References: CVE-2025-21659 bsc#1236206']
+  patchfix rows: [['003-netdev-prevent-accessing-NAPI-instances-from-another.patch', '1236207']]
+  SUSE bsc1236207: files ['livepatch_bsc1236207.c', 'livepatch_bsc1236207.h']
+    klpp: ['netdev_nl_napi_fill_one', 'netdev_nl_napi_get_doit']
+    header: * livepatch_bsc1236207 * * Fix for CVE-2025-21659, bsc#1236207 * * Copyright (c) 2025 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* klp-ccp: from include/net/busy_poll.h */
+    note: /* klp-ccp: from net/core/dev.h */
+    note: /* klp-ccp: from net/core/netdev-genl-gen.h */
+    note: /* klp-ccp: from net/core/netdev-genl.c */
+==============================================================================================================
+FIX netfilter-ctnetlink-ignore-explicit-helper-on-new-expectat.patch
+  units 186; open functions ['ctnetlink_alloc_expect']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['ctnetlink_alloc_expect', 'ctnetlink_create_expect', 'ctnetlink_glue_attach_expect', 'ctnetlink_parse_expect_nat']
+  patch header: ['Git-commit: 917b61fa2042f11e2af4c428e43f08199586633a', 'Patch-mainline: v6.18 or v6.18-rc8 (next release)', 'References: CVE-2026-43025 bsc#1263931']
+  patchfix rows: [['079-netfilter-ctnetlink-ignore-explicit-helper-on-new-expectat.patch', '1264253']]
+  SUSE bsc1264253: files ['livepatch_bsc1264253.c', 'livepatch_bsc1264253.h']
+    klpp: ['ctnetlink_create_expect', 'ctnetlink_glue_attach_expect']
+    header: * livepatch_bsc1264253 * * Fix for CVE-2026-43025, bsc#1264253 * * Copyright (c) 2026 SUSE * Author: Ali Abdallah <ali.abdallah@suse.de> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in the hope 
+    note: /* caller guarantees that those three CTA_EXPECT_* exist */
+    note: /* klp-ccp: from net/netfilter/nf_conntrack_netlink.c */
+    note: /* klp-ccp: from net/netfilter/nf_internals.h */
+==============================================================================================================
+FIX netfilter-require-Ethernet-MAC-header-before-using-eth_hdr.patch
+  units 83; open functions ['dump_mac_header']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['bitmap_ipmac_kadt', 'dump_arp_packet', 'dump_mac_header', 'eui64_mt6', 'hash_ipmac4_kadt', 'hash_ipmac6_kadt', 'hash_mac4_kadt', 'mac_mt']
+  patch header: ['Git-commit: 62443dc21114c0bbc476fa62973db89743f2f137', 'Patch-mainline: v7.1-rc1', 'References: CVE-2026-53131 bsc#1269773']
+  patchfix rows: [['005-netfilter-require-Ethernet-MAC-header-before-using-eth_hdr.patch', '1269775']]
+  SUSE bsc1269775: files ['bsc1269775_net_netfilter_ipset_ip_set_bitmap_ipmac.c', 'bsc1269775_net_netfilter_ipset_ip_set_hash_ipmac.c', 'bsc1269775_net_ipv6_netfilter_ip6t_eui64.c', 'bsc1269775_net_netfilter_xt_mac.c', 'livepatch_bsc1269775.h', 'bsc1269775_net_netfilter_nf_log_syslog.c', 'bsc1269775_net_netfilter_ipset_ip_set_hash_mac.c']
+    klpp: ['bitmap_ipmac_kadt', 'dump_arp_packet', 'dump_mac_header', 'eui64_mt6', 'hash_ipmac4_kadt', 'hash_ipmac6_kadt', 'hash_mac4_kadt', 'mac_mt', 'nf_log_ip6_packet', 'nf_log_ip_packet', 'nf_log_netdev_packet']
+    header: * bsc1269775_net_netfilter_ipset_ip_set_bitmap_ipmac * * Fix for CVE-2026-53131, bsc#1269775 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * T
+    note: /* klp-ccp: from net/ipv6/netfilter/ip6t_eui64.c */
+    note: /* klp-ccp: from net/netfilter/ipset/ip_set_bitmap_ipmac.c */
+    note: /* klp-ccp: from net/netfilter/ipset/ip_set_hash_gen.h */
+    note: /* klp-ccp: from net/netfilter/ipset/ip_set_hash_ipmac.c */
+    note: /* klp-ccp: from net/netfilter/ipset/ip_set_hash_mac.c */
+    note: /* klp-ccp: from net/netfilter/nf_log_syslog.c */
+    note: /* klp-ccp: from net/netfilter/xt_mac.c */
+==============================================================================================================
+FIX scsi-target-iscsi-Bound-iscsi_encode_text_output-appends-t.patch
+  units 83; open functions ['iscsi_encode_text_output']; representative kernel-livepatch-6_4_0-150700_53_66-default-8-150700.2.1
+  upstream hunks in: ['iscsi_decode_text_input', 'iscsi_encode_text_output', 'iscsi_find_param_from_key', 'iscsi_target_handle_csg_one', 'iscsi_target_handle_csg_zero']
+  patch header: ['Git-commit: bf33e01f88388c43e285492a63e539df6ffed64c', 'Patch-mainline: v7.1-rc6', 'References: CVE-2026-63887 bsc#1272385']
+  patchfix rows: [['030-scsi-target-iscsi-Bound-iscsi_encode_text_output-appends-t.patch', '1272386']]
+  SUSE bsc1272386: files ['bsc1272386_drivers_target_iscsi_iscsi_target_nego.c', 'bsc1272386_drivers_target_iscsi_iscsi_target_parameters.c', 'livepatch_bsc1272386.h']
+    klpp: ['iscsi_encode_text_output', 'iscsi_target_do_login', 'iscsi_target_handle_csg_one', 'iscsi_target_handle_csg_zero']
+    header: * bsc1272386_drivers_target_iscsi_iscsi_target_nego * * Fix for CVE-2026-63887, bsc#1272386 * * Copyright (c) 2026 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * Th
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target.h */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_auth.h */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_login.h */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_nego.c */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_nego.h */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_parameters.c */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_parameters.h */
+    note: /* klp-ccp: from drivers/target/iscsi/iscsi_target_tpg.h */
+==============================================================================================================
+FIX sunrpc-fix-handling-of-server-side-tls-alerts.patch
+  units 149; open functions ['svc_tcp_read_marker', 'svc_tcp_sock_recv_cmsg']; representative kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1
+  upstream hunks in: ['svc_tcp_read_marker', 'svc_tcp_read_msg', 'svc_tcp_sock_process_cmsg']
+  patch header: ['Git-commit: bee47cb026e762841f3faece47b51f985e215edb', 'Patch-mainline: v6.17-rc2', 'References: git-fixes CVE-2025-38566 bsc#1248374']
+  patchfix rows: [['022-sunrpc-fix-handling-of-server-side-tls-alerts.patch', '1248376']]
+  SUSE bsc1248376: files ['livepatch_bsc1248376.c', 'livepatch_bsc1248376.h']
+    klpp: ['svc_tcp_read_marker', 'svc_tcp_read_msg', 'svc_tcp_recvfrom', 'svc_tcp_sock_recv_cmsg', 'svc_tcp_sock_recvmsg']
+    header: * livepatch_bsc1248376 * * Fix for CVE-2025-38566, bsc#1248376 * * Copyright (c) 2025 SUSE * Author: Vincenzo Mezzela <vincenzo.mezzela@suse.com> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in 
+    note: /* * XXX!: cheating for now! Only copying HEAD. * But we know this is good enough for now (in fact, for any * callback reply in the forseeable future). */
+    note: /* If we read a full record, then assume there may be more * data to read (stream based sockets only!) */
+    note: /* klp-ccp: from include/linux/sunrpc/types.h */
+    note: /* klp-ccp: from net/sunrpc/sunrpc.h */
+    note: /* klp-ccp: from net/sunrpc/svcsock.c */
+==============================================================================================================
+FIX sunrpc-fix-one-UAF-issue-caused-by-sunrpc-kernel-tcp.patch
+  units 10; open functions ['xs_create_sock']; representative kernel-livepatch-6_4_0-150600_23_30-default-17-150600.2.1
+  upstream hunks in: ['xs_create_sock']
+  patch header: ['Git-commit: 3f23f96528e8fcf8619895c4c916c52653892ec1', 'Patch-mainline: v6.13', 'References: git-fixes CVE-2024-53168 bsc#1234887']
+  patchfix rows: [['012-sunrpc-fix-one-UAF-issue-caused-by-sunrpc-kernel-tcp.patch', '1243650']]
+  SUSE bsc1243650: files ['livepatch_bsc1243650.h', 'livepatch_bsc1243650.c', 'bsc1243650_net_sunrpc_xprtsock.c', 'bsc1243650_net_sunrpc_svcsock.c']
+    klpp: ['svc_create_socket', 'xs_create_sock', 'xs_tcp_setup_socket', 'xs_udp_setup_socket']
+    header: _LIVEPATCH_BSC1243650_H
+    note: /* klp-ccp: from include/linux/static_call.h */
+    note: /* klp-ccp: from include/linux/sunrpc/cache.h */
+    note: /* klp-ccp: from include/linux/sunrpc/svc.h */
+    note: /* klp-ccp: from include/linux/sunrpc/svc_xprt.h */
+    note: /* klp-ccp: from include/linux/sunrpc/svcauth.h */
+    note: /* klp-ccp: from include/linux/sunrpc/types.h */
+    note: /* klp-ccp: from net/sunrpc/sunrpc.h */
+    note: /* klp-ccp: from net/sunrpc/svcsock.c */
+==============================================================================================================
+FIX tcp-dccp-Don-t-use-timer_pending-in-reqsk_queue_unlink.patch
+  units 5; open functions ['inet_csk_complete_hashdance', 'inet_csk_reqsk_queue_drop_and_put']; representative kernel-livepatch-6_4_0-150600_23_25-default-19-150600.2.1
+  upstream hunks in: ['reqsk_queue_unlink', 'reqsk_timer_handler']
+  patch header: ['Git-commit: e8c526f2bdf1845bedaf6a478816a3d06fa78b8f', 'References: CVE-2024-50154 bsc#1233070', 'Patch-mainline: v6.12-rc4']
+  patchfix rows: [['010-tcp-dccp-Don-t-use-timer_pending-in-reqsk_queue_unlink.patch', '1233072']]
+  SUSE bsc1233072: files ['livepatch_bsc1233072.h', 'livepatch_bsc1233072.c']
+    klpp: ['inet_csk_reqsk_queue_drop', 'reqsk_timer_handler']
+    header: _LIVEPATCH_BSC1233072_H
+    note: /* klp-ccp: from net/ipv4/inet_connection_sock.c */
+==============================================================================================================
+FIX tls-Fix-race-condition-in-tls_sw_cancel_work_tx.patch
+  units 26; open functions ['tls_sw_write_space']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['init_ctx_tx', 'tls_encrypt_done', 'tls_sw_cancel_work_tx', 'tls_sw_write_space', 'tx_work_handler']
+  patch header: ['Patch-mainline: v7.0-rc2', 'Git-commit: 7bb09315f93dce6acc54bf59e5a95ba7365c2be4', 'References: CVE-2026-23240 bsc#1259484']
+  patchfix rows: [['063-tls-Fix-race-condition-in-tls_sw_cancel_work_tx.patch', '1262404']]
+  SUSE bsc1262404: files ['livepatch_bsc1262404.c', 'livepatch_bsc1262404.h']
+    klpp: ['init_ctx_tx', 'tls_encrypt_done', 'tls_set_sw_offload', 'tls_sw_cancel_work_tx', 'tx_work_handler']
+    header: * livepatch_bsc1262404 * * Fix for CVE-2026-23240, bsc#1262404 * * Copyright (c) 2026 SUSE * Author: Ali Abdallah <ali.abdallah@suse.de> * * Based on the original Linux kernel code. Other copyrights apply. * * This program is free software; you can redistribute it and/or * modify it under the terms of the GNU General Public License * as published by the Free Software Foundation; either version 2 * of the License, or (at your option) any later version. * * This program is distributed in the hope 
+    note: /* klp-ccp: from net/tls/tls.h */
+    note: /* klp-ccp: from net/tls/tls_sw.c */
+==============================================================================================================
+FIX tls-fix-lockless-read-of-strp-msg_ready-in-poll.patch
+  units 156; open functions ['tls_strp_check_rcv', 'tls_strp_copyin', 'tls_strp_msg_done']; representative kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1
+  upstream hunks in: ['tls_strp_copyin', 'tls_strp_msg', 'tls_strp_msg_done', 'tls_strp_read_sock']
+  patch header: ['Patch-mainline: v6.9-rc6', 'Git-commit: 0844370f8945086eb9335739d10205dcea8d707b', 'References: CVE-2025-38616 bsc#1248512']
+  patchfix rows: [['002-tls-fix-lockless-read-of-strp-msg_ready-in-poll.patch', '1249537']]
+  SUSE bsc1249537: files ['livepatch_bsc1249537.h', 'bsc1249537_net_tls_tls_strp.c', 'bsc1249537_net_tls_tls_sw.c']
+    klpp: ['tls_rx_rec_wait', 'tls_strp_msg_load']
+    header: _LIVEPATCH_BSC1249537_H
+    note: /* klp-ccp: from net/tls/tls.h */
+    note: /* klp-ccp: from net/tls/tls_strp.c */
+    note: /* klp-ccp: from net/tls/tls_sw.c */
+==============================================================================================================
+FIX tls-handle-data-disappearing-from-under-the-TLS-ULP.patch
+  units 156; open functions ['tls_strp_msg_load']; representative kernel-livepatch-6_4_0-150700_53_6-default-9-150700.2.1
+  upstream hunks in: ['tls_rx_rec_wait', 'tls_strp_load_anchor_with_queue', 'tls_strp_msg_done', 'tls_strp_msg_load']
+  patch header: ['Patch-mainline: v6.17-rc2', 'Git-commit: 6db015fc4b5d5f63a64a193f65d98da3a7fc811d', 'References: CVE-2025-38616 bsc#1248512']
+  patchfix rows: [['024-tls-handle-data-disappearing-from-under-the-TLS-ULP.patch', '1249537']]
+  SUSE bsc1249537: files ['livepatch_bsc1249537.h', 'bsc1249537_net_tls_tls_strp.c', 'bsc1249537_net_tls_tls_sw.c']
+    klpp: ['tls_rx_rec_wait', 'tls_strp_msg_load']
+    header: _LIVEPATCH_BSC1249537_H
+    note: /* klp-ccp: from net/tls/tls.h */
+    note: /* klp-ccp: from net/tls/tls_strp.c */
+    note: /* klp-ccp: from net/tls/tls_sw.c */
+==============================================================================================================
+FIX xfrm-esp-avoid-in-place-decrypt-on-shared-skb-frags.patch
+  units 233; open functions ['__ip6_append_data', '__ip_append_data']; representative kernel-livepatch-6_4_0-150700_53_6-default-19-150700.2.1
+  upstream hunks in: ['__ip6_append_data', '__ip_append_data', 'esp6_input', 'esp_input']
+  patch header: ['Git-commit: f4c50a4034e62ab75f1d5cdd191dd5f9c77fdff4', 'Patch-mainline: v7.1-rc3', 'References: bsc#1264450 CVE-2026-43284 bsc#1264449']
+  patchfix rows: [['091-xfrm-esp-avoid-in-place-decrypt-on-shared-skb-frags.patch', '1264459']]
+  SUSE bsc1264459: files ['livepatch_bsc1264459.h', 'bsc1264459_net_ipv6_ip6_output.c', 'bsc1264459_net_ipv4_ip_output.c', 'bsc1264459_net_ipv4_esp4.c', 'bsc1264459_net_ipv6_esp6.c']
+    klpp: ['__ip6_append_data', '__ip_append_data', 'esp6_input', 'esp_input', 'ip6_append_data', 'ip6_make_skb', 'ip_append_data', 'ip_make_skb', 'ip_send_unicast_reply']
+    header: _LIVEPATCH_BSC1264459_H
+    note: /* CHECKSUM_PARTIAL only with no extension headers and when * we are not going to fragment */
+    note: /* Leave uarg NULL if can't zerocopy, callers should * be able to handle it. */
+    note: /* Only the initial fragment is time stamped */
+    note: /* klp-ccp: from include/net/ip.h */
+    note: /* klp-ccp: from include/net/ipv6.h */
+    note: /* klp-ccp: from net/ipv4/esp4.c */
+    note: /* klp-ccp: from net/ipv4/ip_output.c */
+    note: /* klp-ccp: from net/ipv6/esp6.c */
