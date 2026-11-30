@@ -1,6 +1,6 @@
-a2e3cbd3ba5a1380d25c58ff3e3f1ede0c51ace9c2857f9a82300924ccc4c2c4  /home/boma/s54/pkg/kernel-default-6.4.0-150600.23.22.1.x86_64.rpm
+a2e3cbd3ba5a1380d25c58ff3e3f1ede0c51ace9c2857f9a82300924ccc4c2c4  ~/s54/pkg/kernel-default-6.4.0-150600.23.22.1.x86_64.rpm
 1a83dfee5a90d452e206143975427e22aea4c3854f3e83d4716e6e67e2ce584b  root/boot/vmlinuz-6.4.0-150600.23.22-default
-2a39f8ef8f0472bbba9ebfd96dbf365d6824a054cee961d8d52337489f875ff6  /home/boma/lane2/lpfid/s54/in/kernel-livepatch-6_4_0-150600_23_22-default-10-150600.2.2/ko/livepatch-10-150600_2_2.ko
+2a39f8ef8f0472bbba9ebfd96dbf365d6824a054cee961d8d52337489f875ff6  ~/lane2/lpfid/s54/in/kernel-livepatch-6_4_0-150600_23_22-default-10-150600.2.2/ko/livepatch-10-150600_2_2.ko
 21741ff3ac285ac2874cbecad413bc0b260123fd62d4c93270b600d94b6917ba  ir/mods/aesni_intel.ko
 8a635c5290ca1fd93dd4ab42661044529817a66b6caea30b8c06cdfd18bdc80c  ir/mods/af_alg.ko
 a2ff0ee0245fe987e7abe888d6c900bf6791e84410a15eccbab97243f1f1960f  ir/mods/algif_aead.ko
