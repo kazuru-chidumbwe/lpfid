@@ -65,6 +65,7 @@ The binding check's naming rules can be switched off one at a time with `LPFID_D
 | `preregistration/` | The study protocols, each written before the runs it governs |
 
 `MANIFEST.sha256` lists the SHA-256 of every file.
+Evidence still under coordinated disclosure is identified by its SHA-256 in `WITHHELD-EVIDENCE.md`.
 
 ## Results
 
