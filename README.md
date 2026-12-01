@@ -107,5 +107,9 @@ Code: MIT, see [`LICENSE`](LICENSE). Data in `results/`, `faults/` and `preregis
 
 ## Citation
 
-Please cite the archived version: https://doi.org/10.5281/zenodo.24644743 (version 1.3.1). The concept DOI
-https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the metadata.
+The study is described in S. Kazuru, "Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux",
+preprint, 2026, https://doi.org/10.5281/zenodo.24716483. Please cite it for the study.
+
+For the software and data, please cite the archived version: https://doi.org/10.5281/zenodo.24644743 (version 1.3.1).
+The concept DOI https://doi.org/10.5281/zenodo.23408955 resolves to the latest version. `CITATION.cff` carries the
+metadata.

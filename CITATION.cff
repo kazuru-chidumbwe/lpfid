@@ -34,3 +34,16 @@ keywords:
   - mutation analysis
   - Linux kernel
 url: "https://doi.org/10.5281/zenodo.23408955"
+preferred-citation:
+  type: article
+  title: "Loaded but Not Fixed: An Empirical Study of Livepatch Fidelity in Linux"
+  authors:
+    - family-names: Kazuru
+      given-names: S.
+      orcid: "https://orcid.org/0009-0002-4099-1059"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24716483
+  url: "https://doi.org/10.5281/zenodo.24716483"
+  notes: "Preprint"
