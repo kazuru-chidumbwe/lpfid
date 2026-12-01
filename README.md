@@ -1,6 +1,7 @@
 # LPFid: fidelity checks for Linux livepatch modules
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23408955.svg)](https://doi.org/10.5281/zenodo.23408955)
+[![Preprint](https://img.shields.io/badge/preprint-10.5281%2Fzenodo.24716483-blue)](https://doi.org/10.5281/zenodo.24716483)
+[![Software DOI](https://img.shields.io/badge/software-10.5281%2Fzenodo.23408955-blue)](https://doi.org/10.5281/zenodo.23408955)
 
 A livepatch module can load, report itself enabled and finish its transition while the fix it was built from is not
 in effect. LPFid checks a built module against an independent compile of the same fix and reports where the two
